@@ -34,6 +34,10 @@ On Windows, start Docker Desktop with Linux containers enabled, then run this in
 
 A successful run prints `PASS: 7/7 functional checks`, the image ID, and the evidence directory. Initial setup downloads the base image and dependencies. The [environment guide](outputs/asan-environment/README.md) lists requirements, time limits, and failure recovery. The [validation run](runs/env-20261108t013027z-6c0e488a/README.md) records the verified image, package versions, and output.
 
+## Discrepancy analysis and diagnostic experiments
+
+The [supplementary diagnostic package](docs/supplementary-diagnostics.md) contains the sensitivity analysis, MST input-size diagnostic and treeadd phase/runtime-control diagnostic, with source code, recorded evidence and offline recomputation. These analyses retain the original main and redzone-extension results and distinguish observations from causal explanations. Zhang Hanyang (student ID 1240036026) contributed this work.
+
 ## Presentation materials
 
 The [archived module materials](presentation/README.md) provide the reviewed methodology and main-result figures, paired English speaker-note PDFs, sources and integrity records. The integrated deck remains in progress.

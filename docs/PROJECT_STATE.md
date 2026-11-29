@@ -1,6 +1,6 @@
 # Project status
 
-Last verified on 2026-11-26 (Asia/Shanghai).
+Last verified on 2026-11-29 (Asia/Shanghai).
 
 The project replicates the method of *AddressSanitizer: A Fast Address Sanity Checker* (USENIX ATC 2012) with a modern LLVM toolchain. Both formal ARM64 experiments completed under the frozen v0.2 plans. [The protocol](PROTOCOL.md) distinguishes the formal experiments from earlier results and pilot runs.
 
@@ -29,3 +29,14 @@ The [source integration package v0.1](reproduction-package.md) provides a comple
 ## Archived presentation modules
 
 The [presentation archive](../presentation/README.md) contains module 3 (five current figures and five-page English notes, index v0.2) and module 4 (two current figures and two-page English notes, index v0.3), with retained earlier exports, bilingual sources, generators and review/version records. All 46 existing module files are byte-identical to the authorized local archives and listed by size/SHA-256 in the publication manifest. Historical local provenance and figure-generator dependencies are explained at the entry. The integrated deck and final presentation approval remain pending. Scientific results and protocols are unchanged. See D-034.
+
+
+## Supplementary diagnostic evidence
+
+The [English diagnostic guide](supplementary-diagnostics.md) indexes the source/evidence package and offline verification. Sensitivity analysis reuses the three original main batches and adds no measurements. It includes the preplanned geometric/without-MST summaries and all six program omissions, with the additional omissions identified as post hoc. The primary result remains 2.270457 +/- 0.015098x; excluding MST gives 2.363722 +/- 0.015430x and the geometric summary gives 2.061309 +/- 0.011018x.
+
+The separate MST campaign completed three new batches, 90 valid timings and 18 excluded warmups. N1000, N1500 and N2000 ratios are 1.798603 +/- 0.028387x, 1.945370 +/- 0.003768x and 1.763392 +/- 0.016638x. Two host-validator readiness failures are retained. Different sizes change graph instances, so the observations do not isolate a startup, cache or allocation mechanism.
+
+The separate treeadd diagnostic completed three new batches, 45 valid measurements and 9 excluded warmups after work-equivalence inspection. Runtime-linked/baseline is 4.704822 +/- 0.032579x; full-ASan/baseline is 4.779503 +/- 0.051529x. The full-ASan construction increase is 484.864 +/- 6.143 ms. All arms retain one optimized full traversal and the same 4,194,303-node construction. The runtime-linked contrast combines runtime, interception, allocation and layout effects; it does not isolate a pure allocator or instrumentation cost.
+
+All deviations above use mean +/- sample SD across three batches. Original samples, experimental criteria and verdicts remain unchanged. Contributor for the ARM64 main experiment, discrepancy analyses and diagnostics, redzone extension, and presentation planning/materials: Zhang Hanyang (student ID 1240036026), as confirmed by the user on 2026-11-29. Earlier contributions remain in the member register.

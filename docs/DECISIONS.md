@@ -141,3 +141,24 @@ The archive excludes duplicate shared images, unapproved previews, original cour
 Stage against the verified release baseline in the independent remote-free work repository using an isolated Git index, preserving its active branch/index and unrelated edits. Transfer the same reviewed commit through a Git bundle and fast-forward release main. Validate archive hashes, module/version records, images/PDFs, existing formal-result recomputation, links, file sizes and tracked-tree privacy before the ordinary push; verify the remote commit afterward.
 
 Publication preflight retained the archived CSV files' original CRLF bytes. Scope `whitespace=cr-at-eol` to the module 4 data CSVs so the whitespace check accepts those recorded line endings while continuing to check other whitespace. No CSV, figure, document or source hash changed.
+
+
+## D-032 Supplementary sensitivity analysis
+
+Adopted locally on 2026-11-26; indexed publicly on 2026-11-29. The authorized data-only analysis rechecks the original primary result, preplanned sensitivity summaries and complete program-omission analysis. The initial exact-float comparison failure and corrected tolerance-based attempt remain separate records. It adds no measurements, changes no original criteria and does not produce an isolated causal explanation.
+
+## D-033 MST input-size diagnostic
+
+Adopted locally on 2026-11-26 under a 3,600-second cap. Preserve the readiness failures, implementation repairs, frozen collection plan/configuration and three valid new batches. Source-C graph-model checks and independent MST oracles support output validation. Ninety measured executions and eighteen warmups remain separate from original experiments. Closure grants no new sampling allowance.
+
+## D-035 Treeadd phase and runtime-control diagnostic
+
+Adopted locally on 2026-11-26 under a 5,400-second cap. The optimized-work inspection passed before frozen collection. Three fresh batches provide forty-five valid processes and nine excluded warmups. The construction phase accounts for most observed increase, and the identical-object runtime-linked control already shows most of that increase. Interpret the contrast as combined runtime-linked effects; do not isolate allocator, cache or checking cost. Original results and criteria remain unchanged.
+
+## D-036 Publish diagnostics presentation and English project records
+
+2026-11-29 (Asia/Shanghai). The user explicitly instructed publication in the reviewed order: supplementary diagnostic source/evidence, complete presentation materials and plan, then English project records/contributions and updated report. This authorizes focused local publication commits, exact commit transfer and ordinary pushes under 张瀚洋 (student ID 1240036026), using the previously verified SAKANA2336 noreply identity. The user explicitly attributes the ARM64 main experiment, discrepancy analyses/diagnostics, heap-redzone extension and presentation planning/materials to this member. Preserve earlier proposals, independent x86_64 experiments, report drafting and commit boundaries of the other members.
+
+Each batch has an explicit path/hash allowlist recorded in its local publication receipt. The first batch contains a focused source/evidence archive and integrity metadata, public recomputation/guide files, and targeted README/status/decision updates. The second contains newly archived Modules 1, 2, 5, 6 and 7, the two complete sixteen-page compilations, presentation plan/version records and targeted navigation/status updates. Existing Modules 3 and 4 remain byte-identical. The third contains English contribution/current-project records, reconciliation of protocol histories, and an updated English draft report with its generated PDF and source/version records. A publishable draft is distinct from final team acceptance, timed rehearsal or the final course submission.
+
+Prepare all content in an ignored staging area in the independent remote-free work repository, using an isolated Git index and reviewed release parent. Preserve existing worktree/index edits. Transfer exact commits through Git bundles and fast-forward release main. Check source/archive hashes, licenses, paths, credentials, size, links, scientific statements and applicable offline verification before each ordinary push; verify remote commit hashes afterward. The small source/evidence archive is a scoped packages/ exception containing text provenance and code, not VM/disk images or compiled products. Historical authorizations inside evidence remain inert records. Read-only publisher checks and PDF building do not authorize a new scientific run, final v1.0 tag, history rewriting or force push.
