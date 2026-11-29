@@ -1,0 +1,93 @@
+{
+  "controlled_object_id": "presentation-module-07",
+  "exact_version": "v0.0",
+  "document_role": "current_module_index",
+  "status": "draft",
+  "title_zh": "第七部分：结论、局限与经验",
+  "title_en": "Module 7: Conclusions and lessons",
+  "created_date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "archive_ref": "version-archive.json",
+  "figures": [
+    {
+      "id": "conclusions-and-lessons",
+      "exact_version": "v0.1",
+      "title_en": "Conclusions and lessons",
+      "title_zh": "第七部分：结论、局限与经验",
+      "formats": {
+        "png": {
+          "path": "assets/module-07-conclusions-and-lessons-v0.1.png",
+          "sha256": "22b289a68c0a5bd2eaf002bfc09c68ea576ed51fa243fbed730838d011685c94",
+          "bytes": 264665
+        }
+      },
+      "dimensions_px": [
+        3200,
+        1800
+      ],
+      "source_builder": "source/build-opening-conclusion-figures-v0.1.py",
+      "source_builder_sha256": "f86b430ce84992f021843401e93842d22cc8bb1408cc364d5cc550f39397eedc",
+      "source_values": "data/figure-values-v0.1.json",
+      "approval": "帮我归档这两张图片及对应讲稿到各自部分",
+      "archive_receipt": "provenance/archive-v0.0.json"
+    }
+  ],
+  "presentation_order": [
+    "conclusions-and-lessons"
+  ],
+  "next_allowed_version": "v0.1",
+  "major_version_authorization": "absent",
+  "completion": {
+    "figure_count": 1,
+    "figures": "approved_png_archived",
+    "speaker_notes": "english_pdf_archived",
+    "integrated_deck": "not_created"
+  },
+  "archive_policy": "Only the corresponding approved PNG and complete English narration for this module, with necessary source/generation/provenance/review records.",
+  "authorization": "帮我归档这两张图片及对应讲稿到各自部分",
+  "ai_assistance": "AI-assisted figure/table creation, translation, layout and verification; approved PNG bytes preserved.",
+  "release_status": "Local work archive; no commit, push or tag.",
+  "source_hashes": {
+    ".local/sources/papers/addresssanitizer-atc12-2012.pdf": "adf8b68d3dfeb8fac172e16e4e985a806226a9f904708c12a101d2b765b758e7",
+    ".local/paper-reading/addresssanitizer-zh-v0.0/source-blocks.json": "0da95344b1b139b3b31e6ca81ef438f8628dc5b73897be24508a016c195eb09a",
+    "experiments/exp-001/PLAN.md": "b8849f4fde807a86ad8933ef5dcf3bcda0ce7b1e5598681a3215cdebb26a7a0b",
+    "experiments/exp-002/PLAN.md": "a9694a652dcba283f4ce3674b532721eebc96900ace676cb6984766bef13d79d",
+    "results/exp-001-v0-2-20261118t170938z/summary.json": "eb28447ba05382968cf948c86ba1b2bd1127a56b548b880de5904c1624c8a353",
+    "results/exp-002-v0-2-20261118t170938z/summary.json": "ac0267acbcf2fef3294e4f6badd902037277a20c32eefa9e4562c47c0fb1373e",
+    "results/diagnostic-treeadd-001-20261126t131353z/interpretation.json": "2c402803bbfb0795ff0ad9cad7e873ba8d5971d001cb4dcd998721ff8a21aec0",
+    "2609_CS340_Presentation_Instruction.pdf": "57dcc6287bad7cc5896ecd32938c9e51c9f2aa10594a9cae5cf5567a7576a69c"
+  },
+  "source_builder": "source/build-opening-conclusion-figures-v0.1.py",
+  "source_builder_sha256": "f86b430ce84992f021843401e93842d22cc8bb1408cc364d5cc550f39397eedc",
+  "data_record": "data/figure-values-v0.1.json",
+  "archive_receipt": "provenance/archive-v0.0.json",
+  "generation_record": "provenance/preview-generation-v0.1.json",
+  "reproduction_review": "provenance/figure-rebuild-proof-v0.0.json",
+  "integrity_manifest": "integrity-v0.0.json",
+  "speaker_notes": {
+    "exact_version": "v0.0",
+    "language": "en",
+    "status": "complete_local_archive",
+    "pdf": "output/pdf/module-07-speaker-notes-en-v0.0.pdf",
+    "source": "speaker-notes/source-v0.0.json",
+    "builder": "speaker-notes/build-speaker-notes.py",
+    "generation_record": "speaker-notes/generation-v0.0.json",
+    "pages": 1,
+    "chinese_english_paragraph_pairs": 5,
+    "figure_mapping": [
+      {
+        "figure_number": 1,
+        "page": 1,
+        "figure_id": "conclusions-and-lessons",
+        "image": "assets/module-07-conclusions-and-lessons-v0.1.png",
+        "image_sha256": "22b289a68c0a5bd2eaf002bfc09c68ea576ed51fa243fbed730838d011685c94"
+      }
+    ],
+    "pdf_sha256": "58312c6506bceec90aa1922f890d6833897f70429eb77808f44c4857b4a74176",
+    "source_sha256": "3a1ca0b985a227fd512812811d6859f05d345b19eb7d36f227885a843282fdab",
+    "builder_sha256": "1e7c25333bd44cd51807a8b29a8142c2a63e8735c0239d4d5929fd7007b01eef",
+    "translation_self_review": "speaker-notes/translation-self-review-v0.0.json",
+    "cross_review": "speaker-notes/cross-review-v0.0.json",
+    "validation": "speaker-notes/validation-v0.0.json"
+  }
+}

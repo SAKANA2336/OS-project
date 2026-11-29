@@ -57,3 +57,7 @@ presentation/modules/** -text
 
 # Retain the recorded CSV line endings without treating CR as trailing space.
 presentation/modules/module-04/data/*.csv whitespace=cr-at-eol
+
+
+# Keep compiled presentation source inventories and registered output hashes exact.
+presentation/compilations/** -text

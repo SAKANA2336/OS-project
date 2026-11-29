@@ -1,0 +1,121 @@
+{
+  "controlled_object_id": "presentation-module-05",
+  "exact_version": "v0.0",
+  "document_role": "current_module_index",
+  "status": "draft",
+  "title_zh": "模块五：差异分析与局限性",
+  "title_en": "Module 5: Differences and limitations",
+  "created_date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "archive_ref": "version-archive.json",
+  "figures": [
+    {
+      "id": "treeadd-evidence",
+      "exact_version": "v0.2",
+      "title_en": "treeadd: influence, phase costs and runtime control",
+      "title_zh": "treeadd 综合分析",
+      "formats": {
+        "png": {
+          "path": "assets/module-05-treeadd-evidence-v0.2.png",
+          "sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4",
+          "bytes": 343738
+        }
+      },
+      "dimensions_px": [
+        3840,
+        2160
+      ],
+      "source_builder": "source/build-module-05-figures-v0.0.py",
+      "source_builder_sha256": "3d6dda73e65b18e5aad06a69394a28f1cc47f9655df29c1394ca8d68bbce75fd",
+      "source_values": "data/figure-values-v0.0.json",
+      "archive_receipt": "provenance/archive-v0.0.json",
+      "approval": "User explicitly accepted latest preview and requested archival on2026-11-27.",
+      "scope": "Complete omission analysis from original main data; phase/runtime panels from independent diagnostic batches."
+    },
+    {
+      "id": "hardware-compiler",
+      "exact_version": "v0.1",
+      "title_en": "Hardware and compiler differences",
+      "title_zh": "硬件与编译器差异",
+      "formats": {
+        "png": {
+          "path": "assets/module-05-hardware-compiler-v0.1.png",
+          "sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca",
+          "bytes": 285731
+        }
+      },
+      "dimensions_px": [
+        3840,
+        2160
+      ],
+      "source_builder": "source/build-module-05-figures-v0.0.py",
+      "source_builder_sha256": "3d6dda73e65b18e5aad06a69394a28f1cc47f9655df29c1394ca8d68bbce75fd",
+      "source_values": "data/figure-values-v0.0.json",
+      "archive_receipt": "provenance/archive-v0.0.json",
+      "approval": "User explicitly accepted latest preview and requested archival on2026-11-27.",
+      "scope": "Confirmed settings differences; no individual hardware/compiler contribution is asserted."
+    }
+  ],
+  "presentation_order": [
+    "treeadd-evidence",
+    "hardware-compiler"
+  ],
+  "next_allowed_version": "v0.1",
+  "major_version_authorization": "absent",
+  "completion": {
+    "figure_count": 2,
+    "figures": "approved_pngs_archived",
+    "speaker_notes": "english_pdf_archived",
+    "integrated_deck": "not_created",
+    "other_previews": "not_archived"
+  },
+  "archive_policy": "The two latest approved Module5 PNGs and the complete corresponding English speaker-note PDF, one figure and its narration per page; necessary bilingual source, data, builders and provenance accompany them.",
+  "ai_assistance": "AI-assisted figure rendering, English translation, layout and verification, with independent scientific/content/layout reviews.",
+  "release_status": "Local work artifact only; no commit, push or tag.",
+  "source_builder": "source/build-module-05-figures-v0.0.py",
+  "source_builder_sha256": "3d6dda73e65b18e5aad06a69394a28f1cc47f9655df29c1394ca8d68bbce75fd",
+  "generation_record": "provenance/preview-generation-v0.2.json",
+  "reproduction_review": "provenance/figure-rebuild-proof-v0.0.json",
+  "archive_receipt": "provenance/archive-v0.0.json",
+  "data_record": "data/figure-values-v0.0.json",
+  "source_hashes": {
+    "results/analysis-001-20261125t210036z-a02/prespecified.csv": "23e25dd23b36d10b4f3949ca34f1ce8a889be43d84d7fae42e5b6bda6a8ab5e4",
+    "results/analysis-001-20261125t210036z-a02/leave-one-out.csv": "4fbaf6eaa6f0e08b72f757e3a88d640c6e2a8c6feb717f448b6c581eae88cda8",
+    "results/diagnostic-treeadd-001-20261126t131353z/summary.json": "3b946c43401f7243ed25e9870f2820028ba43eabe72b4b60e52185fdfb0a94f5",
+    "results/diagnostic-treeadd-001-20261126t131353z/arm-stage-summary.csv": "b1d6fe09486a3fed5988a3f355a36e59d33c16310751b5ac03c737d0d2ab039a",
+    "results/diagnostic-treeadd-001-20261126t131353z/batch-arm-stages.csv": "9470485ccfad109eee933f9bddb73eba51e3bc58be44a42e2a2be0355392f4c3",
+    "results/diagnostic-treeadd-001-20261126t131353z/contrast-stage-summary.csv": "8b67e0e971975e7877803d538b161ea8c563d381712946d9cd90d141382d4d4b",
+    "results/diagnostic-treeadd-001-20261126t131353z/acceptance.json": "22051eca92744d92fcdaf162be552d2631affe45b39a8772f36bf60abc49eba3",
+    "presentation/modules/module-03/speaker-notes/source-v0.0.json": "0df495906a2b1f5c58179ba170893dfacae2194b75c4072e23fee24f86eb630b",
+    "presentation/modules/module-04/source/build-program-ratios-v0.0.py": "54241a51e3c76b197395067fbc19553fcf3e00e8ce5e8852425a74cd7d4f44c5",
+    "presentation/modules/module-04/data/program-runtime-ratios-v0.0.json": "69d9caa613e85aba5ff1327510696ce025d868d158f612ce272cd3707b73b8b5"
+  },
+  "integrity_manifest": "integrity-v0.0.json",
+  "speaker_notes": {
+    "exact_version": "v0.0",
+    "language": "en",
+    "status": "complete_local_archive",
+    "pdf": "output/pdf/module-05-speaker-notes-en-v0.0.pdf",
+    "source": "speaker-notes/source-v0.0.json",
+    "builder": "speaker-notes/build-speaker-notes.py",
+    "generation_record": "speaker-notes/generation-v0.0.json",
+    "pdf_sha256": "731e3927fc3ceaf46a38e20773d757ee6cc0a7554b3bb60d4e4c24f087c0a47f",
+    "pages": 2,
+    "figure_mapping": [
+      {
+        "figure_number": 1,
+        "page": 1,
+        "figure_id": "treeadd-evidence",
+        "image": "assets/module-05-treeadd-evidence-v0.2.png",
+        "image_sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4"
+      },
+      {
+        "figure_number": 2,
+        "page": 2,
+        "figure_id": "hardware-compiler",
+        "image": "assets/module-05-hardware-compiler-v0.1.png",
+        "image_sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca"
+      }
+    ]
+  }
+}

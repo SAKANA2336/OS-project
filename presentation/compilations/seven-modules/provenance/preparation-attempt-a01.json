@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-27",
+  "status": "failed_before_pdf_generation",
+  "error": "KeyError: image_sha256 while preparing the manifest for legacy Module 3 source sections. A dependent build invocation also found no copied builder because preparation had stopped.",
+  "impact": "No source or module file changed and no output PDF was created.",
+  "repair": "Accept the absent redundant section field only after verifying the PNG against both the current index catalog and figure mapping. The approved source files, order and image bytes are unchanged."
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "scope": "Portable builder for the two user-approved Module 05 PNG figures; no change to approved image bytes or source data.",
+  "builder_path": "build-module-05-figures-v0.0.py",
+  "builder_sha256": "3d6dda73e65b18e5aad06a69394a28f1cc47f9655df29c1394ca8d68bbce75fd",
+  "base_builder_sha256": "079695794c98fdc9f942ab57fe6666d44fae3183c62822389b9f8a74b02cea49",
+  "command_template": [
+    "python3",
+    "-B",
+    "<module-05>/source/build-module-05-figures-v0.0.py",
+    "--root",
+    "<work-repository>",
+    "--out",
+    "<new-output-directory>",
+    "--font-dir",
+    "<licensed-font-directory>",
+    "--pdftoppm",
+    "<poppler-pdftoppm>"
+  ],
+  "figures": [
+    {
+      "approved_filename": "module-05-treeadd-evidence-preview-v0.2.png",
+      "approved_sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4",
+      "regenerated_path": "rebuilt-v0.0/module-05-treeadd-evidence-preview-v0.2.png",
+      "regenerated_sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4",
+      "bytes": 343738,
+      "byte_identical": true,
+      "pixels": [
+        3840,
+        2160
+      ],
+      "pdf_and_svg_bytes_also_match": true
+    },
+    {
+      "approved_filename": "module-05-hardware-compiler-preview-v0.1.png",
+      "approved_sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca",
+      "regenerated_path": "rebuilt-v0.0/module-05-hardware-compiler-preview-v0.1.png",
+      "regenerated_sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca",
+      "bytes": 285731,
+      "byte_identical": true,
+      "pixels": [
+        3840,
+        2160
+      ],
+      "pdf_and_svg_bytes_also_match": true
+    }
+  ],
+  "plotted_data": {
+    "path": "rebuilt-v0.0/plotted-data.json",
+    "sha256": "ac3624b30e80b44036b618084011be67f4023a6e9ca9db65204e9dc9d8ec4ab7",
+    "byte_identical_to_approved_data": true
+  },
+  "source_files_sha256": {
+    "results/analysis-001-20261125t210036z-a02/prespecified.csv": "23e25dd23b36d10b4f3949ca34f1ce8a889be43d84d7fae42e5b6bda6a8ab5e4",
+    "results/analysis-001-20261125t210036z-a02/leave-one-out.csv": "4fbaf6eaa6f0e08b72f757e3a88d640c6e2a8c6feb717f448b6c581eae88cda8",
+    "results/diagnostic-treeadd-001-20261126t131353z/summary.json": "3b946c43401f7243ed25e9870f2820028ba43eabe72b4b60e52185fdfb0a94f5",
+    "results/diagnostic-treeadd-001-20261126t131353z/arm-stage-summary.csv": "b1d6fe09486a3fed5988a3f355a36e59d33c16310751b5ac03c737d0d2ab039a",
+    "results/diagnostic-treeadd-001-20261126t131353z/batch-arm-stages.csv": "9470485ccfad109eee933f9bddb73eba51e3bc58be44a42e2a2be0355392f4c3",
+    "results/diagnostic-treeadd-001-20261126t131353z/contrast-stage-summary.csv": "8b67e0e971975e7877803d538b161ea8c563d381712946d9cd90d141382d4d4b",
+    "results/diagnostic-treeadd-001-20261126t131353z/acceptance.json": "22051eca92744d92fcdaf162be552d2631affe45b39a8772f36bf60abc49eba3",
+    "presentation/modules/module-03/speaker-notes/source-v0.0.json": "0df495906a2b1f5c58179ba170893dfacae2194b75c4072e23fee24f86eb630b",
+    "presentation/modules/module-04/source/build-program-ratios-v0.0.py": "54241a51e3c76b197395067fbc19553fcf3e00e8ce5e8852425a74cd7d4f44c5",
+    "presentation/modules/module-04/data/program-runtime-ratios-v0.0.json": "69d9caa613e85aba5ff1327510696ce025d868d158f612ce272cd3707b73b8b5"
+  },
+  "unchanged_ast_sections": [
+    "source_data",
+    "Figure",
+    "ratiofigure",
+    "settingsfigure"
+  ],
+  "geometry_and_text_preserved": true,
+  "dependencies": {
+    "python": "3.12.14",
+    "reportlab": "4.4.9",
+    "pypdf": "6.21.4",
+    "pdftoppm_version": "pdftoppm version 26.11.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+    "pdftoppm_sha256": "de772e88ab9977ccde25def9b403bf42675d75f5dd82b19fbd7d8123ad183159",
+    "fonts": [
+      {
+        "filename": "Times New Roman.ttf",
+        "sha256": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3",
+        "bytes": 824920,
+        "redistributed": false
+      },
+      {
+        "filename": "Times New Roman Bold.ttf",
+        "sha256": "50f5b1f27b7d34621090e437e8b1dd4510a22d2823fc876b3286bed327b64bbb",
+        "bytes": 832472,
+        "redistributed": false
+      },
+      {
+        "filename": "Times New Roman Italic.ttf",
+        "sha256": "7bb99c3a67697fbce15ab66d806d9a2151432ce1dab2eaba4156e1251da486c0",
+        "bytes": 660268,
+        "redistributed": false
+      }
+    ]
+  },
+  "cli_help_check": "pass",
+  "personal_absolute_paths_in_builder_or_receipt": false,
+  "visual_review": "pass; both rebuilt PNGs inspected, matching approved layout and typography; exact byte equality established independently.",
+  "reproducibility_boundary": "Byte identity is verified with the recorded font bytes and rendering stack. Other dependency versions may differ; the builder rejects PNG hashes that differ from the approved pair.",
+  "temporary_only_not_for_module_archive": [
+    "font-cache",
+    "fonts.conf",
+    "intermediate PDF and SVG files"
+  ],
+  "generation_receipt": {
+    "path": "rebuilt-v0.0/generation.json",
+    "sha256": "365a203fb879965abf4b42203031d457f707c2baf0c41b485e515765535f0840"
+  },
+  "repository_writes": false,
+  "vm_or_benchmark_or_network_runs": false
+}

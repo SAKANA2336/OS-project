@@ -1,0 +1,25 @@
+{
+  "controlled_object_id": "presentation-module-06",
+  "exact_version": "v0.0",
+  "document_role": "append_only_version_archive",
+  "current_ref": "module.json",
+  "entries": [
+    {
+      "exact_version": "v0.0",
+      "date": "2026-11-27",
+      "status": "draft",
+      "reason": "User explicitly accepted the two latest Module 6 images and requested archiving them with the corresponding English narration.",
+      "authorization": "好的，帮我将这两张图以及对应的英文讲稿归档",
+      "scope": "Only the two approved v0.1 PNGs and complete corresponding English narration; one figure per notes page. Necessary bilingual source, data, builders, integrity and review records accompany the archive.",
+      "known_results_at_creation": "The original formal exp-002 result is 1.0799445963 +/- 0.0034767889x (n=3). Original main/extension evidence and subsequent independent diagnostics are already known and remain unchanged.",
+      "alternatives": "The unapproved earlier v0.0 drafts and standalone preview PDF exports remain outside this archive; preserve the approved v0.1 image revisions.",
+      "migration": "Create an independent Module 06 index v0.0. No prior module or experiment file is replaced.",
+      "affected_runs": [],
+      "rerun_decision": "No experimental rerun. Static figure regeneration, English translation, paired PDF construction and verification only.",
+      "current_document_sha256": "b8187499dae257c408b20cf962852df0db727b9f996fe63bb121e3f846168058",
+      "restoration_snapshot": "versions/module-v0.0.json",
+      "next_allowed_version": "v0.1",
+      "major_version_authorization": "absent"
+    }
+  ]
+}

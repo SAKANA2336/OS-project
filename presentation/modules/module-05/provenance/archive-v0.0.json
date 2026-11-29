@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "status": "authorized_local_archive",
+  "created_date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "authorization": "可以，帮我归档这两张图片以及对应讲稿的英文版，讲稿与每一页一一对应",
+  "scope": "The two latest approved Module5 PNGs and the complete corresponding English speaker-note PDF, one figure and its narration per page; necessary bilingual source, data, builders and provenance accompany them.",
+  "figure_archive_policy": "Original approved PNG bytes copied unchanged; retain their preview revision suffixes v0.2 and v0.1. The independent module index begins v0.0. Earlier previews and standalone figure PDF/SVG exports are not archived.",
+  "approved_figures": [
+    {
+      "figure_number": 1,
+      "page": 1,
+      "figure_id": "treeadd-evidence",
+      "image": "assets/module-05-treeadd-evidence-v0.2.png",
+      "image_sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4"
+    },
+    {
+      "figure_number": 2,
+      "page": 2,
+      "figure_id": "hardware-compiler",
+      "image": "assets/module-05-hardware-compiler-v0.1.png",
+      "image_sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca"
+    }
+  ],
+  "approved_source_preview_hashes": [
+    "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4",
+    "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca"
+  ],
+  "data_record": {
+    "path": "data/figure-values-v0.0.json",
+    "sha256": "ac3624b30e80b44036b618084011be67f4023a6e9ca9db65204e9dc9d8ec4ab7",
+    "role": "Full-precision plotted values from original sensitivity calculations and independent treeadd diagnosis; no new measurements."
+  },
+  "figure_builder": {
+    "path": "source/build-module-05-figures-v0.0.py",
+    "sha256": "3d6dda73e65b18e5aad06a69394a28f1cc47f9655df29c1394ca8d68bbce75fd",
+    "proof": "provenance/figure-rebuild-proof-v0.0.json",
+    "regenerated_pngs": "byte_identical_to_approved_previews",
+    "command": "python3 -B presentation/modules/module-05/source/build-module-05-figures-v0.0.py --root . --out /tmp/module-05-figures-rebuilt --font-dir <licensed-font-directory> --pdftoppm <poppler-pdftoppm>",
+    "reproduction_boundary": "Requires the source records named in the preview provenance, recorded fonts and renderer. Saved figures and the notes PDF can be read without those dependencies."
+  },
+  "scientific_scope": "Original main samples/results/verdicts remain unchanged. Omission affects a suite mean, not main-result acceptance. New treeadd phase data are independent;1.6% is relative to runtime-linked B. Hardware/compiler differences are not isolated causes.",
+  "preservation": "Previous modules3/4, scientific protocols, results, raw evidence and unapproved previews remain unchanged.",
+  "git": "No commit, push or tag; local work-repository archive only.",
+  "ai_assistance": "AI-assisted figure rendering, English translation, layout and verification, with independent scientific/content/layout reviews."
+}

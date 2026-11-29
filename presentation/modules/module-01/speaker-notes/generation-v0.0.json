@@ -1,0 +1,37 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "figure_id": "motivation-and-questions",
+      "asset": "assets/module-01-motivation-and-questions-v0.1.png",
+      "image_sha256": "f361d8a1143ec9dfce2e1be2a7c0a959dd6e11a6eae3bb4234eadf7a6d678cfd",
+      "image_bounds_pt": [
+        42.0,
+        294.01,
+        526.0,
+        295.88
+      ],
+      "narration_bottom_pt": 325.89
+    }
+  ],
+  "fonts": [
+    {
+      "alias": "Body",
+      "filename": "Times New Roman.ttf",
+      "sha256": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3"
+    },
+    {
+      "alias": "BodyBold",
+      "filename": "Times New Roman Bold.ttf",
+      "sha256": "50f5b1f27b7d34621090e437e8b1dd4510a22d2823fc876b3286bed327b64bbb"
+    }
+  ],
+  "page_size_pt": [
+    1190.5511811023623,
+    841.8897637795277
+  ],
+  "reportlab_version": "4.4.9",
+  "pdf_sha256": "b5a345a87a7c434952f56825a5404c55e14f72f549bbdd5b04adcb7b773b0f4f",
+  "source_sha256": "7243c7450db462c6b9f3758570e76807d445c99d95158bcc238fc219c518fbd1",
+  "builder_sha256": "db8964ae4f8b9d3427f3a908dc14fe19c74ce8e092cbf1ed3a3b12642702aac6"
+}

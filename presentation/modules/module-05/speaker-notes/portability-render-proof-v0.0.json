@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "reason": "Use ImageReader so PDF XObject IDs derive from pixels rather than machine-local image paths. Source image bytes, narration and layout unchanged.",
+  "previous_pdf_sha256": "5c456f96042ce21bbc5f2041439f01b150f4859c063e1260d6e2ead6ac816144",
+  "final_pdf_sha256": "731e3927fc3ceaf46a38e20773d757ee6cc0a7554b3bb60d4e4c24f087c0a47f",
+  "previous_independent_visual_review_sha256": "135b1dbd3d43602a4c722897a6b34f9107e46653d69bbf09989d9f7b55bd76b8",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "ca8997d62c7d627c3ae742d9e954de1eec3292ac6b10cba232052a879e137fbf",
+      "render_pixels_byte_identical_to_independently_reviewed_page": true
+    },
+    {
+      "page": 2,
+      "sha256": "9f7f1357ab6e032cd285adae212894f1d7ba19c6f9274dd5b8d6895fe132bb5f",
+      "render_pixels_byte_identical_to_independently_reviewed_page": true
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "campaign": "exp-002-v0-2-20261118t170938z",
+  "source_hashes": {
+    "results/exp-002-v0-2-20261118t170938z/summary.json": "ac0267acbcf2fef3294e4f6badd902037277a20c32eefa9e4562c47c0fb1373e",
+    "experiments/exp-002/PLAN.md": "a9694a652dcba283f4ce3674b532721eebc96900ace676cb6984766bef13d79d",
+    "runs/run-20261118t171710z-exp-002-a01/guest-evidence/data/run-20261118t171710z-exp-002-a01/metrics/records.json": "31c48df6250d744dc5028f1748c8f6e26f2df9793ca71ed39c7276c2435b3166",
+    "runs/run-20261118t171927z-exp-002-a02/guest-evidence/data/run-20261118t171927z-exp-002-a02/metrics/records.json": "5d9c69ba2f7be1aa7c903adc14c6c12eedfe994e805aeb755371fe9410ec03fb",
+    "runs/run-20261118t172144z-exp-002-a03/guest-evidence/data/run-20261118t172144z-exp-002-a03/metrics/records.json": "0a43c8ee036371b1d7df46672b74dfa1d8499a7417038fb63745e1531bb9ca0f"
+  },
+  "programs": [
+    {
+      "program": "bisort",
+      "mean": 1.0663323240671372,
+      "sample_sd": 0.010807501726907589,
+      "batch_values": [
+        1.0785654389473005,
+        1.0580791176564344,
+        1.062352415597677
+      ],
+      "percent_change": 6.633232406713718,
+      "mixed_batch_directions": false
+    },
+    {
+      "program": "em3d",
+      "mean": 0.9913049360857276,
+      "sample_sd": 0.019237835188256763,
+      "batch_values": [
+        1.0046774727092291,
+        0.9999801700091218,
+        0.9692571655388319
+      ],
+      "percent_change": -0.8695063914272438,
+      "mixed_batch_directions": true
+    },
+    {
+      "program": "mst",
+      "mean": 0.9992943984080582,
+      "sample_sd": 0.011802627097066247,
+      "batch_values": [
+        0.9983525535420099,
+        1.01153972964062,
+        0.9879909120415449
+      ],
+      "percent_change": -0.07056015919417735,
+      "mixed_batch_directions": true
+    },
+    {
+      "program": "perimeter",
+      "mean": 1.105898146685891,
+      "sample_sd": 0.02602912970763668,
+      "batch_values": [
+        1.0889708347301374,
+        1.0928533118798607,
+        1.1358702934476752
+      ],
+      "percent_change": 10.589814668589103,
+      "mixed_batch_directions": false
+    },
+    {
+      "program": "treeadd",
+      "mean": 1.075117883836315,
+      "sample_sd": 0.031248671313299132,
+      "batch_values": [
+        1.0486256544502617,
+        1.0671484194548935,
+        1.1095795776037896
+      ],
+      "percent_change": 7.51178838363149,
+      "mixed_batch_directions": false
+    },
+    {
+      "program": "tsp",
+      "mean": 1.241719888904877,
+      "sample_sd": 0.0033304733300779767,
+      "batch_values": [
+        1.2434349484568583,
+        1.2438432953328715,
+        1.2378814229249013
+      ],
+      "percent_change": 24.171988890487704,
+      "mixed_batch_directions": false
+    }
+  ],
+  "per_batch_programs": [
+    {
+      "program": "bisort",
+      "batch": 1,
+      "run_id": "run-20261118t171710z-exp-002-a01",
+      "rz32_mean_seconds": 0.62012,
+      "rz64_mean_seconds": 0.66884,
+      "runtime_ratio": 1.0785654389473005,
+      "binary_sha256": "0a239ea8ae15dbd7cac5d046b8ab070cea387111cc7d3cd6ba06ce0a34b33f34"
+    },
+    {
+      "program": "em3d",
+      "batch": 1,
+      "run_id": "run-20261118t171710z-exp-002-a01",
+      "rz32_mean_seconds": 3.023,
+      "rz64_mean_seconds": 3.03714,
+      "runtime_ratio": 1.0046774727092291,
+      "binary_sha256": "bb4dc515db4c5393d6905908758c092a8b132e499c3ffda14d5b2c9cadc4f062"
+    },
+    {
+      "program": "mst",
+      "batch": 1,
+      "run_id": "run-20261118t171710z-exp-002-a01",
+      "rz32_mean_seconds": 0.0607,
+      "rz64_mean_seconds": 0.0606,
+      "runtime_ratio": 0.9983525535420099,
+      "binary_sha256": "64e6d9fb0cb787b02efc909c640b0510e908d3fdb6d66d491cb4a9476ccf6bb1"
+    },
+    {
+      "program": "perimeter",
+      "batch": 1,
+      "run_id": "run-20261118t171710z-exp-002-a01",
+      "rz32_mean_seconds": 0.2983,
+      "rz64_mean_seconds": 0.32484,
+      "runtime_ratio": 1.0889708347301374,
+      "binary_sha256": "d896ec1406eed190bdb16adbffe83d8d67e23105818b4068664e0cfe7f01e174"
+    },
+    {
+      "program": "treeadd",
+      "batch": 1,
+      "run_id": "run-20261118t171710z-exp-002-a01",
+      "rz32_mean_seconds": 0.6112000000000001,
+      "rz64_mean_seconds": 0.64092,
+      "runtime_ratio": 1.0486256544502617,
+      "binary_sha256": "86fb5b9c1392971d62011c6f7f997d787678c71bedb6a4a5988d5f801da677dd"
+    },
+    {
+      "program": "tsp",
+      "batch": 1,
+      "run_id": "run-20261118t171710z-exp-002-a01",
+      "rz32_mean_seconds": 0.63442,
+      "rz64_mean_seconds": 0.78886,
+      "runtime_ratio": 1.2434349484568583,
+      "binary_sha256": "3476be84ed807e66757670188c5dad6bf97fe0d980daaf9785b817a27c2d5e67"
+    },
+    {
+      "program": "bisort",
+      "batch": 2,
+      "run_id": "run-20261118t171927z-exp-002-a02",
+      "rz32_mean_seconds": 0.62742,
+      "rz64_mean_seconds": 0.66386,
+      "runtime_ratio": 1.0580791176564344,
+      "binary_sha256": "1529e39c9fabf6db7c442ffd56372fff97df64dbe2ed40f07f24d18b7169be98"
+    },
+    {
+      "program": "em3d",
+      "batch": 2,
+      "run_id": "run-20261118t171927z-exp-002-a02",
+      "rz32_mean_seconds": 3.0257199999999997,
+      "rz64_mean_seconds": 3.02566,
+      "runtime_ratio": 0.9999801700091218,
+      "binary_sha256": "e959014fe05e42209358ecffb2bb61cd97d9c75b915d09f5bec58d343fe4d7f6"
+    },
+    {
+      "program": "mst",
+      "batch": 2,
+      "run_id": "run-20261118t171927z-exp-002-a02",
+      "rz32_mean_seconds": 0.06066,
+      "rz64_mean_seconds": 0.06136,
+      "runtime_ratio": 1.01153972964062,
+      "binary_sha256": "e7133cdaa28f76655419fa0f0ed8e9343c319c52c06e94af98e16730d02586b3"
+    },
+    {
+      "program": "perimeter",
+      "batch": 2,
+      "run_id": "run-20261118t171927z-exp-002-a02",
+      "rz32_mean_seconds": 0.29832,
+      "rz64_mean_seconds": 0.32602,
+      "runtime_ratio": 1.0928533118798607,
+      "binary_sha256": "23c9c850bc6fac88d4554e9bd7e90fef486d397b80eb35a70273e8899fc72100"
+    },
+    {
+      "program": "treeadd",
+      "batch": 2,
+      "run_id": "run-20261118t171927z-exp-002-a02",
+      "rz32_mean_seconds": 0.60612,
+      "rz64_mean_seconds": 0.6468200000000001,
+      "runtime_ratio": 1.0671484194548935,
+      "binary_sha256": "8550142abfc22064737cc9ca9afdd2950853c12273a21d42481b025465d47f3d"
+    },
+    {
+      "program": "tsp",
+      "batch": 2,
+      "run_id": "run-20261118t171927z-exp-002-a02",
+      "rz32_mean_seconds": 0.63508,
+      "rz64_mean_seconds": 0.78994,
+      "runtime_ratio": 1.2438432953328715,
+      "binary_sha256": "dbceee9bda6112018eff3c696a580b080d417b968d94172fbba3df367efb1bd5"
+    },
+    {
+      "program": "bisort",
+      "batch": 3,
+      "run_id": "run-20261118t172144z-exp-002-a03",
+      "rz32_mean_seconds": 0.62676,
+      "rz64_mean_seconds": 0.66584,
+      "runtime_ratio": 1.062352415597677,
+      "binary_sha256": "239f648cc5d499a25bfe6fbc9e778594bbabb56a08bf9c170c2e19524806ff07"
+    },
+    {
+      "program": "em3d",
+      "batch": 3,
+      "run_id": "run-20261118t172144z-exp-002-a03",
+      "rz32_mean_seconds": 3.12398,
+      "rz64_mean_seconds": 3.02794,
+      "runtime_ratio": 0.9692571655388319,
+      "binary_sha256": "83a09912d53ea983ec244a865c595cb7aec26c5e44589a180d1ebf2a3a0bec6e"
+    },
+    {
+      "program": "mst",
+      "batch": 3,
+      "run_id": "run-20261118t172144z-exp-002-a03",
+      "rz32_mean_seconds": 0.06162,
+      "rz64_mean_seconds": 0.06088,
+      "runtime_ratio": 0.9879909120415449,
+      "binary_sha256": "81acd0492c10b258e4d6f760c50687dc6c1de55f034946e16f4fe3be3f268af2"
+    },
+    {
+      "program": "perimeter",
+      "batch": 3,
+      "run_id": "run-20261118t172144z-exp-002-a03",
+      "rz32_mean_seconds": 0.29852,
+      "rz64_mean_seconds": 0.33908,
+      "runtime_ratio": 1.1358702934476752,
+      "binary_sha256": "34769ba46fa6f896ee7e101cbd1f19945f41ac95d5675469803b5b3b9bb2f780"
+    },
+    {
+      "program": "treeadd",
+      "batch": 3,
+      "run_id": "run-20261118t172144z-exp-002-a03",
+      "rz32_mean_seconds": 0.6079600000000001,
+      "rz64_mean_seconds": 0.67458,
+      "runtime_ratio": 1.1095795776037896,
+      "binary_sha256": "d5f70041e5c3e0f22e8aaa8414c83db9e95b063c1037e8f29750bf8d285f56bc"
+    },
+    {
+      "program": "tsp",
+      "batch": 3,
+      "run_id": "run-20261118t172144z-exp-002-a03",
+      "rz32_mean_seconds": 0.6325,
+      "rz64_mean_seconds": 0.78296,
+      "runtime_ratio": 1.2378814229249013,
+      "binary_sha256": "2a38d354a005aaeb65a49baad30dd3d9a661f88f999b7eeedc8df7889a87418a"
+    }
+  ],
+  "batches": [
+    {
+      "batch": 1,
+      "runtime_ratio": 1.0771044838059662,
+      "run_id": "run-20261118t171710z-exp-002-a01"
+    },
+    {
+      "batch": 2,
+      "runtime_ratio": 1.0789073406623002,
+      "run_id": "run-20261118t171927z-exp-002-a02"
+    },
+    {
+      "batch": 3,
+      "runtime_ratio": 1.0838219645257365,
+      "run_id": "run-20261118t172144z-exp-002-a03"
+    }
+  ],
+  "aggregate": {
+    "mean": 1.0799445963313343,
+    "sample_sd": 0.0034767889348260674,
+    "n": 3,
+    "percent_change": 7.994459633133433
+  },
+  "scope": "Wall-clock timing of redzone configuration only; no memory, detection-rate or physical-padding measurement."
+}

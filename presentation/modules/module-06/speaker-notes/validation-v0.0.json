@@ -1,0 +1,40 @@
+{
+  "status": "pass",
+  "date": "2026-11-27",
+  "pdf_sha256": "1425b060022b04e386bee090df6be308c64d358f3f0e0fb95ed16ef80a67eea6",
+  "pages": [
+    {
+      "page": 1,
+      "figure_id": "design-and-summary",
+      "figure_sha256": "d3e0c6e512c726e28085d4a44051c1be512fb266241648652372ab4e204a2b2e",
+      "embedded_pixels_identical": true,
+      "embedded_rgb_sha256": "5751ad5e8b9db0fda78639e24934ec57aa70ededc839a58ef21ce1226359f53f",
+      "complete_english_paragraphs": 5,
+      "paragraph_page_mapping": "passed",
+      "page_number_and_bookmark": "passed",
+      "fonts": [
+        "/AAAAAA+TimesNewRomanPSMT",
+        "/AAAAAA+TimesNewRomanPS-BoldMT"
+      ]
+    },
+    {
+      "page": 2,
+      "figure_id": "program-effects",
+      "figure_sha256": "70e75ec7c0eca16a33d4d0407bb701dfa2f68beb4079b80ba46f8e991e930205",
+      "embedded_pixels_identical": true,
+      "embedded_rgb_sha256": "2d423c0bc48fc2c4d5d0bf85537c28a2e659a2b65fdc311fa674ec9b2a9b4b84",
+      "complete_english_paragraphs": 4,
+      "paragraph_page_mapping": "passed",
+      "page_number_and_bookmark": "passed",
+      "fonts": [
+        "/AAAAAA+TimesNewRomanPSMT",
+        "/AAAAAA+TimesNewRomanPS-BoldMT"
+      ]
+    }
+  ],
+  "total_english_paragraphs": 9,
+  "total_chinese_paragraphs": 9,
+  "bookmarks": 2,
+  "page_size": "A3 landscape",
+  "source_sha256": "b1ac09b7eb096034bf6db0722f2993a5b1860db4958b98b68d5a185551fbf3f5"
+}

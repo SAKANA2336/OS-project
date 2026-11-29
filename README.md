@@ -40,7 +40,7 @@ The [supplementary diagnostic package](docs/supplementary-diagnostics.md) contai
 
 ## Presentation materials
 
-The [archived module materials](presentation/README.md) provide the reviewed methodology and main-result figures, paired English speaker-note PDFs, sources and integrity records. The integrated deck remains in progress.
+The [presentation archive](presentation/README.md) contains all seven approved modules, sixteen figures, paired English notes and two complete sixteen-page PDF collections. The [English presentation plan](presentation/PLAN.md) proposes the course delivery and rehearsal sequence. The collections are unabridged materials; timed selection and rehearsal remain pending. Presentation planning and materials were contributed by Zhang Hanyang (student ID 1240036026).
 
 ## Project records
 

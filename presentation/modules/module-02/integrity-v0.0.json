@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "scope": "All Module 02 archive files except this self-referential integrity inventory.",
+  "created_date": "2026-11-27",
+  "files": [
+    {
+      "path": "assets/module-02-instrumentation-v0.1.png",
+      "bytes": 299133,
+      "sha256": "31eb18129edee7aa4d62acd0a9981f01179d2794ce71ce930eef214ce72bad92"
+    },
+    {
+      "path": "assets/module-02-runtime-allocator-v0.1.png",
+      "bytes": 255445,
+      "sha256": "80d3623e85e944fa4b556cf0a164428658e092dd7977e221a00603dc36b41e6e"
+    },
+    {
+      "path": "assets/module-02-shadow-memory-v0.1.png",
+      "bytes": 240358,
+      "sha256": "d88212a76b58f075100c6d9390c9883dbdde25a7182f83be33069ffbea3d823b"
+    },
+    {
+      "path": "data/conceptual-example-v0.1.json",
+      "bytes": 1000,
+      "sha256": "3e4201c15c5e2e918185d557046fa5dd5f49700f8c50b68da112eac295f10e38"
+    },
+    {
+      "path": "module.json",
+      "bytes": 6187,
+      "sha256": "998b258fa0098551983d5ec8512b81c881848e650a19d7b478edc64914c0d778"
+    },
+    {
+      "path": "output/pdf/module-02-speaker-notes-en-v0.0.pdf",
+      "bytes": 992596,
+      "sha256": "153405081bb966571a09e212364c4a5cffd40e85d130e83a079d8f23cf852510"
+    },
+    {
+      "path": "provenance/approved-chinese-narration-v0.0.json",
+      "bytes": 5653,
+      "sha256": "ef06fba3c702de144c7371929ab1064f64b0af23256420cc440fe9451ab43986"
+    },
+    {
+      "path": "provenance/archive-v0.0.json",
+      "bytes": 1736,
+      "sha256": "f0f1d70eaa6da55445fafad2d184367e937272c69eeafc6785711a83c0f1c442"
+    },
+    {
+      "path": "provenance/figure-rebuild-proof-v0.0.json",
+      "bytes": 1111,
+      "sha256": "04b1869aa07eca032320e83d62684d26d6acb103341c360d5d778f52b42b3d77"
+    },
+    {
+      "path": "provenance/preview-generation-v0.1.json",
+      "bytes": 2089,
+      "sha256": "53a70cc488374b6aa50792033ab8b35c227dcb14d46690d3e8ab4604c1d1a8d5"
+    },
+    {
+      "path": "provenance/preview-review-v0.0.json",
+      "bytes": 1924,
+      "sha256": "6277d015ebec8aec316f7dc86712dbd2789aa627e027e331c269b0e4cea62224"
+    },
+    {
+      "path": "provenance/source-paper-v0.0.json",
+      "bytes": 1268,
+      "sha256": "452f8b78c9a6ddc4c81cc02fe936ad2095f4987fb9361f46f2c9495826c8a45a"
+    },
+    {
+      "path": "source/build-module-02-figures-v0.1.py",
+      "bytes": 12923,
+      "sha256": "69ecf568e95211baf6555817262179480e5fc0fa2e9b572ffc1508d31d2a4447"
+    },
+    {
+      "path": "speaker-notes/build-speaker-notes.py",
+      "bytes": 7870,
+      "sha256": "ce627ceaf9d0f428d60d9df252f07f024e6dd99940ea25e4175c9699f3be25a1"
+    },
+    {
+      "path": "speaker-notes/generation-v0.0.json",
+      "bytes": 1823,
+      "sha256": "23b6499efc221cec461716472fce05f44a711b7b64de44d5395a649c964af37e"
+    },
+    {
+      "path": "speaker-notes/source-v0.0.json",
+      "bytes": 11653,
+      "sha256": "a258202f326bedcf105fbccc9bd5fb353acdd62cc0c8c40a549b4f8c7dd81613"
+    },
+    {
+      "path": "speaker-notes/translation-review-v0.0.json",
+      "bytes": 15848,
+      "sha256": "ce8ddbde1901c0f90115a3f477729d49af11b63d8874db9b682cec68e34ee58e"
+    },
+    {
+      "path": "speaker-notes/validation-v0.0.json",
+      "bytes": 1434,
+      "sha256": "3760e67865c380c45dd787272dd467f959e89c4f11777d2b9d2bb587fbf497ef"
+    },
+    {
+      "path": "speaker-notes/visual-review-v0.0.json",
+      "bytes": 2052,
+      "sha256": "e4f9799022fbce9b109925f39e7d8979760e89e84009cdf829ab8abf964fe847"
+    },
+    {
+      "path": "version-archive.json",
+      "bytes": 1584,
+      "sha256": "238dc8d3d631d8cbc69ce2508bc22f6bfcb3c086a7b451fb46ec103594d3ecbb"
+    },
+    {
+      "path": "versions/module-v0.0.json",
+      "bytes": 6187,
+      "sha256": "998b258fa0098551983d5ec8512b81c881848e650a19d7b478edc64914c0d778"
+    }
+  ]
+}

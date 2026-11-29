@@ -1,0 +1,47 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "figure_id": "design-and-summary",
+      "asset": "assets/module-06-design-and-summary-v0.1.png",
+      "image_sha256": "d3e0c6e512c726e28085d4a44051c1be512fb266241648652372ab4e204a2b2e",
+      "image_bounds_pt": [
+        42.0,
+        294.01,
+        526.0,
+        295.88
+      ],
+      "narration_bottom_pt": 244.89
+    },
+    {
+      "page": 2,
+      "figure_id": "program-effects",
+      "asset": "assets/module-06-program-effects-v0.1.png",
+      "image_sha256": "70e75ec7c0eca16a33d4d0407bb701dfa2f68beb4079b80ba46f8e991e930205",
+      "image_bounds_pt": [
+        42.0,
+        294.01,
+        526.0,
+        295.88
+      ],
+      "narration_bottom_pt": 363.89
+    }
+  ],
+  "fonts": [
+    {
+      "alias": "Body",
+      "filename": "Times New Roman.ttf",
+      "sha256": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3"
+    },
+    {
+      "alias": "BodyBold",
+      "filename": "Times New Roman Bold.ttf",
+      "sha256": "50f5b1f27b7d34621090e437e8b1dd4510a22d2823fc876b3286bed327b64bbb"
+    }
+  ],
+  "page_size_pt": [
+    1190.5511811023623,
+    841.8897637795277
+  ],
+  "reportlab_version": "4.4.9"
+}

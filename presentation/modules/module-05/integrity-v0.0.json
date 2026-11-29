@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "scope": "Module05 archive files except this self-referential inventory; actual final copy verified separately.",
+  "created_date": "2026-11-27",
+  "files": [
+    {
+      "path": "assets/module-05-hardware-compiler-v0.1.png",
+      "bytes": 285731,
+      "sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca"
+    },
+    {
+      "path": "assets/module-05-treeadd-evidence-v0.2.png",
+      "bytes": 343738,
+      "sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4"
+    },
+    {
+      "path": "data/figure-values-v0.0.json",
+      "bytes": 15821,
+      "sha256": "ac3624b30e80b44036b618084011be67f4023a6e9ca9db65204e9dc9d8ec4ab7"
+    },
+    {
+      "path": "module.json",
+      "bytes": 6004,
+      "sha256": "38c8035bed326db8b382f1782873b1726079c2db9f92427e0ead4071281779ab"
+    },
+    {
+      "path": "output/pdf/module-05-speaker-notes-en-v0.0.pdf",
+      "bytes": 804145,
+      "sha256": "731e3927fc3ceaf46a38e20773d757ee6cc0a7554b3bb60d4e4c24f087c0a47f"
+    },
+    {
+      "path": "provenance/archive-v0.0.json",
+      "bytes": 3024,
+      "sha256": "da9dca8927d01bff651c2a7d8b38c7eb46e3e3db27aca87fb021b09078bc4f9c"
+    },
+    {
+      "path": "provenance/figure-rebuild-proof-v0.0.json",
+      "bytes": 5323,
+      "sha256": "bd6541e7ca49382fa73c406a8d8abf8088572f0defec0d123f14b02f00d186aa"
+    },
+    {
+      "path": "provenance/preview-generation-v0.2.json",
+      "bytes": 22259,
+      "sha256": "aa78b049bf68f490035945cba491c6b96cdcc5cdb5771a4d8ede586131e2e717"
+    },
+    {
+      "path": "provenance/preview-verification-v0.2.json",
+      "bytes": 957,
+      "sha256": "b61927c7ca0076c9912ff82c9ed865ae4b2b55e526e8ad73888d559675f1bd18"
+    },
+    {
+      "path": "source/build-module-05-figures-v0.0.py",
+      "bytes": 18477,
+      "sha256": "3d6dda73e65b18e5aad06a69394a28f1cc47f9655df29c1394ca8d68bbce75fd"
+    },
+    {
+      "path": "speaker-notes/build-speaker-notes.py",
+      "bytes": 7676,
+      "sha256": "4ae106aa6f9bc0012a483d8717f9971bca3b225ae63e5994db9cc600bb4ecd02"
+    },
+    {
+      "path": "speaker-notes/generation-v0.0.json",
+      "bytes": 6719,
+      "sha256": "686afc3b0243531e39ce370c50c398521277c48343f51329c09eb014c8deaa61"
+    },
+    {
+      "path": "speaker-notes/portability-render-proof-v0.0.json",
+      "bytes": 874,
+      "sha256": "b2358f3fcb024b1978ba5a30d15f113f1672a27eaacab3ac50c716c289aebec8"
+    },
+    {
+      "path": "speaker-notes/source-v0.0.json",
+      "bytes": 8523,
+      "sha256": "46dc5635c1f54b10fcf4b8947626efb6f6574f9ada8cf622569351259c17b1b1"
+    },
+    {
+      "path": "speaker-notes/translation-review-v0.0.json",
+      "bytes": 3020,
+      "sha256": "3200716860e64c0fbac81efbd0e87e19f404e75a131b3f56dcadeb05144d34ac"
+    },
+    {
+      "path": "speaker-notes/validation-v0.0.json",
+      "bytes": 2789,
+      "sha256": "b2182f83dda5bacb6032e118cffaca16933b27b202d058e96d280de0159c08cc"
+    },
+    {
+      "path": "speaker-notes/visual-review-v0.0.json",
+      "bytes": 3420,
+      "sha256": "135b1dbd3d43602a4c722897a6b34f9107e46653d69bbf09989d9f7b55bd76b8"
+    },
+    {
+      "path": "version-archive.json",
+      "bytes": 1715,
+      "sha256": "384a3a85e14813de564c0264f9defda052a1af5a9c4ba7825e44eddcf8a92665"
+    },
+    {
+      "path": "versions/module-v0.0.json",
+      "bytes": 6004,
+      "sha256": "38c8035bed326db8b382f1782873b1726079c2db9f92427e0ead4071281779ab"
+    }
+  ]
+}

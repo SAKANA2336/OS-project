@@ -1,0 +1,24 @@
+{
+  "asset_id": "paper-addresssanitizer-atc12-2012",
+  "title": "AddressSanitizer: A Fast Address Sanity Checker",
+  "authors": [
+    "Konstantin Serebryany",
+    "Derek Bruening",
+    "Alexander Potapenko",
+    "Dmitry Vyukov"
+  ],
+  "publisher": "USENIX Association",
+  "venue": "2012 USENIX Annual Technical Conference (ATC '12)",
+  "publication_date": "2012-06",
+  "official_landing_page": "https://www.usenix.org/conference/atc12/addresssanitizer-fast-address-sanity-checker",
+  "source_url": "https://www.usenix.org/system/files/conference/atc12/atc12-final39.pdf",
+  "retrieved_at": "2026-11-13 (Asia/Shanghai)",
+  "logical_path": ".local/sources/papers/addresssanitizer-atc12-2012.pdf",
+  "bytes": 218424,
+  "sha256": "adf8b68d3dfeb8fac172e16e4e985a806226a9f904708c12a101d2b765b758e7",
+  "pages": 10,
+  "access_status": "downloaded_and_verified",
+  "license_note": "Publicly accessible conference paper retained as a local research copy; redistribution or publication rights are not assumed.",
+  "intended_use": "Source reading and project replication planning",
+  "archive_note": "Source metadata only. Original paper PDF and private Chinese study translation are not bundled. All archived diagrams are project-created interpretations of sections 3.1-3.3."
+}

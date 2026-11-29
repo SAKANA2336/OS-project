@@ -1,0 +1,53 @@
+{
+  "allocation_bytes": 10,
+  "application_base": "0x1000 (illustrative)",
+  "start_alignment_bytes": 8,
+  "displayed_offsets": [
+    0,
+    23
+  ],
+  "trailing_displayed_bytes": "redzone",
+  "shadow_classes": [
+    0,
+    2,
+    "negative"
+  ],
+  "aligned_access_examples": [
+    {
+      "object_offset": 9,
+      "bytes": 1,
+      "allowed": true
+    },
+    {
+      "object_offset": 10,
+      "bytes": 1,
+      "allowed": false
+    },
+    {
+      "object_offset": 8,
+      "bytes": 2,
+      "allowed": true
+    },
+    {
+      "object_offset": 8,
+      "bytes": 4,
+      "allowed": false
+    },
+    {
+      "object_offset": 0,
+      "bytes": 8,
+      "allowed": true
+    },
+    {
+      "object_offset": 8,
+      "bytes": 8,
+      "allowed": false
+    },
+    {
+      "object_offset": 16,
+      "bytes": 1,
+      "allowed": false
+    }
+  ],
+  "private_note": "The illustrative negative marker -1 is used only in this verifier; diagrams label the class <0 and do not assign a real poison-tag value."
+}

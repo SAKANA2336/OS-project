@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "scope": "All compilation files except this self-referential integrity inventory. Source module inputs are separately pinned by the source manifest.",
+  "created_date": "2026-11-27",
+  "files": [
+    {
+      "path": "compilation.json",
+      "bytes": 3617,
+      "sha256": "349b0e882477ce272094e7c9858ba3e9bda78656b7d3ba5f5a7b55b2367ec761"
+    },
+    {
+      "path": "output/pdf/seven-modules-figures-only-v0.0.pdf",
+      "bytes": 9312279,
+      "sha256": "6e6855910d1c5b0a60efbbd7946b6c8798893506df609ce81230d69eb1734a76"
+    },
+    {
+      "path": "output/pdf/seven-modules-with-speaker-notes-en-v0.0.pdf",
+      "bytes": 10636882,
+      "sha256": "889f4462a102b6c36f4f26b21a797181fc5fdb1de80dbc24dba07b782bdcfe6c"
+    },
+    {
+      "path": "provenance/authorization-v0.0.json",
+      "bytes": 819,
+      "sha256": "69940b1fde6a80f894406d8e4be97ae6725eb789bee0c114a516ab43f40c8103"
+    },
+    {
+      "path": "provenance/generation-v0.0.json",
+      "bytes": 17809,
+      "sha256": "3a5b0ecec02e07d739844216fb8dace11bfb4ced3d7768a4eeaa51b3e240a7f4"
+    },
+    {
+      "path": "provenance/preparation-attempt-a01.json",
+      "bytes": 553,
+      "sha256": "e88258d756d4ed0f2e49bec525c9afb1c8e7cc553885b674d42c17fb0284e1a6"
+    },
+    {
+      "path": "provenance/source-review-v0.0.json",
+      "bytes": 33669,
+      "sha256": "3e648eaf804bf6e502b2bc4700d7b8ed3b95f7582ff52c0b14bdfe086ebf50c5"
+    },
+    {
+      "path": "source/build-seven-module-compilation-v0.0.py",
+      "bytes": 7478,
+      "sha256": "119793396596cec5dae51e3425786f580361b01e4794725dedfa0a189687edae"
+    },
+    {
+      "path": "source/source-manifest-v0.0.json",
+      "bytes": 24802,
+      "sha256": "cc002ece32e5d15027bcd8dfad19bae6a6fd86ad6181c1478605d32dd4a17bfa"
+    },
+    {
+      "path": "source/validate-seven-module-compilation-v0.0.py",
+      "bytes": 4945,
+      "sha256": "e0cc4bdcdb9f0ea25dcc1b4833aebd41771586879b77092a701a610f5ac7751d"
+    },
+    {
+      "path": "validation/content-and-geometry-v0.0.json",
+      "bytes": 9120,
+      "sha256": "3ad096bc09368ae390782cd6ab5b58865a21514d4948b5f66d8cb9483d374cb0"
+    },
+    {
+      "path": "validation/figures-visual-review-v0.0.json",
+      "bytes": 14406,
+      "sha256": "ab410271665c852c064c7abb74a974b361f2fe75fe4d588df7e001e59e47af41"
+    },
+    {
+      "path": "validation/notes-visual-review-v0.0.json",
+      "bytes": 12414,
+      "sha256": "9bde0302ed66f032920eba38a17c92a3f3c615a6dabf451a39ee15d3108e416b"
+    },
+    {
+      "path": "validation/rebuild-proof-v0.0.json",
+      "bytes": 419,
+      "sha256": "afcd120ab97ac9256a87a0e337d3aa7e460f46dc90d15b2edae461b6801dc07a"
+    },
+    {
+      "path": "validation/root-acceptance-v0.0.json",
+      "bytes": 1155,
+      "sha256": "8821ca37f4975124041139bf6149ac16a2dec1c06fbe6ab018a8d9e0b8d4b0fe"
+    },
+    {
+      "path": "version-archive.json",
+      "bytes": 1941,
+      "sha256": "7f25cc6427e5e4ac856fe3cb430acaf8159fa9b6b352d766cf84267185b42322"
+    },
+    {
+      "path": "versions/compilation-v0.0.json",
+      "bytes": 3617,
+      "sha256": "349b0e882477ce272094e7c9858ba3e9bda78656b7d3ba5f5a7b55b2367ec761"
+    }
+  ]
+}

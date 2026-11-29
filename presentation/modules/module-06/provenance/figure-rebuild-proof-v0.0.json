@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "scope": "Static figure regeneration from original frozen exp-002 records; no measurement",
+  "builder": "source/build-module-06-figures-v0.1.py",
+  "builder_sha256": "88bd020cd581b640c477e3cdaf34cac188897c4089a79c5dab31e5ace2667800",
+  "outputs": [
+    {
+      "asset": "assets/module-06-design-and-summary-v0.1.png",
+      "sha256": "d3e0c6e512c726e28085d4a44051c1be512fb266241648652372ab4e204a2b2e",
+      "byte_identical": true
+    },
+    {
+      "asset": "assets/module-06-program-effects-v0.1.png",
+      "sha256": "70e75ec7c0eca16a33d4d0407bb701dfa2f68beb4079b80ba46f8e991e930205",
+      "byte_identical": true
+    }
+  ]
+}

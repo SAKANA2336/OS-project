@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-27",
+  "status": "unarchived_preview",
+  "source_paper": {
+    "logical_path": ".local/sources/papers/addresssanitizer-atc12-2012.pdf",
+    "sha256": "adf8b68d3dfeb8fac172e16e4e985a806226a9f904708c12a101d2b765b758e7",
+    "sections": [
+      "3.1",
+      "3.2",
+      "3.3"
+    ]
+  },
+  "output_size_px": [
+    3200,
+    1800
+  ],
+  "font_hashes": {
+    "Times New Roman.ttf": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3",
+    "Times New Roman Bold.ttf": "50f5b1f27b7d34621090e437e8b1dd4510a22d2823fc876b3286bed327b64bbb"
+  },
+  "builder_sha256": "69ecf568e95211baf6555817262179480e5fc0fa2e9b572ffc1508d31d2a4447",
+  "outputs": [
+    {
+      "pdf": "module-02-shadow-memory-preview-v0.1.pdf",
+      "pdf_sha256": "4983496d909b655d2c33f77bc2c5756663897340713a8e736480b29625c0bb9f",
+      "png": "module-02-shadow-memory-preview-v0.1.png",
+      "png_sha256": "d88212a76b58f075100c6d9390c9883dbdde25a7182f83be33069ffbea3d823b",
+      "text_marks": 46
+    },
+    {
+      "pdf": "module-02-instrumentation-preview-v0.1.pdf",
+      "pdf_sha256": "54c05ccb8f85cef621c3ad674da0b6aecfa1d1e74a010b11601b6ac35ff234f6",
+      "png": "module-02-instrumentation-preview-v0.1.png",
+      "png_sha256": "31eb18129edee7aa4d62acd0a9981f01179d2794ce71ce930eef214ce72bad92",
+      "text_marks": 31
+    },
+    {
+      "pdf": "module-02-runtime-allocator-preview-v0.1.pdf",
+      "pdf_sha256": "5743d52b7cadeee0ba98bb16e1407f2064f4f45b684ec645b81e87b3f0114acf",
+      "png": "module-02-runtime-allocator-preview-v0.1.png",
+      "png_sha256": "80d3623e85e944fa4b556cf0a164428658e092dd7977e221a00603dc36b41e6e",
+      "text_marks": 27
+    }
+  ],
+  "checks": {
+    "model_examples": "seven aligned known-answer cases passed",
+    "shadow_group_mapping": "passed",
+    "text_bounds_and_pairwise_text_overlap": "passed"
+  },
+  "scope": "Background interpretation only; no experiment, new empirical claim, formal module archive or Git operation.",
+  "ai_assistance": "AI-assisted conceptual design, English labels, Chinese narration and deterministic vector rendering."
+}

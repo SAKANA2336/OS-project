@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "date": "2026-11-27",
+  "source": "source-v0.0.json",
+  "source_sha256": "b1ac09b7eb096034bf6db0722f2993a5b1860db4958b98b68d5a185551fbf3f5",
+  "review_method": "Independent paragraph-by-paragraph bilingual and scientific-scope review",
+  "paragraph_counts": [
+    5,
+    4
+  ],
+  "complete_paragraph_pairs": 9,
+  "checks": [
+    "All approved Chinese paragraphs preserved exactly",
+    "64 B / 32 B denominator preserved",
+    "Same binary within each program/batch and single configuration factor preserved",
+    "Three independent VM batches, five timings per arm/program/batch and equal program weighting preserved",
+    "Batch means, sample SD and all percentages unchanged",
+    "Mixed directions for em3d and mst retained",
+    "No added memory-use, detection-rate, allocator-padding or causal-mechanism claim"
+  ],
+  "result": "No correction required."
+}

@@ -1,0 +1,84 @@
+{
+  "module_id": "module-07",
+  "translation_version": "v0.0",
+  "date": "2026-11-27",
+  "status": "translation_complete_technical_self_review_passed",
+  "source": {
+    "logical_path": ".local/presentation-build/modules-01-07-preview-v0.1/narration-zh-v0.1.json",
+    "file_sha256": "da114e25b1782fe6483a71a20e00a492aa5d9b8ad39631735fbd5ed814d5811b",
+    "module_id": "module-07",
+    "image": "module-07-conclusions-and-lessons-v0.1.png",
+    "paragraph_count": 5,
+    "hash_method": "SHA-256 of the exact source UTF-8 paragraph string, without normalization or an added newline",
+    "paragraph_sha256": [
+      {
+        "paragraph_number": 1,
+        "sha256": "fddd36d95f16d8f78be765ab5f04e7b9786b1a9ad0e4e019a105bcd7eb1f0bf3"
+      },
+      {
+        "paragraph_number": 2,
+        "sha256": "428ace5aa6e7d5ec184ea5826647646c6ff52a2dcda386704fb6fdf5f4df628d"
+      },
+      {
+        "paragraph_number": 3,
+        "sha256": "9056bbf123d432f85dff2312cd5e034623a6e8ac23997fc7db5b12c32f18d6da"
+      },
+      {
+        "paragraph_number": 4,
+        "sha256": "05b386b88ab0df60675f5e39981144cf5b031ace16e4a781a69092b4a252da95"
+      },
+      {
+        "paragraph_number": 5,
+        "sha256": "b0c78f5a904996d0ab5c4c49736c806b6a73afdd67c41a09710c0c7cd29ddd68"
+      }
+    ]
+  },
+  "title_zh": "第七部分：结论、局限与经验",
+  "paragraphs_zh": [
+    "回到开头的主实验问题。在我们的ARM64虚拟机和六个Olden程序上，ASan与普通版本的套件耗时倍率为2.2705加减0.0151。这里是三个独立VM批次的均值与样本标准差，每批先对六个程序的倍率等权平均。三个批次都支持预设的开销增加方向；由于设置不同，这不能作为原论文SPEC平均数值已被复现的证据。",
+    "扩展实验中，64 B配置相对32 B配置的套件耗时倍率为1.0799加减0.0035，六程序等权平均倍率对应增加约7.99%。这说明在当前受控设置下，红区配置会影响运行时间；逐程序响应不同，不能把这个平均值理解为每个程序都会增加同样的开销。",
+    "差异分析也带来一个方法上的经验：需要通过分阶段计时和受控对照，把猜测逐步变成可检查的证据。例如，treeadd的额外耗时主要集中在构造阶段，复用相同普通目标文件、仅链接ASan运行时的对照已经出现了大部分增量。不过，这个对照仍然包含运行时、拦截器、分配与布局等多种影响，不能将结果归为某一个内部机制的纯成本。",
+    "本次结论限于所测平台、六个工作负载和墙钟耗时。我们没有测量内存用量或错误检出率，跨机器复验也仍待完成。后续可以先由另一位组员按公开入口在不同机器复验，再把内存与检测能力作为独立问题设计实验。这些是后续建议，不属于已经完成的结果。",
+    "最后，我们希望保留的结论是：评估ASan的性能成本时，应把工作负载、运行时配置和测量范围一起说明。套件平均值能够概括结果，逐程序数据与受控诊断则帮助我们理解这个平均值的适用边界。"
+  ],
+  "paragraphs_en": [
+    "Let us return to the main experiment question posed at the start. In our ARM64 VM and six Olden programs, the ASan-to-baseline suite runtime ratio was 2.2705 ± 0.0151. We report the mean and sample standard deviation across three independent VM batches; within each batch, we first took an equal-weight average of the six program ratios. All three batches support the prespecified direction of increased overhead. Because the settings differ, this is not evidence that the original paper's SPEC average has been numerically reproduced.",
+    "In the extension, the suite runtime ratio for the 64 B ASan configuration relative to the 32 B ASan configuration was 1.0799 ± 0.0035. The equal-weight mean of the six program ratios corresponds to an execution-time increase of approximately 7.99%. This shows that redzone configuration affects execution time under the current controlled settings. Responses differ by program, so this average should not be interpreted as an identical overhead increase for every program.",
+    "The discrepancy analysis also offers a methodological lesson: phase-level timing and controlled comparisons are needed to turn speculation into checkable evidence step by step. For example, most of treeadd's additional time occurred during construction, and a control that reused the same baseline object files and added the ASan runtime at link time already showed most of the increase. However, this control still combines runtime, interceptor, allocation, and layout effects, so the result cannot be attributed to the pure cost of any one internal mechanism.",
+    "Our conclusions are limited to the tested platform, six workloads, and wall-clock time. We did not measure memory usage or bug-detection rates, and replay on another machine remains pending. As future work, another group member could first repeat the experiment on a different machine using the public reproduction workflow. Memory usage and detection capability could then be studied as separate experimental questions. These are suggestions for future work, not completed results.",
+    "Finally, our takeaway is that ASan's performance cost should be reported together with the workload, runtime configuration, and measurement scope. A suite average summarizes the results, while per-program data and controlled diagnostics help us understand the boundaries of that summary."
+  ],
+  "technical_review": {
+    "status": "passed",
+    "coverage": "All five source paragraphs translated one-to-one and Chinese preserved verbatim.",
+    "checks": [
+      {
+        "id": "main-denominator-and-scope",
+        "status": "passed",
+        "detail": "2.2705 ± 0.0151 is ASan divided by the uninstrumented baseline in the specified ARM64/six-Olden setting. It is not claimed to numerically reproduce the original SPEC result."
+      },
+      {
+        "id": "independent-units",
+        "status": "passed",
+        "detail": "The main statistic explicitly states mean and sample SD across three independent VM batch means, with the six program ratios equally weighted within each batch. The extension retains the same across-batch mean ± sample SD meaning; no n=180 claim is introduced."
+      },
+      {
+        "id": "extension-denominator",
+        "status": "passed",
+        "detail": "1.0799 ± 0.0035 uses the 64 B ASan configuration over the 32 B ASan configuration. Approximate 7.99% applies to the six-program equal-weight mean ratio, not to every program or the ratio of pooled total times."
+      },
+      {
+        "id": "diagnostic-causality-boundary",
+        "status": "passed",
+        "detail": "Most treeadd increment is localized to construction. The baseline-object/runtime-linked control is described as a combined runtime/interceptor/allocation/layout contrast; no pure allocator or pure check-cost attribution is made."
+      },
+      {
+        "id": "limits-and-future-status",
+        "status": "passed",
+        "detail": "Tested platform, workloads and wall-clock scope remain explicit. Memory use and detection rates were not evaluated here, cross-machine replay remains pending, and all proposed next steps are explicitly future suggestions rather than completed work."
+      }
+    ],
+    "corrections_required": []
+  },
+  "boundary_note": "This file is a temporary translation and review only. It does not archive figures, change scientific claims, or authorize new experiments or Git operations."
+}

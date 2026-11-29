@@ -1,0 +1,71 @@
+{
+  "controlled_object_id": "module-05-speaker-notes-visual-review",
+  "exact_version": "v0.0",
+  "status": "pass",
+  "reviewed_at": "2026-11-26T17:25:55.745573+00:00",
+  "scope": "Independent visual inspection of both final candidate PNG page renders and read-only PDF geometry/image-resolution checks. Translation review is separate.",
+  "source_pdf": "output/pdf/module-05-speaker-notes-en-v0.0.pdf",
+  "source_pdf_sha256": "5c456f96042ce21bbc5f2041439f01b150f4859c063e1260d6e2ead6ac816144",
+  "bilingual_source": "speaker-notes/source-v0.0.json",
+  "bilingual_source_sha256": "46dc5635c1f54b10fcf4b8947626efb6f6574f9ada8cf622569351259c17b1b1",
+  "layout": "A3 landscape; corresponding figure left, English narration right; consistent Times-style typography and headers/footers.",
+  "page_count": 2,
+  "pages": [
+    {
+      "page_number": 1,
+      "render_path": "qa/page-1.png",
+      "render_sha256": "ca8997d62c7d627c3ae742d9e954de1eec3292ac6b10cba232052a879e137fbf",
+      "media_box_points": [
+        1190.551,
+        841.8898
+      ],
+      "embedded_figures": [
+        {
+          "width_pixels": 3840,
+          "height_pixels": 2160,
+          "bits_per_component": 8
+        }
+      ],
+      "figure_matches_page_topic": true,
+      "narration_complete_and_legible": true,
+      "cues_clear_and_separate_from_narration": true,
+      "no_text_image_or_footer_overlap": true,
+      "no_clipping_or_overflow_observed": true
+    },
+    {
+      "page_number": 2,
+      "render_path": "qa/page-2.png",
+      "render_sha256": "9f7f1357ab6e032cd285adae212894f1d7ba19c6f9274dd5b8d6895fe132bb5f",
+      "media_box_points": [
+        1190.551,
+        841.8898
+      ],
+      "embedded_figures": [
+        {
+          "width_pixels": 3840,
+          "height_pixels": 2160,
+          "bits_per_component": 8
+        }
+      ],
+      "figure_matches_page_topic": true,
+      "narration_complete_and_legible": true,
+      "cues_clear_and_separate_from_narration": true,
+      "no_text_image_or_footer_overlap": true,
+      "no_clipping_or_overflow_observed": true
+    }
+  ],
+  "page_1_findings": [
+    "The treeadd three-panel figure corresponds to the full page-1 narration, including separate panel (a), (b), and (c) cues.",
+    "The complete long narration ends above the footer with visible separation; no final line is clipped.",
+    "Original-main omission analysis and independent diagnostic data remain clearly distinguished.",
+    "Formal main result retains all six programs; 1.6 percent is explicitly relative to B; runtime effect is not described as allocator-only cost."
+  ],
+  "page_2_findings": [
+    "The hardware/compiler comparison figure corresponds to the page-2 environmental-boundary narration.",
+    "The shorter narration leaves clear white space and does not conflict with figure notes or footer.",
+    "The prose states that hardware/compiler contributions were not separately measured and does not attribute the paper-local gap to either factor alone."
+  ],
+  "image_legibility": "Both PDF figures retain 3840 x 2160 embedded raster resolution; detailed labels remain available when zooming. No raster blur or malformed glyphs observed in the reviewed renders.",
+  "mandatory_fixes": [],
+  "operations": "Read-only repository and candidate inspection; only this temporary review JSON created. No experiment, VM, compilation, PDF/image alteration, repository write or archival operation."
+}

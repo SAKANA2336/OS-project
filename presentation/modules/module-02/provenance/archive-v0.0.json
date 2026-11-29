@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-27",
+  "authorization": "帮我将这三张图片以及对应的英文讲稿归档",
+  "status": "approved_pngs_and_corresponding_english_narration",
+  "input_preview": ".local/presentation-build/module-02-preview-v0.1/",
+  "approved_chinese_source_sha256": "ef06fba3c702de144c7371929ab1064f64b0af23256420cc440fe9451ab43986",
+  "figure_copy_policy": "Preserve approved PNG bytes exactly; remove preview from the module-owned filenames only.",
+  "figures": [
+    {
+      "id": "shadow-memory",
+      "path": "assets/module-02-shadow-memory-v0.1.png",
+      "sha256": "d88212a76b58f075100c6d9390c9883dbdde25a7182f83be33069ffbea3d823b",
+      "bytes": 240358
+    },
+    {
+      "id": "instrumentation",
+      "path": "assets/module-02-instrumentation-v0.1.png",
+      "sha256": "31eb18129edee7aa4d62acd0a9981f01179d2794ce71ce930eef214ce72bad92",
+      "bytes": 299133
+    },
+    {
+      "id": "runtime-allocator",
+      "path": "assets/module-02-runtime-allocator-v0.1.png",
+      "sha256": "80d3623e85e944fa4b556cf0a164428658e092dd7977e221a00603dc36b41e6e",
+      "bytes": 255445
+    }
+  ],
+  "included": [
+    "Three approved v0.1 PNGs",
+    "Opening and 11-paragraph complete English translation in a three-page A3 landscape PDF",
+    "Bilingual source, conceptual example, builders, source metadata, version and review records"
+  ],
+  "excluded": [
+    "Earlier previews",
+    "Standalone preview PDF exports",
+    "Original paper and course PDFs",
+    "Private Chinese study translation",
+    "Fonts and runtime dependencies",
+    "Experiments, commits, pushes and tags"
+  ],
+  "source_scope": "Paper design background, not new experimental evidence.",
+  "release_status": "Local work-repository archive only."
+}

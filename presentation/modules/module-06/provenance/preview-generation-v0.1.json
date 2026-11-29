@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-27",
+  "status": "unarchived_preview",
+  "scientific_source": "exp-002-v0-2-20261118t170938z",
+  "source_hashes": {
+    "results/exp-002-v0-2-20261118t170938z/summary.json": "ac0267acbcf2fef3294e4f6badd902037277a20c32eefa9e4562c47c0fb1373e",
+    "experiments/exp-002/PLAN.md": "a9694a652dcba283f4ce3674b532721eebc96900ace676cb6984766bef13d79d",
+    "runs/run-20261118t171710z-exp-002-a01/guest-evidence/data/run-20261118t171710z-exp-002-a01/metrics/records.json": "31c48df6250d744dc5028f1748c8f6e26f2df9793ca71ed39c7276c2435b3166",
+    "runs/run-20261118t171927z-exp-002-a02/guest-evidence/data/run-20261118t171927z-exp-002-a02/metrics/records.json": "5d9c69ba2f7be1aa7c903adc14c6c12eedfe994e805aeb755371fe9410ec03fb",
+    "runs/run-20261118t172144z-exp-002-a03/guest-evidence/data/run-20261118t172144z-exp-002-a03/metrics/records.json": "0a43c8ee036371b1d7df46672b74dfa1d8499a7417038fb63745e1531bb9ca0f"
+  },
+  "font_hashes": {
+    "Times New Roman.ttf": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3",
+    "Times New Roman Bold.ttf": "50f5b1f27b7d34621090e437e8b1dd4510a22d2823fc876b3286bed327b64bbb"
+  },
+  "builder_sha256": "88bd020cd581b640c477e3cdaf34cac188897c4089a79c5dab31e5ace2667800",
+  "outputs": [
+    {
+      "pdf": "module-06-design-and-summary-preview-v0.1.pdf",
+      "png": "module-06-design-and-summary-preview-v0.1.png",
+      "pdf_sha256": "9e91f0f411d0bd2b23181598a8f976c06b93f6e3a07d3c57184095027c122de3",
+      "png_sha256": "d3e0c6e512c726e28085d4a44051c1be512fb266241648652372ab4e204a2b2e",
+      "text_marks": 31
+    },
+    {
+      "pdf": "module-06-program-effects-preview-v0.1.pdf",
+      "png": "module-06-program-effects-preview-v0.1.png",
+      "pdf_sha256": "2891c532bfe0c7d509ca9014b1c4d1de28af1ef47dfc011c4aaed6b7bd7fea32",
+      "png_sha256": "70e75ec7c0eca16a33d4d0407bb701dfa2f68beb4079b80ba46f8e991e930205",
+      "text_marks": 35
+    }
+  ],
+  "checks": {
+    "raw_record_entries": 216,
+    "timed_observations": 180,
+    "excluded_warmups": 36,
+    "independent_vm_batches": 3,
+    "same_binary_within_program_batch": true,
+    "only_requested_option_differences": [
+      "redzone",
+      "max_redzone"
+    ],
+    "all_raw_times_and_aggregate_values_recomputed": true,
+    "text_bounding_boxes_and_pairwise_overlap_checks": "passed"
+  },
+  "scope": "Local visual drafts; no new measurement, claim revision, formal module archive or Git operation."
+}

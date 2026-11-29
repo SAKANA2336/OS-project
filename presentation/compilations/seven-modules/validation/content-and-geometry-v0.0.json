@@ -1,0 +1,290 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "manifest_sha256": "cc002ece32e5d15027bcd8dfad19bae6a6fd86ad6181c1478605d32dd4a17bfa",
+  "pdfs": [
+    {
+      "file": "seven-modules-with-speaker-notes-en-v0.0.pdf",
+      "sha256": "889f4462a102b6c36f4f26b21a797181fc5fdb1de80dbc24dba07b782bdcfe6c",
+      "pages": 16
+    },
+    {
+      "file": "seven-modules-figures-only-v0.0.pdf",
+      "sha256": "6e6855910d1c5b0a60efbbd7946b6c8798893506df609ce81230d69eb1734a76",
+      "pages": 16
+    }
+  ],
+  "navigation": [
+    {
+      "file": "seven-modules-with-speaker-notes-en-v0.0.pdf",
+      "module_bookmarks": 7,
+      "figure_bookmarks": 16,
+      "module_start_pages": [
+        1,
+        2,
+        5,
+        10,
+        12,
+        14,
+        16
+      ]
+    },
+    {
+      "file": "seven-modules-figures-only-v0.0.pdf",
+      "module_bookmarks": 7,
+      "figure_bookmarks": 16,
+      "module_start_pages": [
+        1,
+        2,
+        5,
+        10,
+        12,
+        14,
+        16
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "global_page": 1,
+      "module_id": "module-01",
+      "figure_id": "motivation-and-questions",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "f361d8a1143ec9dfce2e1be2a7c0a959dd6e11a6eae3bb4234eadf7a6d678cfd",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "1 / 16"
+    },
+    {
+      "global_page": 2,
+      "module_id": "module-02",
+      "figure_id": "shadow-memory",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "d88212a76b58f075100c6d9390c9883dbdde25a7182f83be33069ffbea3d823b",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "2 / 16"
+    },
+    {
+      "global_page": 3,
+      "module_id": "module-02",
+      "figure_id": "instrumentation",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "31eb18129edee7aa4d62acd0a9981f01179d2794ce71ce930eef214ce72bad92",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "3 / 16"
+    },
+    {
+      "global_page": 4,
+      "module_id": "module-02",
+      "figure_id": "runtime-allocator",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "80d3623e85e944fa4b556cf0a164428658e092dd7977e221a00603dc36b41e6e",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "4 / 16"
+    },
+    {
+      "global_page": 5,
+      "module_id": "module-03",
+      "figure_id": "experimental-workflow",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "a085d93147a2cfac6196e032090d3905075292e453d5ffeeae74f6ab67852cee",
+      "source_dimensions_px": [
+        1903,
+        826
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "5 / 16"
+    },
+    {
+      "global_page": 6,
+      "module_id": "module-03",
+      "figure_id": "settings-comparison",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "aa9ac121a87801ee8ecc078a398fce3b9aad7bcf7b07dc0cdf98cf5f688b6fd2",
+      "source_dimensions_px": [
+        1536,
+        1024
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "6 / 16"
+    },
+    {
+      "global_page": 7,
+      "module_id": "module-03",
+      "figure_id": "sampling-structure",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "78466d4051da963f59a67bf6665c33b8ef58e874f846586eeb931657bc553c0f",
+      "source_dimensions_px": [
+        1536,
+        1024
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "7 / 16"
+    },
+    {
+      "global_page": 8,
+      "module_id": "module-03",
+      "figure_id": "statistical-aggregation",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "bbfb5eea30a0933fdfce16908a5f39caadc0737f71f1e6bd43437814d1a74f67",
+      "source_dimensions_px": [
+        1672,
+        941
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "8 / 16"
+    },
+    {
+      "global_page": 9,
+      "module_id": "module-03",
+      "figure_id": "olden-workloads",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "293cd227c33c1f2219c4165e0ed442bdddec45ec3bae36789e8f3ec4bd6337f9",
+      "source_dimensions_px": [
+        1536,
+        1024
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "9 / 16"
+    },
+    {
+      "global_page": 10,
+      "module_id": "module-04",
+      "figure_id": "main-batch-summary",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "b6c4a1218960577c41b81ff9a83a55f166e5694e5f966dd87296f0343169b23e",
+      "source_dimensions_px": [
+        3445,
+        2278
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "10 / 16"
+    },
+    {
+      "global_page": 11,
+      "module_id": "module-04",
+      "figure_id": "program-runtime-ratios",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "ac4a49f2351c146572566d706e7749b589c1ffcc07415ec404ddde22c3ef464c",
+      "source_dimensions_px": [
+        2800,
+        1875
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "11 / 16"
+    },
+    {
+      "global_page": 12,
+      "module_id": "module-05",
+      "figure_id": "treeadd-evidence",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4",
+      "source_dimensions_px": [
+        3840,
+        2160
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "12 / 16"
+    },
+    {
+      "global_page": 13,
+      "module_id": "module-05",
+      "figure_id": "hardware-compiler",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca",
+      "source_dimensions_px": [
+        3840,
+        2160
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "13 / 16"
+    },
+    {
+      "global_page": 14,
+      "module_id": "module-06",
+      "figure_id": "design-and-summary",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "d3e0c6e512c726e28085d4a44051c1be512fb266241648652372ab4e204a2b2e",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "14 / 16"
+    },
+    {
+      "global_page": 15,
+      "module_id": "module-06",
+      "figure_id": "program-effects",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "70e75ec7c0eca16a33d4d0407bb701dfa2f68beb4079b80ba46f8e991e930205",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "15 / 16"
+    },
+    {
+      "global_page": 16,
+      "module_id": "module-07",
+      "figure_id": "conclusions-and-lessons",
+      "all_original_notes_text_retained": true,
+      "both_pdfs_image_pixels": "exact_match",
+      "image_sha256": "22b289a68c0a5bd2eaf002bfc09c68ea576ed51fa243fbed730838d011685c94",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "figures_only_has_no_narration": true,
+      "aspect_ratio_and_page_bounds": "passed",
+      "global_footer": "16 / 16"
+    }
+  ],
+  "scope": "All original source-page text except the replaced local footer counter is retained exactly after whitespace normalization. Both output PDFs embed the exact original image pixels. The figures-only PDF adds only the page counter, without narration."
+}

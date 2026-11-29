@@ -1,0 +1,119 @@
+{
+  "controlled_object_id": "presentation-module-06",
+  "exact_version": "v0.0",
+  "document_role": "current_module_index",
+  "status": "draft",
+  "title_zh": "模块六：红区配置扩展实验",
+  "title_en": "Module 6: Heap-redzone configuration extension",
+  "created_date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "archive_ref": "version-archive.json",
+  "figures": [
+    {
+      "id": "design-and-summary",
+      "exact_version": "v0.1",
+      "formats": {
+        "png": {
+          "path": "assets/module-06-design-and-summary-v0.1.png",
+          "sha256": "d3e0c6e512c726e28085d4a44051c1be512fb266241648652372ab4e204a2b2e",
+          "bytes": 289117
+        }
+      },
+      "dimensions_px": [
+        3200,
+        1800
+      ],
+      "title_en": "Controlled comparison and overall result",
+      "title_zh": "单因素设计与总体结果",
+      "source_campaign": "exp-002-v0-2-20261118t170938z",
+      "source_builder": "source/build-module-06-figures-v0.1.py",
+      "source_builder_sha256": "88bd020cd581b640c477e3cdaf34cac188897c4089a79c5dab31e5ace2667800",
+      "source_values": "data/figure-values-v0.1.json",
+      "archive_receipt": "provenance/archive-v0.0.json",
+      "approval": "The user explicitly accepted both latest v0.1 PNGs and requested their archival with corresponding English narration on 2026-11-27.",
+      "scope": "Heap-redzone configuration and wall-clock runtime only."
+    },
+    {
+      "id": "program-effects",
+      "exact_version": "v0.1",
+      "formats": {
+        "png": {
+          "path": "assets/module-06-program-effects-v0.1.png",
+          "sha256": "70e75ec7c0eca16a33d4d0407bb701dfa2f68beb4079b80ba46f8e991e930205",
+          "bytes": 224728
+        }
+      },
+      "dimensions_px": [
+        3200,
+        1800
+      ],
+      "title_en": "Workload-dependent effects",
+      "title_zh": "六程序的响应差异",
+      "source_campaign": "exp-002-v0-2-20261118t170938z",
+      "source_builder": "source/build-module-06-figures-v0.1.py",
+      "source_builder_sha256": "88bd020cd581b640c477e3cdaf34cac188897c4089a79c5dab31e5ace2667800",
+      "source_values": "data/figure-values-v0.1.json",
+      "archive_receipt": "provenance/archive-v0.0.json",
+      "approval": "The user explicitly accepted both latest v0.1 PNGs and requested their archival with corresponding English narration on 2026-11-27.",
+      "scope": "Heap-redzone configuration and wall-clock runtime only."
+    }
+  ],
+  "presentation_order": [
+    "design-and-summary",
+    "program-effects"
+  ],
+  "next_allowed_version": "v0.1",
+  "major_version_authorization": "absent",
+  "completion": {
+    "figure_count": 2,
+    "figures": "approved_pngs_archived",
+    "speaker_notes": "english_pdf_archived",
+    "integrated_deck": "not_created"
+  },
+  "archive_policy": "Only the two approved v0.1 PNGs and complete corresponding English narration; one figure per notes page. Necessary bilingual source, data, builders, integrity and review records accompany the archive.",
+  "authorization": "好的，帮我将这两张图以及对应的英文讲稿归档",
+  "ai_assistance": "AI-assisted translation, PDF layout and verification; approved figure bytes preserved.",
+  "release_status": "Local work archive; no commit, push or tag.",
+  "source_builder": "source/build-module-06-figures-v0.1.py",
+  "source_builder_sha256": "88bd020cd581b640c477e3cdaf34cac188897c4089a79c5dab31e5ace2667800",
+  "data_record": "data/figure-values-v0.1.json",
+  "source_hashes": {
+    "results/exp-002-v0-2-20261118t170938z/summary.json": "ac0267acbcf2fef3294e4f6badd902037277a20c32eefa9e4562c47c0fb1373e",
+    "experiments/exp-002/PLAN.md": "a9694a652dcba283f4ce3674b532721eebc96900ace676cb6984766bef13d79d",
+    "runs/run-20261118t171710z-exp-002-a01/guest-evidence/data/run-20261118t171710z-exp-002-a01/metrics/records.json": "31c48df6250d744dc5028f1748c8f6e26f2df9793ca71ed39c7276c2435b3166",
+    "runs/run-20261118t171927z-exp-002-a02/guest-evidence/data/run-20261118t171927z-exp-002-a02/metrics/records.json": "5d9c69ba2f7be1aa7c903adc14c6c12eedfe994e805aeb755371fe9410ec03fb",
+    "runs/run-20261118t172144z-exp-002-a03/guest-evidence/data/run-20261118t172144z-exp-002-a03/metrics/records.json": "0a43c8ee036371b1d7df46672b74dfa1d8499a7417038fb63745e1531bb9ca0f"
+  },
+  "speaker_notes": {
+    "exact_version": "v0.0",
+    "language": "en",
+    "status": "complete_local_archive",
+    "pdf": "output/pdf/module-06-speaker-notes-en-v0.0.pdf",
+    "source": "speaker-notes/source-v0.0.json",
+    "builder": "speaker-notes/build-speaker-notes.py",
+    "generation_record": "speaker-notes/generation-v0.0.json",
+    "pdf_sha256": "1425b060022b04e386bee090df6be308c64d358f3f0e0fb95ed16ef80a67eea6",
+    "pages": 2,
+    "chinese_english_paragraph_pairs": 9,
+    "figure_mapping": [
+      {
+        "figure_number": 1,
+        "page": 1,
+        "figure_id": "design-and-summary",
+        "image": "assets/module-06-design-and-summary-v0.1.png",
+        "image_sha256": "d3e0c6e512c726e28085d4a44051c1be512fb266241648652372ab4e204a2b2e"
+      },
+      {
+        "figure_number": 2,
+        "page": 2,
+        "figure_id": "program-effects",
+        "image": "assets/module-06-program-effects-v0.1.png",
+        "image_sha256": "70e75ec7c0eca16a33d4d0407bb701dfa2f68beb4079b80ba46f8e991e930205"
+      }
+    ]
+  },
+  "archive_receipt": "provenance/archive-v0.0.json",
+  "generation_record": "provenance/preview-generation-v0.1.json",
+  "reproduction_review": "provenance/figure-rebuild-proof-v0.0.json",
+  "integrity_manifest": "integrity-v0.0.json"
+}

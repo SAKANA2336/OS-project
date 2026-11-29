@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-27",
+  "status": "passed_preview_review",
+  "preview_version": "v0.1",
+  "generation_record": "generation-v0.1.json",
+  "generation_sha256": "53a70cc488374b6aa50792033ab8b35c227dcb14d46690d3e8ab4604c1d1a8d5",
+  "narration_source": "narration-zh-v0.0.json",
+  "narration_sha256": "ef06fba3c702de144c7371929ab1064f64b0af23256420cc440fe9451ab43986",
+  "paragraph_count": 11,
+  "visual_review": {
+    "root": "All three complete renders inspected. Corrected instrumentation render inspected again; other two identical to reviewed v0.0. No clipping, overlap or obscured arrows.",
+    "independent": "All three figures passed after v0.1 clarifies pending access and char-buffer offsets."
+  },
+  "technical_review": {
+    "independent": "Paper sections 3.1-3.3 and all 11 narration paragraphs reviewed. Added explicit 1/2/4/8-byte N-aligned scope. Mapping ratio, signed tags, quarantine lifecycle and experiment bridge passed.",
+    "alignment_correction_applied": true
+  },
+  "checks": {
+    "png_size": "3 x 3200x1800",
+    "pdf_pages": "3 x 1 at 1200x675 pt",
+    "embedded_fonts": "Times New Roman regular and bold",
+    "formula_and_examples": "passed",
+    "source_paper_sha256": "unchanged",
+    "prior_preview": "preserved",
+    "unchanged_module_05_06_inventory_files": 39,
+    "formal_module_02_archive": "absent"
+  },
+  "revision_from_v0.0": {
+    "reason": "Independent review identified ambiguity in the top instrumentation flow box.",
+    "changes": [
+      "Pending read / write explicitly precedes the actual access.",
+      "10-byte char buffer identifies byte-sized indexing."
+    ],
+    "unchanged_figures": [
+      "shadow-memory",
+      "runtime-allocator"
+    ],
+    "scientific_protocol_effect": "none",
+    "rerun_needed": false
+  },
+  "scope": "Conceptual background previews and Chinese narration only. No formal module archive, English-notes PDF, experiment, commit, push or tag."
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "both_pdfs_rebuilt_byte_identically": true,
+  "files": [
+    {
+      "file": "seven-modules-with-speaker-notes-en-v0.0.pdf",
+      "sha256": "889f4462a102b6c36f4f26b21a797181fc5fdb1de80dbc24dba07b782bdcfe6c"
+    },
+    {
+      "file": "seven-modules-figures-only-v0.0.pdf",
+      "sha256": "6e6855910d1c5b0a60efbbd7946b6c8798893506df609ce81230d69eb1734a76"
+    }
+  ]
+}

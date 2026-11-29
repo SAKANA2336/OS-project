@@ -1,0 +1,64 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "figure_id": "shadow-memory",
+      "asset": "assets/module-02-shadow-memory-v0.1.png",
+      "image_sha256": "d88212a76b58f075100c6d9390c9883dbdde25a7182f83be33069ffbea3d823b",
+      "image_bounds_pt": [
+        42.0,
+        294.01,
+        526.0,
+        295.88
+      ],
+      "narration_bottom_pt": 325.89
+    },
+    {
+      "page": 2,
+      "figure_id": "instrumentation",
+      "asset": "assets/module-02-instrumentation-v0.1.png",
+      "image_sha256": "31eb18129edee7aa4d62acd0a9981f01179d2794ce71ce930eef214ce72bad92",
+      "image_bounds_pt": [
+        42.0,
+        294.01,
+        526.0,
+        295.88
+      ],
+      "narration_bottom_pt": 325.89
+    },
+    {
+      "page": 3,
+      "figure_id": "runtime-allocator",
+      "asset": "assets/module-02-runtime-allocator-v0.1.png",
+      "image_sha256": "80d3623e85e944fa4b556cf0a164428658e092dd7977e221a00603dc36b41e6e",
+      "image_bounds_pt": [
+        42.0,
+        294.01,
+        526.0,
+        295.88
+      ],
+      "narration_bottom_pt": 325.89
+    }
+  ],
+  "fonts": [
+    {
+      "alias": "Body",
+      "filename": "Times New Roman.ttf",
+      "sha256": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3"
+    },
+    {
+      "alias": "BodyBold",
+      "filename": "Times New Roman Bold.ttf",
+      "sha256": "50f5b1f27b7d34621090e437e8b1dd4510a22d2823fc876b3286bed327b64bbb"
+    }
+  ],
+  "page_size_pt": [
+    1190.5511811023623,
+    841.8897637795277
+  ],
+  "reportlab_version": "4.4.9",
+  "pdf_sha256": "153405081bb966571a09e212364c4a5cffd40e85d130e83a079d8f23cf852510",
+  "source_sha256": "a258202f326bedcf105fbccc9bd5fb353acdd62cc0c8c40a549b4f8c7dd81613",
+  "builder_sha256": "ce627ceaf9d0f428d60d9df252f07f024e6dd99940ea25e4175c9699f3be25a1",
+  "deterministic_rebuild": "byte_identical"
+}

@@ -1,0 +1,147 @@
+{
+  "artifact_id": "module-05-speaker-notes-en",
+  "exact_version": "v0.0",
+  "status": "complete_local_archive",
+  "created_date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "language": "en",
+  "authorization": "可以，帮我归档这两张图片以及对应讲稿的英文版，讲稿与每一页一一对应",
+  "pdf": {
+    "path": "output/pdf/module-05-speaker-notes-en-v0.0.pdf",
+    "sha256": "731e3927fc3ceaf46a38e20773d757ee6cc0a7554b3bb60d4e4c24f087c0a47f",
+    "bytes": 804145,
+    "pages": 2,
+    "page_format": "A3 landscape; approved figure left, English narration right; Module 3/4 format"
+  },
+  "source": {
+    "path": "speaker-notes/source-v0.0.json",
+    "sha256": "46dc5635c1f54b10fcf4b8947626efb6f6574f9ada8cf622569351259c17b1b1",
+    "spoken_paragraphs": [
+      11,
+      4
+    ],
+    "english_word_counts": [
+      327,
+      154
+    ],
+    "contents": "Accepted Chinese spoken narration, corresponding complete English translation, pointing cues and two figure hashes/page mapping."
+  },
+  "builder": {
+    "path": "speaker-notes/build-speaker-notes.py",
+    "sha256": "4ae106aa6f9bc0012a483d8717f9971bca3b225ae63e5994db9cc600bb4ecd02",
+    "dependencies": [
+      "Python 3",
+      "ReportLab",
+      "Pillow"
+    ],
+    "rebuild_command": "python3 -B presentation/modules/module-05/speaker-notes/build-speaker-notes.py --output /tmp/module-05-speaker-notes-en-rebuilt.pdf",
+    "overwrite_policy": "Refuses existing output; checks figure SHA against module index before generation.",
+    "font_portability": "Embeds Times New Roman when available; explicit --font-dir accepted. Otherwise uses bundled Vera. Exact bytes require recorded fonts and ReportLab version.",
+    "path_portability": "ImageReader embeds original pixels; image XObject IDs are independent of the source file location.",
+    "typography": "Times New Roman 14 pt with19 pt leading,5 pt paragraph spacing; pointing cues10.5pt; same A3 dimensions and column placement as Modules3/4."
+  },
+  "figure_mapping": [
+    {
+      "figure_number": 1,
+      "page": 1,
+      "figure_id": "treeadd-evidence",
+      "image": "assets/module-05-treeadd-evidence-v0.2.png",
+      "image_sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4"
+    },
+    {
+      "figure_number": 2,
+      "page": 2,
+      "figure_id": "hardware-compiler",
+      "image": "assets/module-05-hardware-compiler-v0.1.png",
+      "image_sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca"
+    }
+  ],
+  "source_hashes": {
+    "results/analysis-001-20261125t210036z-a02/prespecified.csv": "23e25dd23b36d10b4f3949ca34f1ce8a889be43d84d7fae42e5b6bda6a8ab5e4",
+    "results/analysis-001-20261125t210036z-a02/leave-one-out.csv": "4fbaf6eaa6f0e08b72f757e3a88d640c6e2a8c6feb717f448b6c581eae88cda8",
+    "results/diagnostic-treeadd-001-20261126t131353z/summary.json": "3b946c43401f7243ed25e9870f2820028ba43eabe72b4b60e52185fdfb0a94f5",
+    "results/diagnostic-treeadd-001-20261126t131353z/arm-stage-summary.csv": "b1d6fe09486a3fed5988a3f355a36e59d33c16310751b5ac03c737d0d2ab039a",
+    "results/diagnostic-treeadd-001-20261126t131353z/batch-arm-stages.csv": "9470485ccfad109eee933f9bddb73eba51e3bc58be44a42e2a2be0355392f4c3",
+    "results/diagnostic-treeadd-001-20261126t131353z/contrast-stage-summary.csv": "8b67e0e971975e7877803d538b161ea8c563d381712946d9cd90d141382d4d4b",
+    "results/diagnostic-treeadd-001-20261126t131353z/acceptance.json": "22051eca92744d92fcdaf162be552d2631affe45b39a8772f36bf60abc49eba3",
+    "presentation/modules/module-03/speaker-notes/source-v0.0.json": "0df495906a2b1f5c58179ba170893dfacae2194b75c4072e23fee24f86eb630b",
+    "presentation/modules/module-04/source/build-program-ratios-v0.0.py": "54241a51e3c76b197395067fbc19553fcf3e00e8ce5e8852425a74cd7d4f44c5",
+    "presentation/modules/module-04/data/program-runtime-ratios-v0.0.json": "69d9caa613e85aba5ff1327510696ce025d868d158f612ce272cd3707b73b8b5"
+  },
+  "build_environment": {
+    "pages": [
+      {
+        "page": 1,
+        "figure_id": "treeadd-evidence",
+        "asset": "assets/module-05-treeadd-evidence-v0.2.png",
+        "image_sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4",
+        "image_bounds_pt": [
+          42.0,
+          294.01,
+          526.0,
+          295.88
+        ],
+        "narration_bottom_pt": 62.89
+      },
+      {
+        "page": 2,
+        "figure_id": "hardware-compiler",
+        "asset": "assets/module-05-hardware-compiler-v0.1.png",
+        "image_sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca",
+        "image_bounds_pt": [
+          42.0,
+          294.01,
+          526.0,
+          295.88
+        ],
+        "narration_bottom_pt": 439.89
+      }
+    ],
+    "fonts": [
+      {
+        "alias": "Body",
+        "filename": "Times New Roman.ttf",
+        "sha256": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3"
+      },
+      {
+        "alias": "BodyBold",
+        "filename": "Times New Roman Bold.ttf",
+        "sha256": "50f5b1f27b7d34621090e437e8b1dd4510a22d2823fc876b3286bed327b64bbb"
+      }
+    ],
+    "page_size_pt": [
+      1190.5511811023623,
+      841.8897637795277
+    ],
+    "reportlab_version": "4.4.9"
+  },
+  "validation": {
+    "translation": "Independent review passed15 Chinese/English paragraph pairs without required changes.",
+    "structure": "Exactly2 pages,2 bookmarks,correct page numbers,all15 paragraphs and3 panel-pointing cues present.",
+    "images": "The2 embedded RGB images match the2 approved3840x2160 PNG assets pixel for pixel.",
+    "fonts": "Regular and bold Times New Roman fonts embedded.",
+    "visual": "Independent review passed both Poppler page renders. Final ImageReader portability correction produces byte-identical page PNG renders; proof retained.",
+    "deterministic_rebuild": "Byte-identical PDF from the same recorded fonts/toolchain; installed-path check recorded during acceptance.",
+    "records": [
+      "speaker-notes/translation-review-v0.0.json",
+      "speaker-notes/visual-review-v0.0.json",
+      "speaker-notes/validation-v0.0.json",
+      "speaker-notes/portability-render-proof-v0.0.json"
+    ]
+  },
+  "preview_renders": [
+    {
+      "page": 1,
+      "logical_local_qa": "qa/page-1.png",
+      "sha256": "ca8997d62c7d627c3ae742d9e954de1eec3292ac6b10cba232052a879e137fbf",
+      "archived": false
+    },
+    {
+      "page": 2,
+      "logical_local_qa": "qa/page-2.png",
+      "sha256": "9f7f1357ab6e032cd285adae212894f1d7ba19c6f9274dd5b8d6895fe132bb5f",
+      "archived": false
+    }
+  ],
+  "ai_assistance": "English translation, PDF layout and automated verification assisted by AI. User-approved scientific content and figures preserved."
+}

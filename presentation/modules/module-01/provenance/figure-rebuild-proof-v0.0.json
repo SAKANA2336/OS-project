@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "figure_id": "motivation-and-questions",
+  "archived_png": "assets/module-01-motivation-and-questions-v0.1.png",
+  "sha256": "f361d8a1143ec9dfce2e1be2a7c0a959dd6e11a6eae3bb4234eadf7a6d678cfd",
+  "byte_identical": true,
+  "command": "python3 source/build-opening-conclusion-figures-v0.1.py --root <work-repository> --out <fresh-temporary-directory>",
+  "builder_sha256": "f86b430ce84992f021843401e93842d22cc8bb1408cc364d5cc550f39397eedc",
+  "shared_builder_scope": "The unchanged original builder regenerates both approved previews. Only this module-owned PNG is archived in this module. The other temporary output is not a module asset.",
+  "requirements": "Original source tree at recorded logical paths/hashes, Python 3, ReportLab, Poppler and recorded fonts. No VM or benchmark is run."
+}

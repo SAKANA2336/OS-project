@@ -1,0 +1,38 @@
+{
+  "artifact_id": "module-07-speaker-notes-en",
+  "exact_version": "v0.0",
+  "language": "en",
+  "created_date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "basis": "Complete English translation of the 5 user-approved Chinese paragraphs, paired with the corresponding approved PNG in its own module. Reference notes are not spoken.",
+  "authorization": "帮我归档这两张图片及对应讲稿到各自部分",
+  "ai_assistance": "AI-assisted translation, PDF layout and verification; independent cross review retained.",
+  "sections": [
+    {
+      "number": 1,
+      "id": "conclusions-and-lessons",
+      "title": "Conclusions and lessons",
+      "title_zh": "第七部分：结论、局限与经验",
+      "image": "assets/module-07-conclusions-and-lessons-v0.1.png",
+      "image_sha256": "22b289a68c0a5bd2eaf002bfc09c68ea576ed51fa243fbed730838d011685c94",
+      "zh": [
+        "回到开头的主实验问题。在我们的ARM64虚拟机和六个Olden程序上，ASan与普通版本的套件耗时倍率为2.2705加减0.0151。这里是三个独立VM批次的均值与样本标准差，每批先对六个程序的倍率等权平均。三个批次都支持预设的开销增加方向；由于设置不同，这不能作为原论文SPEC平均数值已被复现的证据。",
+        "扩展实验中，64 B配置相对32 B配置的套件耗时倍率为1.0799加减0.0035，六程序等权平均倍率对应增加约7.99%。这说明在当前受控设置下，红区配置会影响运行时间；逐程序响应不同，不能把这个平均值理解为每个程序都会增加同样的开销。",
+        "差异分析也带来一个方法上的经验：需要通过分阶段计时和受控对照，把猜测逐步变成可检查的证据。例如，treeadd的额外耗时主要集中在构造阶段，复用相同普通目标文件、仅链接ASan运行时的对照已经出现了大部分增量。不过，这个对照仍然包含运行时、拦截器、分配与布局等多种影响，不能将结果归为某一个内部机制的纯成本。",
+        "本次结论限于所测平台、六个工作负载和墙钟耗时。我们没有测量内存用量或错误检出率，跨机器复验也仍待完成。后续可以先由另一位组员按公开入口在不同机器复验，再把内存与检测能力作为独立问题设计实验。这些是后续建议，不属于已经完成的结果。",
+        "最后，我们希望保留的结论是：评估ASan的性能成本时，应把工作负载、运行时配置和测量范围一起说明。套件平均值能够概括结果，逐程序数据与受控诊断则帮助我们理解这个平均值的适用边界。"
+      ],
+      "en": [
+        "Let us return to the main experiment question posed at the start. In our ARM64 VM and six Olden programs, the ASan-to-baseline suite runtime ratio was 2.2705 ± 0.0151. We report the mean and sample standard deviation across three independent VM batches; within each batch, we first took an equal-weight average of the six program ratios. All three batches support the prespecified direction of increased overhead. Because the settings differ, this is not evidence that the original paper's SPEC average has been numerically reproduced.",
+        "In the extension, the suite runtime ratio for the 64 B ASan configuration relative to the 32 B ASan configuration was 1.0799 ± 0.0035. The equal-weight mean of the six program ratios corresponds to an execution-time increase of approximately 7.99%. This shows that redzone configuration affects execution time under the current controlled settings. Responses differ by program, so this average should not be interpreted as an identical overhead increase for every program.",
+        "The discrepancy analysis also offers a methodological lesson: phase-level timing and controlled comparisons are needed to turn speculation into checkable evidence step by step. For example, most of treeadd's additional time occurred during construction, and a control that reused the same baseline object files and added the ASan runtime at link time already showed most of the increase. However, this control still combines runtime, interceptor, allocation, and layout effects, so the result cannot be attributed to the pure cost of any one internal mechanism.",
+        "Our conclusions are limited to the tested platform, six workloads, and wall-clock time. We did not measure memory usage or bug-detection rates, and replay on another machine remains pending. As future work, another group member could first repeat the experiment on a different machine using the public reproduction workflow. Memory usage and detection capability could then be studied as separate experimental questions. These are suggestions for future work, not completed results.",
+        "Finally, our takeaway is that ASan's performance cost should be reported together with the workload, runtime configuration, and measurement scope. A suite average summarizes the results, while per-program data and controlled diagnostics help us understand the boundaries of that summary."
+      ],
+      "reference_notes": [
+        "Original formal exp-001/exp-002 summaries; separate treeadd diagnostic and interpretation.",
+        "Both ratios use mean +/- sample SD across three independent VM batch means. Future work remains proposed."
+      ]
+    }
+  ]
+}

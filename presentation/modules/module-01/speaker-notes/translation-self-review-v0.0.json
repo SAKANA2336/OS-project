@@ -1,0 +1,63 @@
+{
+  "artifact_id": "module-01-translation-v0.0",
+  "module_id": "module-01",
+  "exact_version": "v0.0",
+  "date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "status": "complete_translation_pending_cross_review",
+  "title_zh": "第一部分：研究问题、论文贡献与复现范围",
+  "source": {
+    "logical_path": ".local/presentation-build/modules-01-07-preview-v0.1/narration-zh-v0.1.json",
+    "sha256": "da114e25b1782fe6483a71a20e00a492aa5d9b8ad39631735fbd5ed814d5811b",
+    "paragraph_selector": "modules[module_id=module-01].paragraphs_zh",
+    "paragraphs": 4
+  },
+  "zh": [
+    "我们研究的是2012年USENIX ATC论文AddressSanitizer。它关注C和C++程序中的越界访问与堆内存释放后使用。这些错误会影响系统软件的可靠性，并可能带来安全问题。检测工具需要在发现错误的能力与额外运行成本之间作出取舍。",
+    "ASan把编译阶段的插桩与专门的运行时支持结合起来，目标是在检测这些错误的同时降低开销。论文Figure 2报告，SPEC CPU2006中C/C++基准程序的平均耗时增加约73%，也就是原来的1.73倍。这个结果为我们的时间开销研究提供了参照。",
+    "我们的主实验使用现代LLVM中的ASan，在ARM64 Linux虚拟机和六个Olden程序上，比较启用ASan与普通版本的墙钟耗时，并观察程序之间的差异。扩展实验进一步比较两组都启用ASan、同一批次内每个程序使用同一份二进制时，32 B与64 B堆红区配置请求对耗时的影响。",
+    "由于平台、工具链和工作负载都与2012年的实验存在差异，我们检验的是这些设置下的方法与开销方向，不预先要求得到相同的SPEC数值。接下来先解释ASan如何通过影子内存、插桩和运行时分配器完成检测，再介绍我们的实验设计与结果。"
+  ],
+  "en": [
+    "We study AddressSanitizer, a paper published at USENIX ATC 2012. It addresses out-of-bounds accesses and heap use-after-free in C and C++ programs. These errors can undermine the reliability of systems software and may pose security risks. Memory-error detection tools must balance their ability to find errors against the additional execution cost.",
+    "ASan combines compile-time instrumentation with specialized runtime support, aiming to reduce overhead while detecting these errors. Figure 2 of the paper reports an average execution-time increase of approximately 73% for the C/C++ benchmarks in SPEC CPU2006, equivalent to a runtime ratio of 1.73. This result provides a reference for our runtime-overhead study.",
+    "Our main experiment uses ASan from a modern LLVM toolchain to compare wall-clock execution time between ASan-enabled and baseline versions of six Olden programs in an ARM64 Linux virtual machine, while also examining differences across programs. The extension then examines the runtime effects of the requested 32 B and 64 B heap-redzone configurations, with ASan enabled in both configurations and the same binary used for each program within the same batch.",
+    "The platform, toolchain, and workloads all differ from those in the 2012 experiments. Our focus is therefore on reproducing the comparison method and testing the direction of overhead under our settings; numerical agreement with the SPEC result is not a prespecified requirement. We will first explain how ASan performs detection through shadow memory, instrumentation, and the runtime allocator, and then present our experimental design and results."
+  ],
+  "paragraph_hashes": [
+    {
+      "number": 1,
+      "zh_sha256": "a3e56a21a945d7b720848c882a06c740f6729b77defb2ce0b8e459d8bccb9a0e",
+      "en_sha256": "e495e8ed793a65319209605f291e0824be2435f640c7188c41b6693552bbfef2"
+    },
+    {
+      "number": 2,
+      "zh_sha256": "80049c60344772a26565bd89f4001afbac1a04cb2c287c06a7a1c0b5dd90945f",
+      "en_sha256": "71d81c2974238e4b63d73934d6829414c7d8b12e7c9f0e8cdad2fd1a788828b3"
+    },
+    {
+      "number": 3,
+      "zh_sha256": "234f2942203f53ad08b6bc762cbf0e8263adf007cd66af58b9912b4e42a54811",
+      "en_sha256": "316129cf02ef9ce04b84b0e8261a36db0a37c847819822de6a761dfede76d289"
+    },
+    {
+      "number": 4,
+      "zh_sha256": "0548c321bbc1f1751ec9837e03e93aa5b3322118ea62adf9febb36e5cf569cea",
+      "en_sha256": "0d8dec36efdee54b4c09df167471b3e85f66e8687397bb23c747cb8709e4c048"
+    }
+  ],
+  "technical_self_review": {
+    "status": "pass",
+    "checks": [
+      "Chinese paragraphs copied byte-for-byte at the UTF-8 string level from the approved source; no rewriting or omitted paragraph.",
+      "Paper title, USENIX ATC 2012, C/C++ scope, out-of-bounds accesses and heap use-after-free retained.",
+      "SPEC CPU2006 is limited to its C/C++ benchmarks; a 73% execution-time increase is rendered as a runtime ratio of 1.73.",
+      "The main comparison is ASan-enabled versus baseline wall-clock runtime on six Olden programs in an ARM64 Linux VM.",
+      "The extension keeps ASan enabled in both requested redzone configurations; the same binary condition is per program within a batch.",
+      "The 32 B and 64 B quantities are requested configurations, not claims about measured physical allocator padding.",
+      "Method reproduction and local overhead direction are distinguished from numerical agreement with the original SPEC result.",
+      "The transition to shadow memory, instrumentation and runtime allocator, then experimental design and results, is complete."
+    ]
+  },
+  "actions": "Read-only repository inspection and translation. Only this designated temporary JSON was written; no repository file, experiment or Git state was changed."
+}

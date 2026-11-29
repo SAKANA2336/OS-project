@@ -1,0 +1,90 @@
+{
+  "controlled_object_id": "presentation-seven-module-compilation",
+  "exact_version": "v0.0",
+  "document_role": "current_compilation_index",
+  "status": "complete",
+  "created_date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "title_en": "Complete seven-module AddressSanitizer replication materials",
+  "title_zh": "AddressSanitizer复现：完整七部分文档",
+  "authorization": "现在，我们已经完成了全部的七个部分，我现在想要两份完整的文档，第一份是包含展示图和右侧英文讲稿的完整的包含七部分的文档，第二份是仅包含左侧展示图的完整七部分的文档。",
+  "archive_ref": "version-archive.json",
+  "source_manifest": "source/source-manifest-v0.0.json",
+  "source_manifest_sha256": "cc002ece32e5d15027bcd8dfad19bae6a6fd86ad6181c1478605d32dd4a17bfa",
+  "builder": "source/build-seven-module-compilation-v0.0.py",
+  "builder_sha256": "119793396596cec5dae51e3425786f580361b01e4794725dedfa0a189687edae",
+  "validator": "source/validate-seven-module-compilation-v0.0.py",
+  "outputs": [
+    {
+      "id": "figures-and-english-narration",
+      "path": "output/pdf/seven-modules-with-speaker-notes-en-v0.0.pdf",
+      "sha256": "889f4462a102b6c36f4f26b21a797181fc5fdb1de80dbc24dba07b782bdcfe6c",
+      "bytes": 10636882,
+      "pages": 16,
+      "page_layout": "A3 landscape, figure left and English narration right",
+      "page_order": "source/source-manifest-v0.0.json"
+    },
+    {
+      "id": "figures-only",
+      "path": "output/pdf/seven-modules-figures-only-v0.0.pdf",
+      "sha256": "6e6855910d1c5b0a60efbbd7946b6c8798893506df609ce81230d69eb1734a76",
+      "bytes": 9312279,
+      "pages": 16,
+      "page_layout": "16:9 landscape, one original figure per page with uniform contain scaling",
+      "page_order": "source/source-manifest-v0.0.json"
+    }
+  ],
+  "module_ranges": [
+    {
+      "module_id": "module-01",
+      "first_page": 1,
+      "last_page": 1,
+      "source_module_version": "v0.0"
+    },
+    {
+      "module_id": "module-02",
+      "first_page": 2,
+      "last_page": 4,
+      "source_module_version": "v0.0"
+    },
+    {
+      "module_id": "module-03",
+      "first_page": 5,
+      "last_page": 9,
+      "source_module_version": "v0.2"
+    },
+    {
+      "module_id": "module-04",
+      "first_page": 10,
+      "last_page": 11,
+      "source_module_version": "v0.3"
+    },
+    {
+      "module_id": "module-05",
+      "first_page": 12,
+      "last_page": 13,
+      "source_module_version": "v0.0"
+    },
+    {
+      "module_id": "module-06",
+      "first_page": 14,
+      "last_page": 15,
+      "source_module_version": "v0.0"
+    },
+    {
+      "module_id": "module-07",
+      "first_page": 16,
+      "last_page": 16,
+      "source_module_version": "v0.0"
+    }
+  ],
+  "generation_record": "provenance/generation-v0.0.json",
+  "acceptance": "validation/root-acceptance-v0.0.json",
+  "integrity_manifest": "integrity-v0.0.json",
+  "next_allowed_version": "v0.1",
+  "major_version_authorization": "absent",
+  "content_policy": "Unabridged assembly of all 16 approved pages. Source images, English narration, source module order, original image proportions and the original source archives are preserved. Only continuous counters and compilation navigation are added.",
+  "delivery_scope": "Complete materials compilation. Timing and selection for a five-minute talk have not been revised here.",
+  "ai_assistance": "AI-assisted assembly, source validation and independent full-page visual review; no new scientific content or translation.",
+  "release_status": "Local work archive only; no Git operation."
+}

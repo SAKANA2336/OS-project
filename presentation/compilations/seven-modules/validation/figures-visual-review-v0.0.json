@@ -1,0 +1,355 @@
+{
+  "review_id": "seven-module-figures-visual-review",
+  "exact_version": "v0.0",
+  "status": "pass",
+  "scope": "Independent visual review of all 16 full-page renders plus four contact sheets; approved-source identity, exact embedded RGB pixels, proportional containment, counters and bookmark/page-label mapping checked independently. No repository files modified.",
+  "pdf": "output/pdf/seven-modules-figures-only-v0.0.pdf",
+  "pdf_sha256": "6e6855910d1c5b0a60efbbd7946b6c8798893506df609ce81230d69eb1734a76",
+  "page_count": 16,
+  "module_start_pages": [
+    1,
+    2,
+    5,
+    10,
+    12,
+    14,
+    16
+  ],
+  "bookmarks": {
+    "total": 23,
+    "module_count": 7,
+    "figure_count": 16,
+    "status": "pass"
+  },
+  "page_labels": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16"
+  ],
+  "global_findings": [
+    "All 16 approved current images appear in presentation_order; no cover page, notes text, extra image or old-version substitution.",
+    "Original nonuniform source aspect ratios are preserved with full containment. The wide workflow has additional vertical whitespace; tall tables/charts have side margins.",
+    "All titles, table edges/cell text, chart axes/error bars, formulas, references and footnotes remain visible. No clipping, unintended stretching, overlapping footer or missing glyphs observed.",
+    "Counters run 1 / 16 through 16 / 16 outside the figure area. All six module transitions are correct."
+  ],
+  "issues": [],
+  "pages": [
+    {
+      "page": 1,
+      "module": "module-01",
+      "figure_id": "motivation-and-questions",
+      "render": "figures/page-01.png",
+      "render_sha256": "c285f1362535dbda7f6fe6b1695b17cbe37210c66431ddbfbd5b2395ce89dd0e",
+      "source_image": "presentation/modules/module-01/assets/module-01-motivation-and-questions-v0.1.png",
+      "source_image_sha256": "f361d8a1143ec9dfce2e1be2a7c0a959dd6e11a6eae3bb4234eadf7a6d678cfd",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "1 / 16",
+      "visual_status": "pass",
+      "visual_observation": "Motivation, questions and scope complete; module 1 begins."
+    },
+    {
+      "page": 2,
+      "module": "module-02",
+      "figure_id": "shadow-memory",
+      "render": "figures/page-02.png",
+      "render_sha256": "14090373bece67d9e1ba6b7878b79497cf49531ba2fa3fd27dd8d27164d41ea7",
+      "source_image": "presentation/modules/module-02/assets/module-02-shadow-memory-v0.1.png",
+      "source_image_sha256": "d88212a76b58f075100c6d9390c9883dbdde25a7182f83be33069ffbea3d823b",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "2 / 16",
+      "visual_status": "pass",
+      "visual_observation": "Three shadow groups, mapping formula and 8:1 caveat visible."
+    },
+    {
+      "page": 3,
+      "module": "module-02",
+      "figure_id": "instrumentation",
+      "render": "figures/page-03.png",
+      "render_sha256": "449997eab8d6b4752c82022a40ebe3d2b55dd2914655aa0fb241b5e56b57cda1",
+      "source_image": "presentation/modules/module-02/assets/module-02-instrumentation-v0.1.png",
+      "source_image_sha256": "31eb18129edee7aa4d62acd0a9981f01179d2794ce71ce930eef214ce72bad92",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "3 / 16",
+      "visual_status": "pass",
+      "visual_observation": "Flowchart, aligned access examples and bottom conditions complete."
+    },
+    {
+      "page": 4,
+      "module": "module-02",
+      "figure_id": "runtime-allocator",
+      "render": "figures/page-04.png",
+      "render_sha256": "6186e0ddf6885862ff36ced4899b59777cb00514313ffe0f4bd17dfea0bf155c",
+      "source_image": "presentation/modules/module-02/assets/module-02-runtime-allocator-v0.1.png",
+      "source_image_sha256": "80d3623e85e944fa4b556cf0a164428658e092dd7977e221a00603dc36b41e6e",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "4 / 16",
+      "visual_status": "pass",
+      "visual_observation": "Allocator lifecycle, FIFO/pool arrows, reuse condition and bottom notes complete."
+    },
+    {
+      "page": 5,
+      "module": "module-03",
+      "figure_id": "experimental-workflow",
+      "render": "figures/page-05.png",
+      "render_sha256": "8920ae267a8b5ccd15a5815fed3ddbc4244ed9eafd1e940073a919bc76e08df0",
+      "source_image": "presentation/modules/module-03/assets/module-03-experimental-workflow-v0.0.png",
+      "source_image_sha256": "a085d93147a2cfac6196e032090d3905075292e453d5ffeeae74f6ab67852cee",
+      "source_dimensions_px": [
+        1903,
+        826
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "5 / 16",
+      "visual_status": "pass",
+      "visual_observation": "Wide workflow centered with expected vertical whitespace; both outer boxes and timing statement intact; module 3 begins."
+    },
+    {
+      "page": 6,
+      "module": "module-03",
+      "figure_id": "settings-comparison",
+      "render": "figures/page-06.png",
+      "render_sha256": "ab7a1e381e13f86e949b33ab27403d2515676e6d6a8f0e7ca17443d0e1cdb5cd",
+      "source_image": "presentation/modules/module-03/assets/module-03-settings-comparison-v0.0.png",
+      "source_image_sha256": "aa9ac121a87801ee8ecc078a398fce3b9aad7bcf7b07dc0cdf98cf5f688b6fd2",
+      "source_dimensions_px": [
+        1536,
+        1024
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "6 / 16",
+      "visual_status": "pass",
+      "visual_observation": "Three-column settings table complete; all rows and bottom footnotes visible; natural source shape retained."
+    },
+    {
+      "page": 7,
+      "module": "module-03",
+      "figure_id": "sampling-structure",
+      "render": "figures/page-07.png",
+      "render_sha256": "8f000644e0856855dc4bd333175c5ad23ed29499c0171f313a4836fa6faf0e20",
+      "source_image": "presentation/modules/module-03/assets/module-03-sampling-structure-v0.0.png",
+      "source_image_sha256": "78466d4051da963f59a67bf6665c33b8ef58e874f846586eeb931657bc553c0f",
+      "source_dimensions_px": [
+        1536,
+        1024
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "7 / 16",
+      "visual_status": "pass",
+      "visual_observation": "Sampling table and bottom aggregation definitions complete; n=3 row intact."
+    },
+    {
+      "page": 8,
+      "module": "module-03",
+      "figure_id": "statistical-aggregation",
+      "render": "figures/page-08.png",
+      "render_sha256": "670f23302446f117addd9a96fbde55b0769717e5e00609446bd0e7f6fdb88b9a",
+      "source_image": "presentation/modules/module-03/assets/module-03-statistical-aggregation-v0.0.png",
+      "source_image_sha256": "bbfb5eea30a0933fdfce16908a5f39caadc0737f71f1e6bd43437814d1a74f67",
+      "source_dimensions_px": [
+        1672,
+        941
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "8 / 16",
+      "visual_status": "pass",
+      "visual_observation": "All statistical boxes, subscripts, SD radical, arrows and bottom notes readable and uncropped."
+    },
+    {
+      "page": 9,
+      "module": "module-03",
+      "figure_id": "olden-workloads",
+      "render": "figures/page-09.png",
+      "render_sha256": "f820528385fe934f4c0bf4e29be4137b74dff96745279ed6b62e785b705f98e6",
+      "source_image": "presentation/modules/module-03/assets/module-03-olden-workloads-v0.0.png",
+      "source_image_sha256": "293cd227c33c1f2219c4165e0ed442bdddec45ec3bae36789e8f3ec4bd6337f9",
+      "source_dimensions_px": [
+        1536,
+        1024
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "9 / 16",
+      "visual_status": "pass",
+      "visual_observation": "All six Olden workload rows and final scope lines complete."
+    },
+    {
+      "page": 10,
+      "module": "module-04",
+      "figure_id": "main-batch-summary",
+      "render": "figures/page-10.png",
+      "render_sha256": "daf7c231938a45c596bc397ae2bd54bb104dfb2463956618d0d74edc768fa57b",
+      "source_image": "presentation/modules/module-04/assets/module-04-main-batch-summary-v0.1.png",
+      "source_image_sha256": "b6c4a1218960577c41b81ff9a83a55f166e5694e5f966dd87296f0343169b23e",
+      "source_dimensions_px": [
+        3445,
+        2278
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "10 / 16",
+      "visual_status": "pass",
+      "visual_observation": "Current approved summary v0.1; three batches, descriptive comparison and all footnotes complete; module 4 begins."
+    },
+    {
+      "page": 11,
+      "module": "module-04",
+      "figure_id": "program-runtime-ratios",
+      "render": "figures/page-11.png",
+      "render_sha256": "2a0ae057bc2f51411f7757888451e3c176e854768caad6d2d099616c51b96faf",
+      "source_image": "presentation/modules/module-04/assets/module-04-program-runtime-ratios-v0.0.png",
+      "source_image_sha256": "ac4a49f2351c146572566d706e7749b589c1ffcc07415ec404ddde22c3ef464c",
+      "source_dimensions_px": [
+        2800,
+        1875
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "11 / 16",
+      "visual_status": "pass",
+      "visual_observation": "Six program labels/error bars, right values, full axis and mst footnote complete; original tall source shape retained."
+    },
+    {
+      "page": 12,
+      "module": "module-05",
+      "figure_id": "treeadd-evidence",
+      "render": "figures/page-12.png",
+      "render_sha256": "9c56b46e67ae85430a905fede95757ba855f40c08334d56fa9eef55af4ececf3",
+      "source_image": "presentation/modules/module-05/assets/module-05-treeadd-evidence-v0.2.png",
+      "source_image_sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4",
+      "source_dimensions_px": [
+        3840,
+        2160
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "12 / 16",
+      "visual_status": "pass",
+      "visual_observation": "All three treeadd panels/values/captions and limitation/source lines complete; module 5 begins."
+    },
+    {
+      "page": 13,
+      "module": "module-05",
+      "figure_id": "hardware-compiler",
+      "render": "figures/page-13.png",
+      "render_sha256": "369e4e2c9c0c596d22bfc0de428a97620df95dd5849b55e24fc72b00ac41e83a",
+      "source_image": "presentation/modules/module-05/assets/module-05-hardware-compiler-v0.1.png",
+      "source_image_sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca",
+      "source_dimensions_px": [
+        3840,
+        2160
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "13 / 16",
+      "visual_status": "pass",
+      "visual_observation": "Hardware/toolchain table and bottom caveat/source lines complete."
+    },
+    {
+      "page": 14,
+      "module": "module-06",
+      "figure_id": "design-and-summary",
+      "render": "figures/page-14.png",
+      "render_sha256": "8f11b913bdd07ce22645212b9042a9ff9ea2abf63b80dae40ea95ed26ea33e48",
+      "source_image": "presentation/modules/module-06/assets/module-06-design-and-summary-v0.1.png",
+      "source_image_sha256": "d3e0c6e512c726e28085d4a44051c1be512fb266241648652372ab4e204a2b2e",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "14 / 16",
+      "visual_status": "pass",
+      "visual_observation": "Both redzone rows, three batches, denominator and lower notes complete; module 6 begins."
+    },
+    {
+      "page": 15,
+      "module": "module-06",
+      "figure_id": "program-effects",
+      "render": "figures/page-15.png",
+      "render_sha256": "2d213d02ee327e48d3876dfef0bd06786c97705f564df5799b97233c3b64be34",
+      "source_image": "presentation/modules/module-06/assets/module-06-program-effects-v0.1.png",
+      "source_image_sha256": "70e75ec7c0eca16a33d4d0407bb701dfa2f68beb4079b80ba46f8e991e930205",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "15 / 16",
+      "visual_status": "pass",
+      "visual_observation": "Six program rows, changes, axis, aggregate and measurement/uncertainty footnotes complete."
+    },
+    {
+      "page": 16,
+      "module": "module-07",
+      "figure_id": "conclusions-and-lessons",
+      "render": "figures/page-16.png",
+      "render_sha256": "3f16fc936158bfad77c6ffea1581db9286e104806373a4fd1727e6e7b67c3165",
+      "source_image": "presentation/modules/module-07/assets/module-07-conclusions-and-lessons-v0.1.png",
+      "source_image_sha256": "22b289a68c0a5bd2eaf002bfc09c68ea576ed51fa243fbed730838d011685c94",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "embedded_pixels_equal_source": true,
+      "aspect_ratio_preserved": true,
+      "image_within_page": true,
+      "visible_page_counter": "16 / 16",
+      "visual_status": "pass",
+      "visual_observation": "Both denominators, diagnostic lesson, limits, proposed next steps and source line complete; module 7 begins."
+    }
+  ]
+}

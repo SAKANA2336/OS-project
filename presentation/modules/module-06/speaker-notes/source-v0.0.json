@@ -1,0 +1,62 @@
+{
+  "artifact_id": "module-06-speaker-notes-en",
+  "exact_version": "v0.0",
+  "language": "en",
+  "created_date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "basis": "Complete English translation of the nine user-confirmed Chinese paragraphs, paired one-to-one with the two approved PNG figures. One figure and its narration per page; reference notes are not part of the spoken text.",
+  "authorization": "好的，帮我将这两张图以及对应的英文讲稿归档",
+  "ai_assistance": "AI-assisted translation, PDF layout and verification; independent technical and visual reviews accompany the archive.",
+  "sections": [
+    {
+      "number": 1,
+      "id": "design-and-summary",
+      "title": "Controlled comparison and overall result",
+      "title_zh": "单因素设计与总体结果",
+      "image": "assets/module-06-design-and-summary-v0.1.png",
+      "image_sha256": "d3e0c6e512c726e28085d4a44051c1be512fb266241648652372ab4e204a2b2e",
+      "zh": [
+        "前面的主实验比较了普通版本与启用ASan的版本。扩展实验进一步考察：两组都启用ASan时，把堆红区配置从32 B改为64 B，运行时间会怎样变化。这个问题来自原论文第4.3节对红区成本的讨论。",
+        "为了控制变量，每个程序在同一批次内的两组使用同一份ASan二进制。我们只把redzone和max_redzone联动设为32或64，其他运行参数、输入、VM环境、亲和性和计时方式保持一致。32 B这一组也在扩展实验中重新配对采集。",
+        "这里的倍率是64 B配置的平均耗时除以32 B配置的平均耗时。因此，1表示两组耗时相同，大于1表示64 B较慢。它的分母是32 B的ASan版本。",
+        "我们在三个独立的新VM批次中重复比较。每批六个程序，每个程序的每个配置先预热一次，再计时五次。先计算逐程序的两组平均耗时之比，再对六程序等权平均，最后报告三个批次的均值与样本标准差。独立统计单位是三个批次。",
+        "三个批次的套件倍率分别为1.0771、1.0789和1.0838，跨批均值与样本标准差为1.0799加减0.0035。六程序等权平均倍率对应的耗时增加约7.99%，三个批次都支持预定的套件平均增加方向。下一页进一步看各程序是否具有相同的响应。"
+      ],
+      "en": [
+        "The main experiment compared the baseline version with an ASan-enabled version. The extension asks a further question: when ASan is enabled in both configurations, how does execution time change when the heap redzone configuration is increased from 32 B to 64 B? This question is motivated by the discussion of redzone costs in Section 4.3 of the original paper.",
+        "To control variables, the two configurations for each program within a batch used the same ASan binary. We set only redzone and max_redzone together to either 32 or 64, while keeping all other runtime parameters, inputs, VM environment, CPU affinity, and timing method the same. The 32 B configuration was also measured again in paired runs within the extension experiment.",
+        "Here, the ratio is the mean execution time under the 64 B configuration divided by that under the 32 B configuration. A value of 1 means equal execution times, and a value above 1 means that the 64 B configuration is slower. The denominator therefore uses the execution time of the 32 B ASan version.",
+        "We repeated this comparison across three independent, fresh VM batches. In each batch, we ran six programs; for each program and each configuration, we performed one warmup followed by five timed runs. We first computed the ratio of the two mean execution times for each program, then took an equal-weight average across the six programs, and finally reported the mean and sample standard deviation across the three batches. The independent statistical units are the three batches.",
+        "The suite-level ratios for the three batches were 1.0771, 1.0789, and 1.0838. The mean and sample standard deviation across batches were 1.0799 ± 0.0035. The equal-weight mean ratio across the six programs corresponds to an execution-time increase of approximately 7.99%, and all three batches support the prespecified direction of an increase in the suite average. The next page examines whether individual programs respond in the same way."
+      ],
+      "reference_notes": [
+        "Original formal exp-002 v0.2; 180 timed executions, 36 excluded warmups; n = 3 independent VM batch means.",
+        "The two runtime options change together as one redzone configuration factor. Motivation: original paper section 4.3."
+      ]
+    },
+    {
+      "number": 2,
+      "id": "program-effects",
+      "title": "Workload-dependent effects",
+      "title_zh": "六程序的响应差异",
+      "image": "assets/module-06-program-effects-v0.1.png",
+      "image_sha256": "70e75ec7c0eca16a33d4d0407bb701dfa2f68beb4079b80ba46f8e991e930205",
+      "zh": [
+        "这张图把整体结果拆成六个程序。圆点表示三批倍率的均值，误差条表示批间样本标准差，虚线1表示两种配置耗时相同。误差条描述的是批间波动。",
+        "响应最大的程序是tsp，平均耗时增加约24.17%；其次是perimeter，约10.59%。treeadd和bisort分别增加约7.51%和6.63%。因此，同一个配置变化对不同程序的影响幅度明显不同。",
+        "em3d和mst的均值略低于1，但三个批次的变化方向不一致。因此，这些数据没有展示一致的提速方向，也不能据此说所有程序都因为扩大红区而变慢。",
+        "本实验支持的是指定平台和六个工作负载下的耗时结论。我们没有测量实际分配器填充、内存用量或检出率，也没有隔离缓存等内部机制。因此，报告应保留工作负载差异，并把7.99%解释为当前单因素配置实验的总体结果。"
+      ],
+      "en": [
+        "This figure breaks the overall result down into the six programs. The dots show the mean of the ratios across the three batches, the error bars show the sample standard deviation between batches, and the dashed line at 1 indicates equal execution times for the two configurations. The error bars describe between-batch variability.",
+        "The largest response is observed for tsp, whose mean execution time increases by approximately 24.17%, followed by perimeter at approximately 10.59%. The increases for treeadd and bisort are approximately 7.51% and 6.63%, respectively. Thus, the same configuration change has clearly different effects across programs.",
+        "The means for em3d and mst are slightly below 1, but the directions of change are not consistent across the three batches. These data therefore do not show a consistent direction of speedup, and they do not support a claim that every program becomes slower when changing to the larger redzone configuration.",
+        "This experiment supports an execution-time conclusion for the specified platform and six workloads. We did not measure actual allocator padding, memory usage, or detection rates, and we did not isolate internal mechanisms such as caching. The report should therefore preserve workload-level differences and interpret 7.99% as the overall result of the current single-factor configuration experiment."
+      ],
+      "reference_notes": [
+        "Error bars show one sample SD across the three VM batch ratios, not confidence intervals.",
+        "This extension measures wall-clock runtime. Allocator padding, memory use and detection rates were not measured."
+      ]
+    }
+  ]
+}

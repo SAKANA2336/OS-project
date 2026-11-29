@@ -1,0 +1,25 @@
+{
+  "controlled_object_id": "presentation-seven-module-compilation",
+  "exact_version": "v0.0",
+  "document_role": "append_only_version_archive",
+  "current_ref": "compilation.json",
+  "entries": [
+    {
+      "exact_version": "v0.0",
+      "date": "2026-11-27",
+      "status": "complete",
+      "reason": "The user requested both complete seven-module documents after all individual modules were archived.",
+      "authorization": "现在，我们已经完成了全部的七个部分，我现在想要两份完整的文档，第一份是包含展示图和右侧英文讲稿的完整的包含七部分的文档，第二份是仅包含左侧展示图的完整七部分的文档。",
+      "scope": "Unabridged assembly of all 16 approved pages. Source images, English narration, source module order, original image proportions and the original source archives are preserved. Only continuous counters and compilation navigation are added.",
+      "known_results_at_creation": "All seven current module archives and their original scientific results were already known and approved. No result, verdict, narration or figure was revised.",
+      "alternatives": "Use the current index allowlist rather than filename sorting or historical images. Keep each figure proportional rather than cropping disparate source ratios. Preserve all pages rather than selecting a shorter talk.",
+      "affected_runs": [],
+      "rerun_decision": "No experiment. Document builds, content/image/geometry checks and complete rendered-page reviews only; both PDFs reproduced byte-identically.",
+      "migration": "New independent compilation object; all original module files remain source records.",
+      "current_document_sha256": "349b0e882477ce272094e7c9858ba3e9bda78656b7d3ba5f5a7b55b2367ec761",
+      "restoration_snapshot": "versions/compilation-v0.0.json",
+      "next_allowed_version": "v0.1",
+      "major_version_authorization": "absent"
+    }
+  ]
+}

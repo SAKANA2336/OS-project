@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "pdf_sha256": "153405081bb966571a09e212364c4a5cffd40e85d130e83a079d8f23cf852510",
+  "pages": [
+    {
+      "page": 1,
+      "figure_id": "shadow-memory",
+      "body_paragraphs": 3,
+      "opening": true,
+      "all_text_present": true,
+      "embedded_image_pixels": "exact_match",
+      "embedded_fonts": [
+        "/AAAAAA+TimesNewRomanPSMT",
+        "/AAAAAA+TimesNewRomanPS-BoldMT"
+      ]
+    },
+    {
+      "page": 2,
+      "figure_id": "instrumentation",
+      "body_paragraphs": 4,
+      "opening": false,
+      "all_text_present": true,
+      "embedded_image_pixels": "exact_match",
+      "embedded_fonts": [
+        "/AAAAAA+TimesNewRomanPSMT",
+        "/AAAAAA+TimesNewRomanPS-BoldMT"
+      ]
+    },
+    {
+      "page": 3,
+      "figure_id": "runtime-allocator",
+      "body_paragraphs": 4,
+      "opening": false,
+      "all_text_present": true,
+      "embedded_image_pixels": "exact_match",
+      "embedded_fonts": [
+        "/AAAAAA+TimesNewRomanPSMT",
+        "/AAAAAA+TimesNewRomanPS-BoldMT"
+      ]
+    }
+  ],
+  "bookmarks": 3,
+  "body_paragraph_pairs": 11,
+  "opening_pairs": 1,
+  "deterministic_rebuild": "byte_identical",
+  "visual_review": "recorded_separately",
+  "root_visual_review": "All three complete final-page renders inspected; figure/narration order, formula glyphs, margins, body text and footers passed. Independent review is recorded separately."
+}

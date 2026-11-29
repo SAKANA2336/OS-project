@@ -1,0 +1,84 @@
+{
+  "module_id": "module-01",
+  "review_version": "v0.0",
+  "date": "2026-11-27",
+  "status": "pass",
+  "review_role": "Independent cross review by the reviewer who translated Module 7, not Module 1.",
+  "pdf": {
+    "path": "output/pdf/module-01-speaker-notes-en-v0.0.pdf",
+    "sha256": "b5a345a87a7c434952f56825a5404c55e14f72f549bbdd5b04adcb7b773b0f4f",
+    "pages": 1,
+    "bookmarks": 1
+  },
+  "source": {
+    "path": "speaker-notes/source-v0.0.json",
+    "sha256": "7243c7450db462c6b9f3758570e76807d445c99d95158bcc238fc219c518fbd1",
+    "chinese_paragraphs": 4,
+    "english_paragraphs": 4,
+    "approved_chinese_match": true
+  },
+  "rendered_pages": [
+    {
+      "filename": "page-1.png",
+      "sha256": "eb36fc9b94edf79e19902dd077e066257a16dd439b3d0c5a2a9c18fc67aad408",
+      "visually_inspected": true
+    }
+  ],
+  "translation_checks": [
+    {
+      "id": "complete-meaning-and-paragraph-mapping",
+      "status": "pass",
+      "detail": "All four Chinese paragraphs retain their meaning in four English paragraphs; the archived Chinese strings exactly match the approved Module 1 source."
+    },
+    {
+      "id": "problem-and-detection-scope",
+      "status": "pass",
+      "detail": "C and C++ out-of-bounds accesses and heap use-after-free are stated accurately, with systems reliability/security motivation and no complete-detection claim."
+    },
+    {
+      "id": "paper-reference-number",
+      "status": "pass",
+      "detail": "The paper Figure 2 result is explicitly scoped to C/C++ benchmarks in SPEC CPU2006. A 73% execution-time increase is correctly represented as a 1.73 runtime ratio."
+    },
+    {
+      "id": "local-main-and-extension-questions",
+      "status": "pass",
+      "detail": "The local main comparison is ASan versus baseline wall-clock time on six Olden programs in an ARM64 Linux VM. The extension has ASan enabled in both configurations and the same program binary within each batch; requested redzone configurations are distinguished from actual padding."
+    },
+    {
+      "id": "method-and-direction-boundary",
+      "status": "pass",
+      "detail": "Platform/toolchain/workload differences are explicit. The text describes comparison-method and overhead-direction replication, and does not claim numerical reproduction of the original SPEC average."
+    },
+    {
+      "id": "source-to-pdf-text",
+      "status": "pass",
+      "detail": "All four English paragraphs and both reference-note strings are present in the extracted PDF text after whitespace normalization."
+    }
+  ],
+  "visual_checks": [
+    {
+      "id": "module-title-and-figure-title",
+      "status": "pass",
+      "detail": "The page clearly identifies Module 01 / Introduction and Claims and Figure 1 / Motivation and study questions, matching this module."
+    },
+    {
+      "id": "one-figure-one-page-mapping",
+      "status": "pass",
+      "detail": "One figure is visible on the left and all four corresponding English spoken paragraphs on the right; one page and one bookmark were independently confirmed."
+    },
+    {
+      "id": "layout-and-legibility",
+      "status": "pass",
+      "detail": "The complete page-1.png was inspected. Figure labels, body text, separators, asset caption and reference notes are legible, with no clipping, text overlap or visible missing glyphs."
+    },
+    {
+      "id": "footer-and-references",
+      "status": "pass",
+      "detail": "Version/date footer and 1 / 1 page number are visible; references are clearly marked not spoken and are separated from the body."
+    }
+  ],
+  "mechanical_validation_boundary": "The root reported exact embedded-figure pixels/fonts and deterministic PDF rebuild; this cross review independently checked page/bookmark counts and complete extracted body/reference text, plus the full rendered page, without claiming to repeat every root mechanical check.",
+  "corrections_required": [],
+  "repository_changes": "none"
+}

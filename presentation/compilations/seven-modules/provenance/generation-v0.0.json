@@ -1,0 +1,515 @@
+{
+  "date": "2026-11-27",
+  "exact_version": "v0.0",
+  "manifest_sha256": "cc002ece32e5d15027bcd8dfad19bae6a6fd86ad6181c1478605d32dd4a17bfa",
+  "builder_sha256": "119793396596cec5dae51e3425786f580361b01e4794725dedfa0a189687edae",
+  "dependencies": {
+    "pypdf": "6.21.4",
+    "reportlab": "4.4.9"
+  },
+  "footer_font": {
+    "filename": "Times New Roman.ttf",
+    "sha256": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3"
+  },
+  "output_pdfs": [
+    {
+      "file": "seven-modules-with-speaker-notes-en-v0.0.pdf",
+      "sha256": "889f4462a102b6c36f4f26b21a797181fc5fdb1de80dbc24dba07b782bdcfe6c",
+      "bytes": 10636882,
+      "pages": 16
+    },
+    {
+      "file": "seven-modules-figures-only-v0.0.pdf",
+      "sha256": "6e6855910d1c5b0a60efbbd7946b6c8798893506df609ce81230d69eb1734a76",
+      "bytes": 9312279,
+      "pages": 16
+    }
+  ],
+  "notes_pages": [
+    {
+      "global_page": 1,
+      "module_id": "module-01",
+      "figure_id": "motivation-and-questions",
+      "source_pdf": "presentation/modules/module-01/output/pdf/module-01-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 1,
+      "image": "presentation/modules/module-01/assets/module-01-motivation-and-questions-v0.1.png",
+      "image_sha256": "f361d8a1143ec9dfce2e1be2a7c0a959dd6e11a6eae3bb4234eadf7a6d678cfd",
+      "removed_local_footer": "1 / 1",
+      "new_footer": "1 / 16"
+    },
+    {
+      "global_page": 2,
+      "module_id": "module-02",
+      "figure_id": "shadow-memory",
+      "source_pdf": "presentation/modules/module-02/output/pdf/module-02-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 1,
+      "image": "presentation/modules/module-02/assets/module-02-shadow-memory-v0.1.png",
+      "image_sha256": "d88212a76b58f075100c6d9390c9883dbdde25a7182f83be33069ffbea3d823b",
+      "removed_local_footer": "1 / 3",
+      "new_footer": "2 / 16"
+    },
+    {
+      "global_page": 3,
+      "module_id": "module-02",
+      "figure_id": "instrumentation",
+      "source_pdf": "presentation/modules/module-02/output/pdf/module-02-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 2,
+      "image": "presentation/modules/module-02/assets/module-02-instrumentation-v0.1.png",
+      "image_sha256": "31eb18129edee7aa4d62acd0a9981f01179d2794ce71ce930eef214ce72bad92",
+      "removed_local_footer": "2 / 3",
+      "new_footer": "3 / 16"
+    },
+    {
+      "global_page": 4,
+      "module_id": "module-02",
+      "figure_id": "runtime-allocator",
+      "source_pdf": "presentation/modules/module-02/output/pdf/module-02-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 3,
+      "image": "presentation/modules/module-02/assets/module-02-runtime-allocator-v0.1.png",
+      "image_sha256": "80d3623e85e944fa4b556cf0a164428658e092dd7977e221a00603dc36b41e6e",
+      "removed_local_footer": "3 / 3",
+      "new_footer": "4 / 16"
+    },
+    {
+      "global_page": 5,
+      "module_id": "module-03",
+      "figure_id": "experimental-workflow",
+      "source_pdf": "presentation/modules/module-03/output/pdf/module-03-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 1,
+      "image": "presentation/modules/module-03/assets/module-03-experimental-workflow-v0.0.png",
+      "image_sha256": "a085d93147a2cfac6196e032090d3905075292e453d5ffeeae74f6ab67852cee",
+      "removed_local_footer": "1 / 5",
+      "new_footer": "5 / 16"
+    },
+    {
+      "global_page": 6,
+      "module_id": "module-03",
+      "figure_id": "settings-comparison",
+      "source_pdf": "presentation/modules/module-03/output/pdf/module-03-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 2,
+      "image": "presentation/modules/module-03/assets/module-03-settings-comparison-v0.0.png",
+      "image_sha256": "aa9ac121a87801ee8ecc078a398fce3b9aad7bcf7b07dc0cdf98cf5f688b6fd2",
+      "removed_local_footer": "2 / 5",
+      "new_footer": "6 / 16"
+    },
+    {
+      "global_page": 7,
+      "module_id": "module-03",
+      "figure_id": "sampling-structure",
+      "source_pdf": "presentation/modules/module-03/output/pdf/module-03-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 3,
+      "image": "presentation/modules/module-03/assets/module-03-sampling-structure-v0.0.png",
+      "image_sha256": "78466d4051da963f59a67bf6665c33b8ef58e874f846586eeb931657bc553c0f",
+      "removed_local_footer": "3 / 5",
+      "new_footer": "7 / 16"
+    },
+    {
+      "global_page": 8,
+      "module_id": "module-03",
+      "figure_id": "statistical-aggregation",
+      "source_pdf": "presentation/modules/module-03/output/pdf/module-03-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 4,
+      "image": "presentation/modules/module-03/assets/module-03-statistical-aggregation-v0.0.png",
+      "image_sha256": "bbfb5eea30a0933fdfce16908a5f39caadc0737f71f1e6bd43437814d1a74f67",
+      "removed_local_footer": "4 / 5",
+      "new_footer": "8 / 16"
+    },
+    {
+      "global_page": 9,
+      "module_id": "module-03",
+      "figure_id": "olden-workloads",
+      "source_pdf": "presentation/modules/module-03/output/pdf/module-03-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 5,
+      "image": "presentation/modules/module-03/assets/module-03-olden-workloads-v0.0.png",
+      "image_sha256": "293cd227c33c1f2219c4165e0ed442bdddec45ec3bae36789e8f3ec4bd6337f9",
+      "removed_local_footer": "5 / 5",
+      "new_footer": "9 / 16"
+    },
+    {
+      "global_page": 10,
+      "module_id": "module-04",
+      "figure_id": "main-batch-summary",
+      "source_pdf": "presentation/modules/module-04/output/pdf/module-04-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 1,
+      "image": "presentation/modules/module-04/assets/module-04-main-batch-summary-v0.1.png",
+      "image_sha256": "b6c4a1218960577c41b81ff9a83a55f166e5694e5f966dd87296f0343169b23e",
+      "removed_local_footer": "1 / 2",
+      "new_footer": "10 / 16"
+    },
+    {
+      "global_page": 11,
+      "module_id": "module-04",
+      "figure_id": "program-runtime-ratios",
+      "source_pdf": "presentation/modules/module-04/output/pdf/module-04-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 2,
+      "image": "presentation/modules/module-04/assets/module-04-program-runtime-ratios-v0.0.png",
+      "image_sha256": "ac4a49f2351c146572566d706e7749b589c1ffcc07415ec404ddde22c3ef464c",
+      "removed_local_footer": "2 / 2",
+      "new_footer": "11 / 16"
+    },
+    {
+      "global_page": 12,
+      "module_id": "module-05",
+      "figure_id": "treeadd-evidence",
+      "source_pdf": "presentation/modules/module-05/output/pdf/module-05-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 1,
+      "image": "presentation/modules/module-05/assets/module-05-treeadd-evidence-v0.2.png",
+      "image_sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4",
+      "removed_local_footer": "1 / 2",
+      "new_footer": "12 / 16"
+    },
+    {
+      "global_page": 13,
+      "module_id": "module-05",
+      "figure_id": "hardware-compiler",
+      "source_pdf": "presentation/modules/module-05/output/pdf/module-05-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 2,
+      "image": "presentation/modules/module-05/assets/module-05-hardware-compiler-v0.1.png",
+      "image_sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca",
+      "removed_local_footer": "2 / 2",
+      "new_footer": "13 / 16"
+    },
+    {
+      "global_page": 14,
+      "module_id": "module-06",
+      "figure_id": "design-and-summary",
+      "source_pdf": "presentation/modules/module-06/output/pdf/module-06-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 1,
+      "image": "presentation/modules/module-06/assets/module-06-design-and-summary-v0.1.png",
+      "image_sha256": "d3e0c6e512c726e28085d4a44051c1be512fb266241648652372ab4e204a2b2e",
+      "removed_local_footer": "1 / 2",
+      "new_footer": "14 / 16"
+    },
+    {
+      "global_page": 15,
+      "module_id": "module-06",
+      "figure_id": "program-effects",
+      "source_pdf": "presentation/modules/module-06/output/pdf/module-06-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 2,
+      "image": "presentation/modules/module-06/assets/module-06-program-effects-v0.1.png",
+      "image_sha256": "70e75ec7c0eca16a33d4d0407bb701dfa2f68beb4079b80ba46f8e991e930205",
+      "removed_local_footer": "2 / 2",
+      "new_footer": "15 / 16"
+    },
+    {
+      "global_page": 16,
+      "module_id": "module-07",
+      "figure_id": "conclusions-and-lessons",
+      "source_pdf": "presentation/modules/module-07/output/pdf/module-07-speaker-notes-en-v0.0.pdf",
+      "source_pdf_page": 1,
+      "image": "presentation/modules/module-07/assets/module-07-conclusions-and-lessons-v0.1.png",
+      "image_sha256": "22b289a68c0a5bd2eaf002bfc09c68ea576ed51fa243fbed730838d011685c94",
+      "removed_local_footer": "1 / 1",
+      "new_footer": "16 / 16"
+    }
+  ],
+  "figure_pages": [
+    {
+      "global_page": 1,
+      "module_id": "module-01",
+      "figure_id": "motivation-and-questions",
+      "image": "presentation/modules/module-01/assets/module-01-motivation-and-questions-v0.1.png",
+      "image_sha256": "f361d8a1143ec9dfce2e1be2a7c0a959dd6e11a6eae3bb4234eadf7a6d678cfd",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "bounds_pt": [
+        33.77777778,
+        26.0,
+        1132.44444444,
+        637.0
+      ],
+      "uniform_scale": 0.35388888888888886,
+      "new_footer": "1 / 16"
+    },
+    {
+      "global_page": 2,
+      "module_id": "module-02",
+      "figure_id": "shadow-memory",
+      "image": "presentation/modules/module-02/assets/module-02-shadow-memory-v0.1.png",
+      "image_sha256": "d88212a76b58f075100c6d9390c9883dbdde25a7182f83be33069ffbea3d823b",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "bounds_pt": [
+        33.77777778,
+        26.0,
+        1132.44444444,
+        637.0
+      ],
+      "uniform_scale": 0.35388888888888886,
+      "new_footer": "2 / 16"
+    },
+    {
+      "global_page": 3,
+      "module_id": "module-02",
+      "figure_id": "instrumentation",
+      "image": "presentation/modules/module-02/assets/module-02-instrumentation-v0.1.png",
+      "image_sha256": "31eb18129edee7aa4d62acd0a9981f01179d2794ce71ce930eef214ce72bad92",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "bounds_pt": [
+        33.77777778,
+        26.0,
+        1132.44444444,
+        637.0
+      ],
+      "uniform_scale": 0.35388888888888886,
+      "new_footer": "3 / 16"
+    },
+    {
+      "global_page": 4,
+      "module_id": "module-02",
+      "figure_id": "runtime-allocator",
+      "image": "presentation/modules/module-02/assets/module-02-runtime-allocator-v0.1.png",
+      "image_sha256": "80d3623e85e944fa4b556cf0a164428658e092dd7977e221a00603dc36b41e6e",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "bounds_pt": [
+        33.77777778,
+        26.0,
+        1132.44444444,
+        637.0
+      ],
+      "uniform_scale": 0.35388888888888886,
+      "new_footer": "4 / 16"
+    },
+    {
+      "global_page": 5,
+      "module_id": "module-03",
+      "figure_id": "experimental-workflow",
+      "image": "presentation/modules/module-03/assets/module-03-experimental-workflow-v0.0.png",
+      "image_sha256": "a085d93147a2cfac6196e032090d3905075292e453d5ffeeae74f6ab67852cee",
+      "source_dimensions_px": [
+        1903,
+        826
+      ],
+      "bounds_pt": [
+        12.0,
+        89.27771939,
+        1176.0,
+        510.44456122
+      ],
+      "uniform_scale": 0.6179716237519706,
+      "new_footer": "5 / 16"
+    },
+    {
+      "global_page": 6,
+      "module_id": "module-03",
+      "figure_id": "settings-comparison",
+      "image": "presentation/modules/module-03/assets/module-03-settings-comparison-v0.0.png",
+      "image_sha256": "aa9ac121a87801ee8ecc078a398fce3b9aad7bcf7b07dc0cdf98cf5f688b6fd2",
+      "source_dimensions_px": [
+        1536,
+        1024
+      ],
+      "bounds_pt": [
+        122.25,
+        26.0,
+        955.5,
+        637.0
+      ],
+      "uniform_scale": 0.6220703125,
+      "new_footer": "6 / 16"
+    },
+    {
+      "global_page": 7,
+      "module_id": "module-03",
+      "figure_id": "sampling-structure",
+      "image": "presentation/modules/module-03/assets/module-03-sampling-structure-v0.0.png",
+      "image_sha256": "78466d4051da963f59a67bf6665c33b8ef58e874f846586eeb931657bc553c0f",
+      "source_dimensions_px": [
+        1536,
+        1024
+      ],
+      "bounds_pt": [
+        122.25,
+        26.0,
+        955.5,
+        637.0
+      ],
+      "uniform_scale": 0.6220703125,
+      "new_footer": "7 / 16"
+    },
+    {
+      "global_page": 8,
+      "module_id": "module-03",
+      "figure_id": "statistical-aggregation",
+      "image": "presentation/modules/module-03/assets/module-03-statistical-aggregation-v0.0.png",
+      "image_sha256": "bbfb5eea30a0933fdfce16908a5f39caadc0737f71f1e6bd43437814d1a74f67",
+      "source_dimensions_px": [
+        1672,
+        941
+      ],
+      "bounds_pt": [
+        34.07863974,
+        26.0,
+        1131.84272051,
+        637.0
+      ],
+      "uniform_scale": 0.6769394261424017,
+      "new_footer": "8 / 16"
+    },
+    {
+      "global_page": 9,
+      "module_id": "module-03",
+      "figure_id": "olden-workloads",
+      "image": "presentation/modules/module-03/assets/module-03-olden-workloads-v0.0.png",
+      "image_sha256": "293cd227c33c1f2219c4165e0ed442bdddec45ec3bae36789e8f3ec4bd6337f9",
+      "source_dimensions_px": [
+        1536,
+        1024
+      ],
+      "bounds_pt": [
+        122.25,
+        26.0,
+        955.5,
+        637.0
+      ],
+      "uniform_scale": 0.6220703125,
+      "new_footer": "9 / 16"
+    },
+    {
+      "global_page": 10,
+      "module_id": "module-04",
+      "figure_id": "main-batch-summary",
+      "image": "presentation/modules/module-04/assets/module-04-main-batch-summary-v0.1.png",
+      "image_sha256": "b6c4a1218960577c41b81ff9a83a55f166e5694e5f966dd87296f0343169b23e",
+      "source_dimensions_px": [
+        3445,
+        2278
+      ],
+      "bounds_pt": [
+        118.33516242,
+        26.0,
+        963.32967515,
+        637.0
+      ],
+      "uniform_scale": 0.2796312554872695,
+      "new_footer": "10 / 16"
+    },
+    {
+      "global_page": 11,
+      "module_id": "module-04",
+      "figure_id": "program-runtime-ratios",
+      "image": "presentation/modules/module-04/assets/module-04-program-runtime-ratios-v0.0.png",
+      "image_sha256": "ac4a49f2351c146572566d706e7749b589c1ffcc07415ec404ddde22c3ef464c",
+      "source_dimensions_px": [
+        2800,
+        1875
+      ],
+      "bounds_pt": [
+        124.37333333,
+        26.0,
+        951.25333333,
+        637.0
+      ],
+      "uniform_scale": 0.33973333333333333,
+      "new_footer": "11 / 16"
+    },
+    {
+      "global_page": 12,
+      "module_id": "module-05",
+      "figure_id": "treeadd-evidence",
+      "image": "presentation/modules/module-05/assets/module-05-treeadd-evidence-v0.2.png",
+      "image_sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4",
+      "source_dimensions_px": [
+        3840,
+        2160
+      ],
+      "bounds_pt": [
+        33.77777778,
+        26.0,
+        1132.44444444,
+        637.0
+      ],
+      "uniform_scale": 0.2949074074074074,
+      "new_footer": "12 / 16"
+    },
+    {
+      "global_page": 13,
+      "module_id": "module-05",
+      "figure_id": "hardware-compiler",
+      "image": "presentation/modules/module-05/assets/module-05-hardware-compiler-v0.1.png",
+      "image_sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca",
+      "source_dimensions_px": [
+        3840,
+        2160
+      ],
+      "bounds_pt": [
+        33.77777778,
+        26.0,
+        1132.44444444,
+        637.0
+      ],
+      "uniform_scale": 0.2949074074074074,
+      "new_footer": "13 / 16"
+    },
+    {
+      "global_page": 14,
+      "module_id": "module-06",
+      "figure_id": "design-and-summary",
+      "image": "presentation/modules/module-06/assets/module-06-design-and-summary-v0.1.png",
+      "image_sha256": "d3e0c6e512c726e28085d4a44051c1be512fb266241648652372ab4e204a2b2e",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "bounds_pt": [
+        33.77777778,
+        26.0,
+        1132.44444444,
+        637.0
+      ],
+      "uniform_scale": 0.35388888888888886,
+      "new_footer": "14 / 16"
+    },
+    {
+      "global_page": 15,
+      "module_id": "module-06",
+      "figure_id": "program-effects",
+      "image": "presentation/modules/module-06/assets/module-06-program-effects-v0.1.png",
+      "image_sha256": "70e75ec7c0eca16a33d4d0407bb701dfa2f68beb4079b80ba46f8e991e930205",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "bounds_pt": [
+        33.77777778,
+        26.0,
+        1132.44444444,
+        637.0
+      ],
+      "uniform_scale": 0.35388888888888886,
+      "new_footer": "15 / 16"
+    },
+    {
+      "global_page": 16,
+      "module_id": "module-07",
+      "figure_id": "conclusions-and-lessons",
+      "image": "presentation/modules/module-07/assets/module-07-conclusions-and-lessons-v0.1.png",
+      "image_sha256": "22b289a68c0a5bd2eaf002bfc09c68ea576ed51fa243fbed730838d011685c94",
+      "source_dimensions_px": [
+        3200,
+        1800
+      ],
+      "bounds_pt": [
+        33.77777778,
+        26.0,
+        1132.44444444,
+        637.0
+      ],
+      "uniform_scale": 0.35388888888888886,
+      "new_footer": "16 / 16"
+    }
+  ],
+  "notes_numbering_policy": "Remove only the isolated original local footer text at y=26 pt, then add the continuous counter in the same reserved footer. All body text, original figure pixels and page layouts are retained.",
+  "figure_policy": "One original approved PNG per 16:9 page; uniform contain scaling without cropping or stretching. Only the global page counter is added.",
+  "bookmarks": "Seven module headings with sixteen figure entries in each PDF."
+}

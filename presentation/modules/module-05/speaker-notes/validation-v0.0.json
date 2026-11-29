@@ -1,0 +1,94 @@
+{
+  "status": "pass",
+  "pdf_sha256": "731e3927fc3ceaf46a38e20773d757ee6cc0a7554b3bb60d4e4c24f087c0a47f",
+  "source_sha256": "46dc5635c1f54b10fcf4b8947626efb6f6574f9ada8cf622569351259c17b1b1",
+  "pages": 2,
+  "bookmarks": 2,
+  "page_checks": [
+    {
+      "page": 1,
+      "figure_id": "treeadd-evidence",
+      "all_narration_present": true,
+      "all_pointing_cues_present": true,
+      "correct_page_number": true,
+      "embedded_image_rgb_pixels_identical": true,
+      "image_sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4",
+      "image_pixels": [
+        3840,
+        2160
+      ],
+      "embedded_body_fonts": [
+        "/AAAAAA+TimesNewRomanPSMT",
+        "/AAAAAA+TimesNewRomanPS-BoldMT"
+      ],
+      "paragraphs": 11
+    },
+    {
+      "page": 2,
+      "figure_id": "hardware-compiler",
+      "all_narration_present": true,
+      "all_pointing_cues_present": true,
+      "correct_page_number": true,
+      "embedded_image_rgb_pixels_identical": true,
+      "image_sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca",
+      "image_pixels": [
+        3840,
+        2160
+      ],
+      "embedded_body_fonts": [
+        "/AAAAAA+TimesNewRomanPSMT",
+        "/AAAAAA+TimesNewRomanPS-BoldMT"
+      ],
+      "paragraphs": 4
+    }
+  ],
+  "deterministic_pdf_rebuild": "byte_identical",
+  "build_environment": {
+    "pages": [
+      {
+        "page": 1,
+        "figure_id": "treeadd-evidence",
+        "asset": "assets/module-05-treeadd-evidence-v0.2.png",
+        "image_sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4",
+        "image_bounds_pt": [
+          42.0,
+          294.01,
+          526.0,
+          295.88
+        ],
+        "narration_bottom_pt": 62.89
+      },
+      {
+        "page": 2,
+        "figure_id": "hardware-compiler",
+        "asset": "assets/module-05-hardware-compiler-v0.1.png",
+        "image_sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca",
+        "image_bounds_pt": [
+          42.0,
+          294.01,
+          526.0,
+          295.88
+        ],
+        "narration_bottom_pt": 439.89
+      }
+    ],
+    "fonts": [
+      {
+        "alias": "Body",
+        "filename": "Times New Roman.ttf",
+        "sha256": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3"
+      },
+      {
+        "alias": "BodyBold",
+        "filename": "Times New Roman Bold.ttf",
+        "sha256": "50f5b1f27b7d34621090e437e8b1dd4510a22d2823fc876b3286bed327b64bbb"
+      }
+    ],
+    "page_size_pt": [
+      1190.5511811023623,
+      841.8897637795277
+    ],
+    "reportlab_version": "4.4.9"
+  },
+  "checks": "Full source-to-PDF text, pointing cues, page numbers, figure identity/exact RGB pixels and embedded TNR fonts; original assets unchanged."
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "module_id": "module-01",
+  "pdf_sha256": "b5a345a87a7c434952f56825a5404c55e14f72f549bbdd5b04adcb7b773b0f4f",
+  "pages": 1,
+  "bookmarks": 1,
+  "paragraph_pairs": 4,
+  "all_english_text_present": true,
+  "embedded_image_pixels": "exact_match",
+  "embedded_fonts": [
+    "/AAAAAA+TimesNewRomanPSMT",
+    "/AAAAAA+TimesNewRomanPS-BoldMT"
+  ],
+  "deterministic_rebuild": "byte_identical",
+  "visual_review": "recorded_separately",
+  "root_visual_review": "Complete final page inspected. Image left and English narration right; all paragraphs, headings, reference notes and footer clear, without clipping or overlap.",
+  "independent_cross_review": "speaker-notes/cross-review-v0.0.json"
+}

@@ -1,0 +1,36 @@
+{
+  "artifact_id": "module-01-speaker-notes-en",
+  "exact_version": "v0.0",
+  "language": "en",
+  "created_date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "basis": "Complete English translation of the 4 user-approved Chinese paragraphs, paired with the corresponding approved PNG in its own module. Reference notes are not spoken.",
+  "authorization": "帮我归档这两张图片及对应讲稿到各自部分",
+  "ai_assistance": "AI-assisted translation, PDF layout and verification; independent cross review retained.",
+  "sections": [
+    {
+      "number": 1,
+      "id": "motivation-and-questions",
+      "title": "Motivation and study questions",
+      "title_zh": "第一部分：研究问题、论文贡献与复现范围",
+      "image": "assets/module-01-motivation-and-questions-v0.1.png",
+      "image_sha256": "f361d8a1143ec9dfce2e1be2a7c0a959dd6e11a6eae3bb4234eadf7a6d678cfd",
+      "zh": [
+        "我们研究的是2012年USENIX ATC论文AddressSanitizer。它关注C和C++程序中的越界访问与堆内存释放后使用。这些错误会影响系统软件的可靠性，并可能带来安全问题。检测工具需要在发现错误的能力与额外运行成本之间作出取舍。",
+        "ASan把编译阶段的插桩与专门的运行时支持结合起来，目标是在检测这些错误的同时降低开销。论文Figure 2报告，SPEC CPU2006中C/C++基准程序的平均耗时增加约73%，也就是原来的1.73倍。这个结果为我们的时间开销研究提供了参照。",
+        "我们的主实验使用现代LLVM中的ASan，在ARM64 Linux虚拟机和六个Olden程序上，比较启用ASan与普通版本的墙钟耗时，并观察程序之间的差异。扩展实验进一步比较两组都启用ASan、同一批次内每个程序使用同一份二进制时，32 B与64 B堆红区配置请求对耗时的影响。",
+        "由于平台、工具链和工作负载都与2012年的实验存在差异，我们检验的是这些设置下的方法与开销方向，不预先要求得到相同的SPEC数值。接下来先解释ASan如何通过影子内存、插桩和运行时分配器完成检测，再介绍我们的实验设计与结果。"
+      ],
+      "en": [
+        "We study AddressSanitizer, a paper published at USENIX ATC 2012. It addresses out-of-bounds accesses and heap use-after-free in C and C++ programs. These errors can undermine the reliability of systems software and may pose security risks. Memory-error detection tools must balance their ability to find errors against the additional execution cost.",
+        "ASan combines compile-time instrumentation with specialized runtime support, aiming to reduce overhead while detecting these errors. Figure 2 of the paper reports an average execution-time increase of approximately 73% for the C/C++ benchmarks in SPEC CPU2006, equivalent to a runtime ratio of 1.73. This result provides a reference for our runtime-overhead study.",
+        "Our main experiment uses ASan from a modern LLVM toolchain to compare wall-clock execution time between ASan-enabled and baseline versions of six Olden programs in an ARM64 Linux virtual machine, while also examining differences across programs. The extension then examines the runtime effects of the requested 32 B and 64 B heap-redzone configurations, with ASan enabled in both configurations and the same binary used for each program within the same batch.",
+        "The platform, toolchain, and workloads all differ from those in the 2012 experiments. Our focus is therefore on reproducing the comparison method and testing the direction of overhead under our settings; numerical agreement with the SPEC result is not a prespecified requirement. We will first explain how ASan performs detection through shadow memory, instrumentation, and the runtime allocator, and then present our experimental design and results."
+      ],
+      "reference_notes": [
+        "Serebryany et al. AddressSanitizer, USENIX ATC 2012, Abstract, section 1 and Figure 2.",
+        "Original Figure 2 uses C/C++ SPEC CPU2006. The project tests a reduced local overhead-direction claim."
+      ]
+    }
+  ]
+}

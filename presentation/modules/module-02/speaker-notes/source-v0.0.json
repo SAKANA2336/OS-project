@@ -1,0 +1,86 @@
+{
+  "artifact_id": "module-02-speaker-notes-en",
+  "exact_version": "v0.0",
+  "language": "en",
+  "created_date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "basis": "Complete translation of the user-approved opening and 11 Chinese body paragraphs. Three approved PNGs are paired one-to-one with narration by page. Reference notes are not spoken.",
+  "authorization": "帮我将这三张图片以及对应的英文讲稿归档",
+  "ai_assistance": "AI-assisted translation, layout and verification; independent technical and visual reviews retained.",
+  "opening": {
+    "zh": "下面通过一个申请10字节堆内存的例子，说明ASan怎样判断一次内存访问是否合法。影子内存记录状态，插桩代码在读写前检查状态，运行时分配器随对象的申请和释放更新状态。",
+    "en": "Using a 10-byte heap allocation as an example, we will now explain how ASan checks whether a memory access is allowed. Shadow memory records the state, instrumentation checks it before reads and writes, and the runtime allocator updates it as objects are allocated and freed."
+  },
+  "sections": [
+    {
+      "number": 1,
+      "id": "shadow-memory",
+      "title": "Shadow memory: a compact accessibility table",
+      "title_zh": "影子内存：把可访问状态压缩成一张表",
+      "image": "assets/module-02-shadow-memory-v0.1.png",
+      "image_sha256": "d88212a76b58f075100c6d9390c9883dbdde25a7182f83be33069ffbea3d823b",
+      "zh": [
+        "ASan额外维护一块影子内存，用来记录应用内存中哪些位置可以访问。它把应用内存按8字节对齐分组，用一个影子字节描述每组8字节的状态。这样，检查一次访问时就可以先查这张紧凑的状态表。",
+        "图中对象从8字节边界开始，总共申请10字节。前8字节都可访问，所以第一组的影子值是0。第二组只有前2字节属于对象，所以影子值是2。再后一组完全位于图示红区，整组都不可访问，用负值标记。一般来说，0表示整组可访问，1到7表示只有前面相应数量的字节可访问，负值表示整组都不可访问。",
+        "ASan通过公式ShadowAddr = (Addr >> 3) + Offset直接定位影子字节。右移3位相当于除以8并向下取整，用来找到地址所属的组；Offset把它映射到影子内存区域。这里的8∶1是应用内存与影子内存的映射比例，总内存开销还包括红区、隔离队列等部分。"
+      ],
+      "en": [
+        "ASan maintains an additional shadow memory region to record which locations in application memory are accessible. It divides application memory into groups aligned to 8-byte boundaries and uses one shadow byte to describe the state of each 8-byte group. A memory-access check can then consult this compact state table first.",
+        "In this figure, we request 10 bytes for an object that starts at an 8-byte boundary. The first 8 bytes are all accessible, so the first group has a shadow value of 0. Only the first 2 bytes of the second group belong to the object, so its shadow value is 2. The following group lies entirely inside the redzone shown in the figure; the whole group is inaccessible and is marked with a negative value. In general, 0 means that the whole group is accessible, values from 1 to 7 mean that only that many bytes at the beginning are accessible, and a negative value means that the entire group is inaccessible.",
+        "ASan directly locates the shadow byte using the formula ShadowAddr = (Addr >> 3) + Offset. Shifting right by 3 is equivalent to dividing by 8 and rounding down, which identifies the group containing the address; adding Offset places the result in the shadow memory region. Here, 8:1 is the mapping ratio between application memory and shadow memory. The total memory overhead also includes components such as redzones and the quarantine queue."
+      ],
+      "reference_notes": [
+        "Serebryany et al. AddressSanitizer, USENIX ATC 2012, section 3.1.",
+        "One 8-byte-aligned 10-byte object. 8:1 is a mapping ratio, not total memory overhead."
+      ]
+    },
+    {
+      "number": 2,
+      "id": "instrumentation",
+      "title": "Instrumentation: check before the memory access",
+      "title_zh": "插桩：在真正读写之前先查表",
+      "image": "assets/module-02-instrumentation-v0.1.png",
+      "image_sha256": "31eb18129edee7aa4d62acd0a9981f01179d2794ce71ce930eef214ce72bad92",
+      "zh": [
+        "影子内存提供了状态，插桩则让程序在访问内存之前使用这些状态。编译器在编译阶段加入检查代码；程序运行到相应的读写位置时，先计算影子地址，读取影子字节并判断，检查通过后才执行原来的读写。发现非法访问时，就报告错误并停止。",
+        "这里先讨论论文中的1、2、4、8字节访问，并假设N字节访问按N字节对齐。在这些条件下，影子值为0时允许访问，负值时报告错误。若影子值是1到7，还要看这次访问是否完全落在有效前缀内。具体就是：访问起点在8字节组内的偏移，加上访问长度N，不能超过影子值。",
+        "继续使用刚才的10字节对象，把它看作char类型的缓冲区a。读取a[9]时，组内偏移是1，读取长度是1，1加1不超过影子值2，所以允许。读取a[10]时，组内偏移变成2，2加1超过2，就会在真正读取之前报告越界。",
+        "这些检查会增加一次影子内存读取，以及地址计算、比较和分支等工作，因此会带来运行时间开销。后面的主实验就是测量启用ASan后程序整体增加了多少耗时。图中保留了论文的对齐前提；非对齐且跨组的访问涉及论文另外讨论的检测限制。"
+      ],
+      "en": [
+        "Shadow memory supplies the state, while instrumentation makes the program use that state before accessing memory. The compiler inserts checking code at compile time. When execution reaches the corresponding read or write operation, the program first computes the shadow address, reads the shadow byte, and checks it. The original read or write is performed only if the check passes. If an invalid access is detected, the program reports the error and stops.",
+        "Here we first consider the 1-, 2-, 4-, and 8-byte accesses discussed in the paper, assuming that an N-byte access is aligned to N bytes. Under these conditions, a shadow value of 0 allows the access, and a negative value triggers an error report. If the shadow value is between 1 and 7, we must also check whether the entire access falls within the valid prefix. Specifically, the starting offset within the 8-byte group plus the access length N must not exceed the shadow value.",
+        "Continuing with the same 10-byte object, let us view it as a char buffer named a. For a read of a[9], the offset within the group is 1 and the read length is 1. Since 1 plus 1 does not exceed the shadow value of 2, the read is allowed. For a read of a[10], the offset becomes 2, and 2 plus 1 exceeds 2, so the out-of-bounds access is reported before the actual read.",
+        "These checks add a shadow memory read, along with work such as address calculation, comparisons, and branches, and therefore introduce execution-time overhead. The main experiment that follows measures how much total execution time increases when ASan is enabled. The figure retains the paper's alignment assumption; unaligned accesses that cross group boundaries involve detection limitations discussed elsewhere in the paper."
+      ],
+      "reference_notes": [
+        "Serebryany et al. AddressSanitizer, USENIX ATC 2012, section 3.2.",
+        "The explanation assumes N-byte alignment for N = 1, 2, 4, 8. Unaligned-crossing limitations: section 3.5."
+      ]
+    },
+    {
+      "number": 3,
+      "id": "runtime-allocator",
+      "title": "Runtime allocator: maintain the shadow state",
+      "title_zh": "运行时分配器：随着申请和释放更新状态",
+      "image": "assets/module-02-runtime-allocator-v0.1.png",
+      "image_sha256": "80d3623e85e944fa4b556cf0a164428658e092dd7977e221a00603dc36b41e6e",
+      "zh": [
+        "对于堆内存，ASan使用专门的运行时分配器管理malloc和free。申请10字节时，分配器将用户对象标记为可访问，并在周围安排不可访问的红区。这里的poisoning，就是修改影子状态，把相应区域标记为不可访问；经过插桩的代码如果越界进入红区，就有机会在读写前发现错误。",
+        "调用free(p)后，原来对象的用户区会立即被标记为不可访问。因此，旧指针虽然还保存着一个地址，但在这块区域仍被标记为不可访问时，经过插桩的读写就会报告释放后使用。释放的块还会进入FIFO隔离队列，延迟被重新分配。",
+        "隔离队列按容量管理，没有固定等待几秒的规则。块离开隔离队列、回到可复用池时，仍然保持不可访问；只有后续malloc真正重新使用它时，才把新对象的用户范围恢复为可访问，红区继续保持不可访问。延迟复用延长了发现释放后使用的机会，但不能保证捕获所有这类错误。",
+        "到这里，三个部分就连起来了：分配器维护对象生命周期对应的影子状态，插桩代码在访问之前检查这些状态。这也为后面的实验作了铺垫：主实验测量启用ASan后的整体耗时，红区扩展则在保持程序二进制不变的条件下，比较两组红区配置请求对耗时的影响。"
+      ],
+      "en": [
+        "For heap memory, ASan uses a specialized runtime allocator to handle malloc and free. When 10 bytes are requested, the allocator marks the user object as accessible and surrounds it with inaccessible redzones. Here, poisoning means changing the shadow state to mark the corresponding region as inaccessible. If instrumented code crosses an object boundary into a redzone, there is an opportunity to detect the error before the read or write.",
+        "After free(p) is called, the original object's user region is immediately marked as inaccessible. Although the old pointer still holds an address, instrumented reads or writes will report a use-after-free while this region remains marked as inaccessible. The freed block also enters a first-in, first-out (FIFO) quarantine queue to delay its reuse by a later allocation.",
+        "The quarantine queue is managed according to its memory capacity. There is no fixed waiting period of several seconds. When a block leaves the quarantine and returns to the reusable pool, it remains inaccessible. Only when a later malloc actually reuses it is the user range of the new object made accessible again; the redzones remain inaccessible. Delaying reuse extends the opportunity to detect use-after-free errors, but cannot guarantee that all such errors are caught.",
+        "The three parts now fit together: the allocator maintains shadow states associated with the object lifecycle, and instrumentation checks these states before memory accesses. This also prepares us for the experiments that follow. The main experiment measures total execution time with ASan enabled, while the redzone extension keeps the program binary unchanged and compares how the two requested redzone configurations affect execution time."
+      ],
+      "reference_notes": [
+        "Serebryany et al. AddressSanitizer, USENIX ATC 2012, section 3.3.",
+        "A block remains poisoned after quarantine exit. Only a later allocation restores its new user range."
+      ]
+    }
+  ]
+}

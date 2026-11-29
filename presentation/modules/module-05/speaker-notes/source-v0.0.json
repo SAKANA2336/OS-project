@@ -1,0 +1,89 @@
+{
+  "artifact_id": "module-05-speaker-notes-en",
+  "exact_version": "v0.0",
+  "language": "en",
+  "created_date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "basis": "User-confirmed Chinese narration from the preceding discussion, translated to English and paired one-to-one with the two approved figures. Spoken paragraphs preserved; pointing cues recorded separately. Editorial advice after the draft is not part of the narration.",
+  "authorization": "可以，帮我归档这两张图片以及对应讲稿的英文版，讲稿与每一页一一对应",
+  "ai_assistance": "English translation, layout and PDF generation assisted by AI; independent technical and visual reviews retained.",
+  "sections": [
+    {
+      "number": 1,
+      "id": "treeadd-evidence",
+      "title": "treeadd: influence, phase costs and runtime control",
+      "title_zh": "treeadd 综合分析",
+      "image": "assets/module-05-treeadd-evidence-v0.2.png",
+      "image_sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4",
+      "zh": [
+        "上一部分展示了我们的主实验结果。接下来，我们进一步分析：哪些程序对整体平均倍率的影响最大，以及 treeadd 的额外耗时主要出现在哪里。",
+        "首先，我们在原有数据上逐个暂时留出一个程序，重新计算其余程序的平均倍率。",
+        "可以看到，留出 treeadd 时，平均倍率从约 2.27 倍降到 1.80 倍，下降约 21%，是六种留出情形中变化最大的。这说明，treeadd 对我们这组六程序的平均倍率影响最大，因此我们选择进一步研究它。",
+        "这里的留出用于分析影响，正式主结果仍然保留全部六个程序。",
+        "为了定位 treeadd 的额外耗时，我们进行了独立的三批诊断，分别测量构树和遍历阶段。构树包括节点的内存分配与初始化，遍历则是在已有树结构上读取节点并求和。",
+        "完整 ASan 相比普通版本，整个进程增加约 494 毫秒，其中构树阶段增加约 485 毫秒，遍历阶段只增加约 1.7 毫秒。",
+        "因此，在当前输入和设置下，主要的观测增量集中在构树阶段。",
+        "接下来，我们加入一个运行库对照，进一步观察这部分增加与什么有关。",
+        "A 是普通版本；B 复用 A 已经编译好的、没有 ASan 插桩的对象文件，只在链接时接入 ASan 运行库；C 则是完整启用 ASan 的版本。",
+        "三个版本的总耗时分别约为 131、615 和 625 毫秒。可以看到，仅接入运行库的 B，耗时就已经接近完整 ASan。C 相比 B 再增加约 9.8 毫秒，相对 B 增加约 1.6%。",
+        "这说明，在这组诊断中，即使没有对基准程序进行 ASan 插桩，接入运行库也已经呈现出大部分额外耗时。这里测到的是运行库接入后的综合影响，还不能将它全部称为分配器本身的成本。"
+      ],
+      "en": [
+        "The previous section presented our main experimental results. We now examine which programs have the greatest influence on the overall mean ratio, and where the additional execution time in treeadd occurs.",
+        "First, using the original data, we temporarily leave out one program at a time and recalculate the mean ratio for the remaining programs.",
+        "When treeadd is left out, the mean ratio decreases from about 2.27 to 1.80, a drop of about 21 percent. This is the largest change among the six omissions. treeadd therefore has the greatest influence on the mean ratio of our six-program suite, motivating a closer investigation.",
+        "These omissions assess influence. Our formal main result still includes all six programs.",
+        "To locate the additional execution time in treeadd, we conducted three independent diagnostic batches and measured construction and traversal separately. Construction includes memory allocation and initialization of nodes. Traversal reads the nodes of the existing tree and adds their values.",
+        "Compared with the baseline, full ASan adds about 494 milliseconds to whole-process time. Construction accounts for about 485 milliseconds of this increase, while traversal adds only about 1.7 milliseconds.",
+        "Under the current input and settings, the observed increase is therefore concentrated in tree construction.",
+        "We then add a runtime-linked control to examine what this increase is associated with.",
+        "A is the baseline. B reuses A's already compiled benchmark object files, which have no ASan instrumentation, and adds the ASan runtime only at link time. C enables full ASan.",
+        "Whole-process times are approximately 131, 615 and 625 milliseconds, respectively. B, which only links the runtime, already takes nearly as long as full ASan. C adds about 9.8 milliseconds over B, an increase of about 1.6 percent relative to B.",
+        "In this diagnostic, linking the runtime already produces most of the additional execution time, even without ASan instrumentation in the benchmark objects. This contrast measures the combined effects of linking the runtime. It does not identify all of that increase as the allocator's own cost."
+      ],
+      "cues_before": {
+        "1": {
+          "zh": "指向左侧 a 图",
+          "en": "Point to panel (a)"
+        },
+        "4": {
+          "zh": "指向中间 b 图",
+          "en": "Point to panel (b)"
+        },
+        "7": {
+          "zh": "指向右侧 c 图",
+          "en": "Point to panel (c)"
+        }
+      },
+      "reference_notes": [
+        "Values and error bars show means and batch sample SDs; n = 3. Panel (a) uses original main data; panels (b-c) use new diagnostic batches.",
+        "Omissions assess influence and leave the formal main result unchanged. The 1.6 percent increase is relative to B."
+      ]
+    },
+    {
+      "number": 2,
+      "id": "hardware-compiler",
+      "title": "Hardware and compiler differences",
+      "title_zh": "硬件与编译器差异",
+      "image": "assets/module-05-hardware-compiler-v0.1.png",
+      "image_sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca",
+      "zh": [
+        "以上分析解释了我们本地结果中的主要现象。与原论文比较时，还需要考虑实验环境的差异。",
+        "硬件方面，原论文使用基于 Intel Xeon 的 x86-64 工作站，而我们使用 Apple Silicon 主机上的 ARM64 Linux 虚拟机。处理器架构、执行环境和可用资源都有变化。",
+        "工具链方面，原论文使用当时的 LLVM/Clang 实现，我们使用 Clang 和 compiler-rt 18.1.3。虽然双方都采用 -O2，但相同优化等级并不意味着生成相同的机器码，也不意味着运行库行为相同。",
+        "再结合第三部分已经说明的工作负载差异，我们的数值应当放在当前平台、工具链和所选程序的范围内理解。这些设置差异已经得到确认，但我们尚未分别测量硬件和编译器变化的贡献，因此不能将与论文之间的数值差距单独归因于其中一项。"
+      ],
+      "en": [
+        "Those analyses explain the main patterns in our local results. Comparison with the original paper also requires us to consider differences in the experimental environment.",
+        "For hardware, the paper used an Intel Xeon x86-64 workstation. We use an ARM64 Linux virtual machine on an Apple Silicon host. The processor architecture, execution environment and available resources differ.",
+        "For the toolchain, the paper used the LLVM/Clang implementation of its time. We use Clang and compiler-rt 18.1.3. Both use -O2, but the same optimization level does not imply identical machine code or identical runtime behavior.",
+        "Together with the workload differences described in Module 3, these conditions define the scope in which our numerical results should be interpreted: the current platform, toolchain and selected programs. These differences in settings are confirmed, but we have not separately measured the contributions of hardware and compiler changes. We therefore cannot attribute the numerical gap from the paper to either factor alone."
+      ],
+      "cues_before": {},
+      "reference_notes": [
+        "Settings differ from the paper; hardware and compiler contributions have not been isolated.",
+        "Paper: Serebryany et al., USENIX ATC 2012, section 4. Detailed setup is in Module 3."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "review_id": "module-02-visual-review-v0.0",
+  "exact_version": "v0.0",
+  "review_date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "status": "pass",
+  "review_type": "independent_visual_layout_and_technical_consistency",
+  "pdf": {
+    "logical_path": "output/pdf/module-02-speaker-notes-en-v0.0.pdf",
+    "sha256": "153405081bb966571a09e212364c4a5cffd40e85d130e83a079d8f23cf852510"
+  },
+  "bilingual_source": {
+    "logical_path": "speaker-notes/source-v0.0.json",
+    "sha256": "a258202f326bedcf105fbccc9bd5fb353acdd62cc0c8c40a549b4f8c7dd81613",
+    "body_paragraph_pairs": 11,
+    "opening_pair_present": true
+  },
+  "reviewed_page_renders": [
+    {
+      "page": 1,
+      "file": "page-1.png",
+      "sha256": "6e28fc8b4e3eeff434ce83b1e890754fe62d812c3f244d4ba5ee9258b5b2a9f2"
+    },
+    {
+      "page": 2,
+      "file": "page-2.png",
+      "sha256": "17235849a0591075c73dcd3cc27c5ed8525163e29a7104ee013d9a6fd5b4c5b4"
+    },
+    {
+      "page": 3,
+      "file": "page-3.png",
+      "sha256": "8013aa349e5f794aa8027922ac1bd9e7e7c202d6dd58b2656d5ded9d318a5717"
+    }
+  ],
+  "checks": {
+    "three_figures_in_shadow_instrumentation_allocator_order": "pass",
+    "figure_left_narration_right_on_all_pages": "pass",
+    "figure_and_narration_correspondence": "pass",
+    "readable_text_and_rendered_glyphs": "pass",
+    "mapping_formula_shadow_zero_two_negative_and_access_inequalities": "pass",
+    "pending_access_checked_before_original_load_or_store": "pass",
+    "quarantine_exit_remains_poisoned_until_new_user_range_allocated": "pass",
+    "headings_reference_notes_page_numbers_and_footers": "pass",
+    "no_clipping_overflow_text_overlap_or_arrow_obstruction": "pass",
+    "whitespace_and_column_spacing": "pass"
+  },
+  "findings": [],
+  "scope_note": "Viewed all three supplied rendered pages and read the bilingual narration source. This review adds no experimental or causal claim. Root separately verifies PDF text completeness, embedded-image identity, fonts and deterministic rebuilding.",
+  "repository_files_modified": false
+}

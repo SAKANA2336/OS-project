@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "date": "2026-11-27",
+  "scientific_scope": "Existing frozen exp-002 evidence only",
+  "source_hash_recheck": "passed",
+  "numerical_review": "Independent agent recomputation and builder raw-time recomputation agreed",
+  "figures": [
+    {
+      "png": "module-06-design-and-summary-preview-v0.1.png",
+      "sha256": "d3e0c6e512c726e28085d4a44051c1be512fb266241648652372ab4e204a2b2e",
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "pdf_text_check": "passed",
+      "visual_review": "passed independently: no clipping, overlap or label conflicts"
+    },
+    {
+      "png": "module-06-program-effects-preview-v0.1.png",
+      "sha256": "70e75ec7c0eca16a33d4d0407bb701dfa2f68beb4079b80ba46f8e991e930205",
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "pdf_text_check": "passed",
+      "visual_review": "passed independently: no clipping, overlap or label conflicts"
+    }
+  ],
+  "narration_source": "narration-zh-v0.0.json",
+  "narration_sha256": "e3741acd428ad23a9d895dac9027450151cad9b3e82a46a314cf042b5f5e55f0",
+  "note": "Both v0.0 and v0.1 previews retained; latest draft is v0.1. No formal module-06 archive was created."
+}

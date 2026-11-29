@@ -1,0 +1,32 @@
+{
+  "status": "pass",
+  "verified_at": "2026-11-26T14:57:31.113821+00:00",
+  "figures": [
+    {
+      "file": "module-05-treeadd-evidence-preview-v0.2.png",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4",
+      "text_overlap_check": "pass",
+      "root_visual_review": "pass",
+      "pdf_text_check": "pass"
+    },
+    {
+      "file": "module-05-hardware-compiler-preview-v0.1.png",
+      "pixels": [
+        3840,
+        2160
+      ],
+      "sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca",
+      "text_overlap_check": "pass",
+      "root_visual_review": "pass",
+      "pdf_text_check": "pass"
+    }
+  ],
+  "source_files_unchanged": 10,
+  "archive_authorized": false,
+  "repository_writes": false,
+  "delivery": "Two temporary scientific PNG previews only; source datasets, original results and archived presentation files unchanged."
+}

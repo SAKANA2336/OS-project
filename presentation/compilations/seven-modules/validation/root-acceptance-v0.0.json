@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "source_modules": 7,
+  "pages_per_pdf": 16,
+  "same_page_mapping": true,
+  "notes_text": "All original page text is retained except the deliberately replaced local counter; complete source-to-output normalized-text equality passed on every page.",
+  "image_identity": "All sixteen source images appear once in each PDF with exact decoded pixels.",
+  "figure_geometry": "Each figure uses one uniform scale, fully inside its 16:9 page and outside the footer strip; no narration is present in the figures-only text layer.",
+  "navigation": "Seven module bookmarks plus sixteen figure entries per PDF, with module starts 1,2,5,10,12,14,16.",
+  "root_visual_review": "Contact sheets for notes pages1-4 and9-12, figures pages5-8 and13-16 inspected. Independent reviewers inspected all 16 complete pages of each PDF. No clipping, overflow, old counter ghosting or missing labels found.",
+  "rebuild": "Both PDFs rebuilt byte-identically.",
+  "independent_reviews": [
+    "provenance/source-review-v0.0.json",
+    "validation/notes-visual-review-v0.0.json",
+    "validation/figures-visual-review-v0.0.json"
+  ]
+}

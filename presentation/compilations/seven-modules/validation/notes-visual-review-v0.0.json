@@ -1,0 +1,276 @@
+{
+  "review_id": "seven-module-notes-visual-review-v0.0",
+  "exact_version": "v0.0",
+  "date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "status": "pass",
+  "review_type": "independent_full_page_visual_review",
+  "pdf": {
+    "logical_path": "output/pdf/seven-modules-with-speaker-notes-en-v0.0.pdf",
+    "sha256": "889f4462a102b6c36f4f26b21a797181fc5fdb1de80dbc24dba07b782bdcfe6c",
+    "pages": 16
+  },
+  "source_order_audit": {
+    "logical_path": "seven-module-compilation-source-review-v0.0.json",
+    "sha256": "3e648eaf804bf6e502b2bc4700d7b8ed3b95f7582ff52c0b14bdfe086ebf50c5"
+  },
+  "visual_review_method": "Viewed all sixteen supplied complete page renderings individually at 1654 x 1170 px using view_image. Contact sheets were not needed or used.",
+  "reviewed_pages": [
+    {
+      "page": 1,
+      "rendered_file": "notes/page-01.png",
+      "rendered_sha256": "04e7a65135e8062b7abda6c1df13f68eb7ddf6251fc6a7ce0dc918099fcf5c2f",
+      "module_id": "module-01",
+      "source_page_in_module": 1,
+      "figure_id": "motivation-and-questions",
+      "figure": {
+        "logical_path": "presentation/modules/module-01/assets/module-01-motivation-and-questions-v0.1.png",
+        "sha256": "f361d8a1143ec9dfce2e1be2a7c0a959dd6e11a6eae3bb4234eadf7a6d678cfd",
+        "bytes": 267023
+      },
+      "status": "pass",
+      "observed": "Module 1 opening and study-scope figure/narration correspond; global 1 / 16 counter is clean."
+    },
+    {
+      "page": 2,
+      "rendered_file": "notes/page-02.png",
+      "rendered_sha256": "b4fe589fa80057944ca62c3c76250839c5b709c48c057c05aa760eef9cbfab83",
+      "module_id": "module-02",
+      "source_page_in_module": 1,
+      "figure_id": "shadow-memory",
+      "figure": {
+        "logical_path": "presentation/modules/module-02/assets/module-02-shadow-memory-v0.1.png",
+        "sha256": "d88212a76b58f075100c6d9390c9883dbdde25a7182f83be33069ffbea3d823b",
+        "bytes": 240358
+      },
+      "status": "pass",
+      "observed": "Module 2 starts correctly; opening narration, shadow-memory states and mapping formula display fully."
+    },
+    {
+      "page": 3,
+      "rendered_file": "notes/page-03.png",
+      "rendered_sha256": "e5f74cf5adc0b04b3c73473462d406c99f9b437da3a839c3c767214b14ce89a6",
+      "module_id": "module-02",
+      "source_page_in_module": 2,
+      "figure_id": "instrumentation",
+      "figure": {
+        "logical_path": "presentation/modules/module-02/assets/module-02-instrumentation-v0.1.png",
+        "sha256": "31eb18129edee7aa4d62acd0a9981f01179d2794ce71ce930eef214ce72bad92",
+        "bytes": 299133
+      },
+      "status": "pass",
+      "observed": "Instrumentation flow arrows and access conditions are unobscured; source figure and narration correspond."
+    },
+    {
+      "page": 4,
+      "rendered_file": "notes/page-04.png",
+      "rendered_sha256": "32daa034fdb19b1394559e6445ddeb3d9e0f26283c80f5ba4fff122c4389eece",
+      "module_id": "module-02",
+      "source_page_in_module": 3,
+      "figure_id": "runtime-allocator",
+      "figure": {
+        "logical_path": "presentation/modules/module-02/assets/module-02-runtime-allocator-v0.1.png",
+        "sha256": "80d3623e85e944fa4b556cf0a164428658e092dd7977e221a00603dc36b41e6e",
+        "bytes": 255445
+      },
+      "status": "pass",
+      "observed": "Allocator lifecycle and quarantine states are intact; Module 2 ends before the next module."
+    },
+    {
+      "page": 5,
+      "rendered_file": "notes/page-05.png",
+      "rendered_sha256": "7e9a745b21d38f6adcc0d2ca5cecf80279c9def83d12902a1460eb5bcedf365d",
+      "module_id": "module-03",
+      "source_page_in_module": 1,
+      "figure_id": "experimental-workflow",
+      "figure": {
+        "logical_path": "presentation/modules/module-03/assets/module-03-experimental-workflow-v0.0.png",
+        "sha256": "a085d93147a2cfac6196e032090d3905075292e453d5ffeeae74f6ab67852cee",
+        "bytes": 1076033
+      },
+      "status": "pass",
+      "observed": "Module 3 starts at the experimental-workflow page; long narration fits without overflow."
+    },
+    {
+      "page": 6,
+      "rendered_file": "notes/page-06.png",
+      "rendered_sha256": "6c46bc0f4eaa344ba78abec2ba3949c8988aa3ceb6642957fe25efb6be2bf44f",
+      "module_id": "module-03",
+      "source_page_in_module": 2,
+      "figure_id": "settings-comparison",
+      "figure": {
+        "logical_path": "presentation/modules/module-03/assets/module-03-settings-comparison-v0.0.png",
+        "sha256": "aa9ac121a87801ee8ecc078a398fce3b9aad7bcf7b07dc0cdf98cf5f688b6fd2",
+        "bytes": 1351851
+      },
+      "status": "pass",
+      "observed": "Settings table and eight narration paragraphs remain readable and within their columns."
+    },
+    {
+      "page": 7,
+      "rendered_file": "notes/page-07.png",
+      "rendered_sha256": "40c25b9f062d1504c32d73c19c9d23f293e025c2822184990a2bd3f80f5138aa",
+      "module_id": "module-03",
+      "source_page_in_module": 3,
+      "figure_id": "sampling-structure",
+      "figure": {
+        "logical_path": "presentation/modules/module-03/assets/module-03-sampling-structure-v0.0.png",
+        "sha256": "78466d4051da963f59a67bf6665c33b8ef58e874f846586eeb931657bc553c0f",
+        "bytes": 1269655
+      },
+      "status": "pass",
+      "observed": "Sampling table and statistical-unit explanation correspond; n = 3 notation is legible."
+    },
+    {
+      "page": 8,
+      "rendered_file": "notes/page-08.png",
+      "rendered_sha256": "44c225f9dcb1b87cb4bfd96628ea191386ace995c84270c3fd545d28f1edd2fa",
+      "module_id": "module-03",
+      "source_page_in_module": 4,
+      "figure_id": "statistical-aggregation",
+      "figure": {
+        "logical_path": "presentation/modules/module-03/assets/module-03-statistical-aggregation-v0.0.png",
+        "sha256": "bbfb5eea30a0933fdfce16908a5f39caadc0737f71f1e6bd43437814d1a74f67",
+        "bytes": 1368707
+      },
+      "status": "pass",
+      "observed": "Statistical workflow and all four right-column equations display fully, including sums, overbars, square root and the 3 - 1 denominator; final narration remains above the footer."
+    },
+    {
+      "page": 9,
+      "rendered_file": "notes/page-09.png",
+      "rendered_sha256": "22b907fecdb9d3aee7e9b0c0bd52a5472243e3ef9f060be7c1b82d08873eae95",
+      "module_id": "module-03",
+      "source_page_in_module": 5,
+      "figure_id": "olden-workloads",
+      "figure": {
+        "logical_path": "presentation/modules/module-03/assets/module-03-olden-workloads-v0.0.png",
+        "sha256": "293cd227c33c1f2219c4165e0ed442bdddec45ec3bae36789e8f3ec4bd6337f9",
+        "bytes": 1310677
+      },
+      "status": "pass",
+      "observed": "Olden-workload figure closes Module 3 in the approved fifth-figure position."
+    },
+    {
+      "page": 10,
+      "rendered_file": "notes/page-10.png",
+      "rendered_sha256": "3fee25f85c5da772e811f1fbae1113c4ebde4d1ad071eb06452dc535c60c9b85",
+      "module_id": "module-04",
+      "source_page_in_module": 1,
+      "figure_id": "main-batch-summary",
+      "figure": {
+        "logical_path": "presentation/modules/module-04/assets/module-04-main-batch-summary-v0.1.png",
+        "sha256": "b6c4a1218960577c41b81ff9a83a55f166e5694e5f966dd87296f0343169b23e",
+        "bytes": 262281
+      },
+      "status": "pass",
+      "observed": "Module 4 starts at the batch summary and paper comparison; transition paragraph is fully visible."
+    },
+    {
+      "page": 11,
+      "rendered_file": "notes/page-11.png",
+      "rendered_sha256": "eab8cb802fc9bf0742398aa74e9470b35f39439c9fecaefbc8fc128410c9797c",
+      "module_id": "module-04",
+      "source_page_in_module": 2,
+      "figure_id": "program-runtime-ratios",
+      "figure": {
+        "logical_path": "presentation/modules/module-04/assets/module-04-program-runtime-ratios-v0.0.png",
+        "sha256": "ac4a49f2351c146572566d706e7749b589c1ffcc07415ec404ddde22c3ef464c",
+        "bytes": 172366
+      },
+      "status": "pass",
+      "observed": "Program-level point/error-bar chart and numerical column are unobscured; axes and baseline line are intact."
+    },
+    {
+      "page": 12,
+      "rendered_file": "notes/page-12.png",
+      "rendered_sha256": "7149d4ef8f8234160cfd55b2c0563619ee8609aeb251bf63ab3eaa5f58c8ba59",
+      "module_id": "module-05",
+      "source_page_in_module": 1,
+      "figure_id": "treeadd-evidence",
+      "figure": {
+        "logical_path": "presentation/modules/module-05/assets/module-05-treeadd-evidence-v0.2.png",
+        "sha256": "bce0ac9d1b710ee82f8f4aa7bf4c5b05c9bd8750f26ea5c1473e5b99f28c76b4",
+        "bytes": 343738
+      },
+      "status": "pass",
+      "observed": "Module 5 begins with the three-panel treeadd figure; all eleven narration paragraphs and panel cues fit, with the final causal-boundary sentence above the footer."
+    },
+    {
+      "page": 13,
+      "rendered_file": "notes/page-13.png",
+      "rendered_sha256": "19677ea534ebb04eedbbe6bd05e5aaeb3ee019e0f93745b58d06bc1b6d889779",
+      "module_id": "module-05",
+      "source_page_in_module": 2,
+      "figure_id": "hardware-compiler",
+      "figure": {
+        "logical_path": "presentation/modules/module-05/assets/module-05-hardware-compiler-v0.1.png",
+        "sha256": "21af8017a8d0351ccb7bd44bf309cecfb53718dc8c9023bff71923e166bb85ca",
+        "bytes": 285731
+      },
+      "status": "pass",
+      "observed": "Hardware/compiler table and four narration paragraphs correspond; references remain separated."
+    },
+    {
+      "page": 14,
+      "rendered_file": "notes/page-14.png",
+      "rendered_sha256": "e9199531ca025264c0cb51d87b98de9f3a50140ed00c7d9d44e1f1515fef80e7",
+      "module_id": "module-06",
+      "source_page_in_module": 1,
+      "figure_id": "design-and-summary",
+      "figure": {
+        "logical_path": "presentation/modules/module-06/assets/module-06-design-and-summary-v0.1.png",
+        "sha256": "d3e0c6e512c726e28085d4a44051c1be512fb266241648652372ab4e204a2b2e",
+        "bytes": 289117
+      },
+      "status": "pass",
+      "observed": "Module 6 starts with controlled redzone design and batch summary; ratio denominator and headline are legible."
+    },
+    {
+      "page": 15,
+      "rendered_file": "notes/page-15.png",
+      "rendered_sha256": "4966d385136d856203e008828a546a8311731ddf7b1e4144dfcb5a04955b7eb0",
+      "module_id": "module-06",
+      "source_page_in_module": 2,
+      "figure_id": "program-effects",
+      "figure": {
+        "logical_path": "presentation/modules/module-06/assets/module-06-program-effects-v0.1.png",
+        "sha256": "70e75ec7c0eca16a33d4d0407bb701dfa2f68beb4079b80ba46f8e991e930205",
+        "bytes": 224728
+      },
+      "status": "pass",
+      "observed": "Per-program redzone responses and error bars display fully; runtime-only boundary remains visible."
+    },
+    {
+      "page": 16,
+      "rendered_file": "notes/page-16.png",
+      "rendered_sha256": "10caee9f30606d0c9fbc70249ba0d828530a3da7c69aa64208a4d218cb11c565",
+      "module_id": "module-07",
+      "source_page_in_module": 1,
+      "figure_id": "conclusions-and-lessons",
+      "figure": {
+        "logical_path": "presentation/modules/module-07/assets/module-07-conclusions-and-lessons-v0.1.png",
+        "sha256": "22b289a68c0a5bd2eaf002bfc09c68ea576ed51fa243fbed730838d011685c94",
+        "bytes": 264665
+      },
+      "status": "pass",
+      "observed": "Module 7 conclusion and five narration paragraphs correspond; final global 16 / 16 counter is clean."
+    }
+  ],
+  "checks": {
+    "all_16_full_pages_individually_viewed": "pass",
+    "approved_module_and_figure_order": "pass",
+    "module_starts_at_global_pages_1_2_5_10_12_14_16": "pass",
+    "figure_left_and_corresponding_english_narration_right": "pass",
+    "global_page_counters_1_of_16_through_16_of_16": "pass",
+    "no_visible_old_counter_residue_or_double_printing": "pass",
+    "headers_titles_reference_notes_and_module_footers": "pass",
+    "no_image_cropping_stretching_or_column_overlap": "pass",
+    "no_text_clipping_missing_glyphs_or_narration_overflow": "pass",
+    "page_8_statistical_equations_and_spacing": "pass",
+    "page_12_long_narration_and_panel_cues": "pass"
+  },
+  "findings": [],
+  "scope_note": "This record attests to the complete-page visual observations. The root separately performed structural, text, image-pixel, geometry, bookmark and preservation checks. No source text was retranslated or changed by this review.",
+  "repository_files_modified": false
+}

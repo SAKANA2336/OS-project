@@ -1,0 +1,24 @@
+{
+  "module_id": "module-01",
+  "exact_version": "v0.0",
+  "date": "2026-11-27",
+  "authorization": "帮我归档这两张图片及对应讲稿到各自部分",
+  "source_master": {
+    "logical_path": ".local/presentation-build/modules-01-07-preview-v0.1/narration-zh-v0.1.json",
+    "sha256": "da114e25b1782fe6483a71a20e00a492aa5d9b8ad39631735fbd5ed814d5811b",
+    "selector": "modules[module_id=module-01].paragraphs_zh"
+  },
+  "title_zh": "第一部分：研究问题、论文贡献与复现范围",
+  "paragraphs_zh": [
+    "我们研究的是2012年USENIX ATC论文AddressSanitizer。它关注C和C++程序中的越界访问与堆内存释放后使用。这些错误会影响系统软件的可靠性，并可能带来安全问题。检测工具需要在发现错误的能力与额外运行成本之间作出取舍。",
+    "ASan把编译阶段的插桩与专门的运行时支持结合起来，目标是在检测这些错误的同时降低开销。论文Figure 2报告，SPEC CPU2006中C/C++基准程序的平均耗时增加约73%，也就是原来的1.73倍。这个结果为我们的时间开销研究提供了参照。",
+    "我们的主实验使用现代LLVM中的ASan，在ARM64 Linux虚拟机和六个Olden程序上，比较启用ASan与普通版本的墙钟耗时，并观察程序之间的差异。扩展实验进一步比较两组都启用ASan、同一批次内每个程序使用同一份二进制时，32 B与64 B堆红区配置请求对耗时的影响。",
+    "由于平台、工具链和工作负载都与2012年的实验存在差异，我们检验的是这些设置下的方法与开销方向，不预先要求得到相同的SPEC数值。接下来先解释ASan如何通过影子内存、插桩和运行时分配器完成检测，再介绍我们的实验设计与结果。"
+  ],
+  "paragraph_sha256": [
+    "a3e56a21a945d7b720848c882a06c740f6729b77defb2ce0b8e459d8bccb9a0e",
+    "80049c60344772a26565bd89f4001afbac1a04cb2c287c06a7a1c0b5dd90945f",
+    "234f2942203f53ad08b6bc762cbf0e8263adf007cd66af58b9912b4e42a54811",
+    "0548c321bbc1f1751ec9837e03e93aa5b3322118ea62adf9febb36e5cf569cea"
+  ]
+}

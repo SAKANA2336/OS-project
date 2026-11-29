@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-27",
+  "status": "unarchived_preview",
+  "version": "v0.1",
+  "figure_count": 2,
+  "outputs": [
+    {
+      "pdf": "module-01-motivation-and-questions-v0.1.pdf",
+      "pdf_sha256": "169396554cd30ffdad0ac5c7f964856ecf7ed968a4176a46769b80fb4d4a122e",
+      "png": "module-01-motivation-and-questions-v0.1.png",
+      "png_sha256": "f361d8a1143ec9dfce2e1be2a7c0a959dd6e11a6eae3bb4234eadf7a6d678cfd",
+      "text_marks": 21
+    },
+    {
+      "pdf": "module-07-conclusions-and-lessons-v0.1.pdf",
+      "pdf_sha256": "dddf0080492770dd8ba6a8fdaa3bfea37904323136aaebcfe0f739e3c9ca1ded",
+      "png": "module-07-conclusions-and-lessons-v0.1.png",
+      "png_sha256": "22b289a68c0a5bd2eaf002bfc09c68ea576ed51fa243fbed730838d011685c94",
+      "text_marks": 25
+    }
+  ],
+  "dimensions_px": [
+    3200,
+    1800
+  ],
+  "source_hashes": {
+    ".local/sources/papers/addresssanitizer-atc12-2012.pdf": "adf8b68d3dfeb8fac172e16e4e985a806226a9f904708c12a101d2b765b758e7",
+    ".local/paper-reading/addresssanitizer-zh-v0.0/source-blocks.json": "0da95344b1b139b3b31e6ca81ef438f8628dc5b73897be24508a016c195eb09a",
+    "experiments/exp-001/PLAN.md": "b8849f4fde807a86ad8933ef5dcf3bcda0ce7b1e5598681a3215cdebb26a7a0b",
+    "experiments/exp-002/PLAN.md": "a9694a652dcba283f4ce3674b532721eebc96900ace676cb6984766bef13d79d",
+    "results/exp-001-v0-2-20261118t170938z/summary.json": "eb28447ba05382968cf948c86ba1b2bd1127a56b548b880de5904c1624c8a353",
+    "results/exp-002-v0-2-20261118t170938z/summary.json": "ac0267acbcf2fef3294e4f6badd902037277a20c32eefa9e4562c47c0fb1373e",
+    "results/diagnostic-treeadd-001-20261126t131353z/interpretation.json": "2c402803bbfb0795ff0ad9cad7e873ba8d5971d001cb4dcd998721ff8a21aec0",
+    "2609_CS340_Presentation_Instruction.pdf": "57dcc6287bad7cc5896ecd32938c9e51c9f2aa10594a9cae5cf5567a7576a69c"
+  },
+  "font_hashes": {
+    "Times New Roman.ttf": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3",
+    "Times New Roman Bold.ttf": "50f5b1f27b7d34621090e437e8b1dd4510a22d2823fc876b3286bed327b64bbb"
+  },
+  "builder_sha256": "f86b430ce84992f021843401e93842d22cc8bb1408cc364d5cc550f39397eedc",
+  "narration_sha256": "da114e25b1782fe6483a71a20e00a492aa5d9b8ad39631735fbd5ed814d5811b",
+  "checks": {
+    "two_original_3_batch_means_and_sample_sds": "passed",
+    "ratio_denominators": "ASan/baseline and requested64/requested32 are kept separate",
+    "text_bounds_and_text_overlap": "passed"
+  },
+  "framework_basis": "Opening and conclusion roles inferred from the established module sequence and current user request; existing Modules2-6 are authoritative for their content. No standalone seven-module outline was found in the repository.",
+  "scope": "Two figure/table previews plus Chinese discussion drafts. No final module archive, English notes PDF, integrated deck, experiment, protocol change or Git operation.",
+  "ai_assistance": "AI-assisted evidence selection, conceptual design, narration and scientific text/table rendering."
+}

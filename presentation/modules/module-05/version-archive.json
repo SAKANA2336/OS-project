@@ -1,0 +1,24 @@
+{
+  "controlled_object_id": "presentation-module-05",
+  "exact_version": "v0.0",
+  "document_role": "append_only_version_archive",
+  "current_ref": "module.json",
+  "entries": [
+    {
+      "exact_version": "v0.0",
+      "date": "2026-11-27",
+      "status": "draft",
+      "reason": "User accepted the two latest figures and preceding Chinese narration, then explicitly requested archiving both images and the corresponding English narration one-to-one by page.",
+      "scope": "The two latest approved Module5 PNGs and the complete corresponding English speaker-note PDF, one figure and its narration per page; necessary bilingual source, data, builders and provenance accompany them.",
+      "known_results_at_creation": "Original main/extension/sensitivity/mst results and completed treeadd diagnosis known. Figure content and scientific interpretation are unchanged.",
+      "alternatives": "Four content pages were consolidated at user request into one three-panel treeadd figure and one hardware/compiler figure. Only the approved latest PNGs and paired English notes are archived.",
+      "migration": "New independent Module05 index v0.0. Preserve approved figure revision suffixes and all prior modules/artifacts; retain earlier unapproved previews outside the archive.",
+      "affected_runs": [],
+      "rerun_decision": "No experiment rerun. Static figure regeneration, PDF construction, translation and content/image/font/visual checks only.",
+      "current_document_sha256": "38c8035bed326db8b382f1782873b1726079c2db9f92427e0ead4071281779ab",
+      "restoration_snapshot": "versions/module-v0.0.json",
+      "next_allowed_version": "v0.1",
+      "major_version_authorization": "absent"
+    }
+  ]
+}

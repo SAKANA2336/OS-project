@@ -1,0 +1,40 @@
+{
+  "main": {
+    "batch_values": [
+      2.27929042864134,
+      2.2790558774609084,
+      2.2530238566454566
+    ],
+    "mean": 2.2704567209159014,
+    "sample_sd": 0.015097758809435247,
+    "n": 3
+  },
+  "extension": {
+    "batch_values": [
+      1.0771044838059662,
+      1.0789073406623002,
+      1.0838219645257365
+    ],
+    "mean": 1.0799445963313343,
+    "sample_sd": 0.0034767889348260674,
+    "n": 3
+  },
+  "extension_percent_from_equal_weight_mean_ratio": 7.994459633133433,
+  "main_and_extension_verdict": "supported under their respective prespecified local-direction criteria",
+  "paper_reference": {
+    "slowdown_percent": 73,
+    "runtime_ratio": 1.73,
+    "suite": "SPEC CPU2006",
+    "figure": "2"
+  },
+  "source_hashes": {
+    ".local/sources/papers/addresssanitizer-atc12-2012.pdf": "adf8b68d3dfeb8fac172e16e4e985a806226a9f904708c12a101d2b765b758e7",
+    ".local/paper-reading/addresssanitizer-zh-v0.0/source-blocks.json": "0da95344b1b139b3b31e6ca81ef438f8628dc5b73897be24508a016c195eb09a",
+    "experiments/exp-001/PLAN.md": "b8849f4fde807a86ad8933ef5dcf3bcda0ce7b1e5598681a3215cdebb26a7a0b",
+    "experiments/exp-002/PLAN.md": "a9694a652dcba283f4ce3674b532721eebc96900ace676cb6984766bef13d79d",
+    "results/exp-001-v0-2-20261118t170938z/summary.json": "eb28447ba05382968cf948c86ba1b2bd1127a56b548b880de5904c1624c8a353",
+    "results/exp-002-v0-2-20261118t170938z/summary.json": "ac0267acbcf2fef3294e4f6badd902037277a20c32eefa9e4562c47c0fb1373e",
+    "results/diagnostic-treeadd-001-20261126t131353z/interpretation.json": "2c402803bbfb0795ff0ad9cad7e873ba8d5971d001cb4dcd998721ff8a21aec0",
+    "2609_CS340_Presentation_Instruction.pdf": "57dcc6287bad7cc5896ecd32938c9e51c9f2aa10594a9cae5cf5567a7576a69c"
+  }
+}

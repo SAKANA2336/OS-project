@@ -1,0 +1,25 @@
+{
+  "controlled_object_id": "presentation-module-02",
+  "exact_version": "v0.0",
+  "document_role": "append_only_version_archive",
+  "current_ref": "module.json",
+  "entries": [
+    {
+      "exact_version": "v0.0",
+      "date": "2026-11-27",
+      "status": "draft",
+      "reason": "The user accepted the three latest mechanism figures and explicitly requested local archival with corresponding English narration.",
+      "authorization": "帮我将这三张图片以及对应的英文讲稿归档",
+      "scope": "Three approved PNGs and complete corresponding English narration, with one figure per notes page. Necessary reproducible source and review records accompany the archive.",
+      "known_results_at_creation": "The original paper has been read; the separate main experiment, extension and later diagnostic outcomes are already known. This module explains design mechanisms and adds no empirical result.",
+      "alternatives": "Earlier previews and standalone preview PDF exports remain local and are excluded; the accepted v0.1 PNGs are preserved.",
+      "migration": "Create a new independent Module 02 index; preserve every existing module file.",
+      "affected_runs": [],
+      "rerun_decision": "No experimental rerun. Static figure regeneration and notes rebuilding both reproduced the approved bytes.",
+      "current_document_sha256": "998b258fa0098551983d5ec8512b81c881848e650a19d7b478edc64914c0d778",
+      "restoration_snapshot": "versions/module-v0.0.json",
+      "next_allowed_version": "v0.1",
+      "major_version_authorization": "absent"
+    }
+  ]
+}

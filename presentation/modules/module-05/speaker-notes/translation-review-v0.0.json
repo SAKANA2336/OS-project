@@ -1,0 +1,46 @@
+{
+  "controlled_object_id": "module-05-english-translation-review",
+  "exact_version": "v0.0",
+  "status": "pass",
+  "reviewed_at": "2026-11-26T17:23:00.382945+00:00",
+  "source": {
+    "logical_path": "speaker-notes/source-v0.0.json",
+    "sha256": "46dc5635c1f54b10fcf4b8947626efb6f6574f9ada8cf622569351259c17b1b1"
+  },
+  "scope": "Independent scientific and spoken-language fidelity review of all15 paired Chinese/English paragraphs. Approved Chinese is treated as the translation source. Read-only source review; no source or repository changes, experiments or downloads.",
+  "sections": [
+    {
+      "figure_id": "treeadd-evidence",
+      "paragraphs_checked": 11,
+      "status": "pass",
+      "checks": [
+        "The21percent change explicitly refers to the mean runtime ratio after omitting treeadd; it is not presented as21percent less execution time or a replacement main result.",
+        "All six workloads remain in the formal main result; original omission data and the three new diagnostic batches remain distinct.",
+        "Construction, traversal and whole-process timing are accurately distinguished; approximate494ms/485ms/1.7ms values retain their meanings.",
+        "B reuses the exact already compiled, uninstrumented benchmark object files from A; ASan runtime is added at link time. A remains the baseline and C the full-ASan arm.",
+        "Approximately131/615/625ms times and C minus B9.8ms are correctly stated. The1.6percent denominator is explicitly B.",
+        "The runtime-linked contrast is described as combined effects, without assigning all extra time to the allocator or claiming pure checking cost.",
+        "English retains all substantive Chinese statements and transitions, without adding an unsupported causal or cross-platform conclusion."
+      ]
+    },
+    {
+      "figure_id": "hardware-compiler",
+      "paragraphs_checked": 4,
+      "status": "pass",
+      "checks": [
+        "Original Intel Xeon/x86-64 workstation and local Apple Silicon/ARM64 Linux VM remain distinct.",
+        "Clang/compiler-rt18.1.3 is local; no unreported exact original compiler version is invented.",
+        "Matching-O2 is not equated with identical machine code or runtime behavior.",
+        "Workload/platform/toolchain scope and the unisolated hardware/compiler contributions remain explicit; neither factor alone is assigned the paper-versus-local gap.",
+        "English is faithful to the four approved Chinese paragraphs and suitable for narration."
+      ]
+    }
+  ],
+  "non_spoken_material": {
+    "cues_before": "Pointing cues are stored separately from en paragraphs and should remain visually distinct and unspoken.",
+    "reference_notes": "Separate references and statistical reminders remain outside spoken paragraphs."
+  },
+  "required_changes": [],
+  "optional_changes": [],
+  "verdict": "All15 paragraph pairs pass scientific fidelity and oral-readability review. Ready for PDF layout and render QA, with image identity and page correspondence checked separately."
+}

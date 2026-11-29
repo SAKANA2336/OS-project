@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-27",
+  "authorization": "帮我归档这两张图片及对应讲稿到各自部分",
+  "module_id": "module-07",
+  "approved_preview": ".local/presentation-build/modules-01-07-preview-v0.1/",
+  "status": "approved_png_and_complete_corresponding_english_narration",
+  "image": "assets/module-07-conclusions-and-lessons-v0.1.png",
+  "image_sha256": "22b289a68c0a5bd2eaf002bfc09c68ea576ed51fa243fbed730838d011685c94",
+  "image_bytes_preserved": true,
+  "chinese_paragraph_pairs": 5,
+  "source_master_sha256": "da114e25b1782fe6483a71a20e00a492aa5d9b8ad39631735fbd5ed814d5811b",
+  "included": [
+    "This module approved PNG",
+    "Complete English narration and Chinese paired source",
+    "One-page A3 landscape figure/narration PDF",
+    "Necessary shared generator/data/provenance and separate module version/integrity records"
+  ],
+  "excluded": [
+    "Earlier previews and failed generator attempts",
+    "Standalone preview PDF exports",
+    "Other module image and speaker notes",
+    "Original paper/course PDFs and private study translation",
+    "Fonts, runtime dependencies, VM state and binaries"
+  ],
+  "shared_generator_note": "The unchanged original builder regenerates both approved previews. Only this module-owned PNG is archived in this module. The other temporary output is not a module asset.",
+  "release_status": "Local work-repository archive only; no commit, push or tag."
+}

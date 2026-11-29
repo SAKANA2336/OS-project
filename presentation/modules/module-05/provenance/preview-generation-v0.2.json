@@ -1,0 +1,1000 @@
+{
+  "status": "rendered_pending_visual_review",
+  "archive_authorized": false,
+  "repository_writes": false,
+  "sources": {
+    "results/analysis-001-20261125t210036z-a02/prespecified.csv": "23e25dd23b36d10b4f3949ca34f1ce8a889be43d84d7fae42e5b6bda6a8ab5e4",
+    "results/analysis-001-20261125t210036z-a02/leave-one-out.csv": "4fbaf6eaa6f0e08b72f757e3a88d640c6e2a8c6feb717f448b6c581eae88cda8",
+    "results/diagnostic-treeadd-001-20261126t131353z/summary.json": "3b946c43401f7243ed25e9870f2820028ba43eabe72b4b60e52185fdfb0a94f5",
+    "results/diagnostic-treeadd-001-20261126t131353z/arm-stage-summary.csv": "b1d6fe09486a3fed5988a3f355a36e59d33c16310751b5ac03c737d0d2ab039a",
+    "results/diagnostic-treeadd-001-20261126t131353z/batch-arm-stages.csv": "9470485ccfad109eee933f9bddb73eba51e3bc58be44a42e2a2be0355392f4c3",
+    "results/diagnostic-treeadd-001-20261126t131353z/contrast-stage-summary.csv": "8b67e0e971975e7877803d538b161ea8c563d381712946d9cd90d141382d4d4b",
+    "results/diagnostic-treeadd-001-20261126t131353z/acceptance.json": "22051eca92744d92fcdaf162be552d2631affe45b39a8772f36bf60abc49eba3",
+    "presentation/modules/module-03/speaker-notes/source-v0.0.json": "0df495906a2b1f5c58179ba170893dfacae2194b75c4072e23fee24f86eb630b",
+    "presentation/modules/module-04/source/build-program-ratios-v0.0.py": "54241a51e3c76b197395067fbc19553fcf3e00e8ce5e8852425a74cd7d4f44c5",
+    "presentation/modules/module-04/data/program-runtime-ratios-v0.0.json": "69d9caa613e85aba5ff1327510696ce025d868d158f612ce272cd3707b73b8b5"
+  },
+  "builder_sha256": "079695794c98fdc9f942ab57fe6666d44fae3183c62822389b9f8a74b02cea49",
+  "figures": [
+    {
+      "stem": "module-05-treeadd-evidence-preview-v0.2",
+      "page_points": [
+        1200,
+        675
+      ],
+      "pixels": [
+        3840,
+        2160
+      ],
+      "text_objects": 68,
+      "geometry_bounds": "pass",
+      "pdf_text_roundtrip": "pass",
+      "renderer_stderr": "",
+      "text_bounds": [
+        {
+          "text": "treeadd: influence, phase costs and runtime control",
+          "bbox": [
+            36,
+            624.125,
+            549.706787109375,
+            649.505
+          ]
+        },
+        {
+          "text": "Original main data (a) and independent diagnostic data (b-c). Mean \u00b1 sample SD across VM batches (n = 3).",
+          "bbox": [
+            36,
+            600.75,
+            600.6240234375,
+            614.79
+          ]
+        },
+        {
+          "text": "(a) Influence on the suite mean",
+          "bbox": [
+            36,
+            554.0,
+            246.2109375,
+            571.28
+          ]
+        },
+        {
+          "text": "Complete program-omission analysis",
+          "bbox": [
+            36,
+            533.95,
+            218.29707031249998,
+            547.126
+          ]
+        },
+        {
+          "text": "Mean \u00b1 SD",
+          "bbox": [
+            326.179345703125,
+            507.075,
+            382.0,
+            519.711
+          ]
+        },
+        {
+          "text": "All six",
+          "bbox": [
+            36,
+            477.8,
+            70.49375,
+            491.624
+          ]
+        },
+        {
+          "text": "2.2705 \u00b1 0.0151",
+          "bbox": [
+            304.0689453125,
+            478.025,
+            382.0,
+            490.877
+          ]
+        },
+        {
+          "text": "Omit bisort",
+          "bbox": [
+            36,
+            442.8,
+            94.66875,
+            456.624
+          ]
+        },
+        {
+          "text": "2.4161 \u00b1 0.0182",
+          "bbox": [
+            304.0689453125,
+            443.025,
+            382.0,
+            455.877
+          ]
+        },
+        {
+          "text": "Omit em3d",
+          "bbox": [
+            36,
+            407.8,
+            93.95,
+            421.624
+          ]
+        },
+        {
+          "text": "2.4574 \u00b1 0.0172",
+          "bbox": [
+            304.0689453125,
+            408.025,
+            382.0,
+            420.877
+          ]
+        },
+        {
+          "text": "Omit mst",
+          "bbox": [
+            36,
+            372.8,
+            84.00625,
+            386.624
+          ]
+        },
+        {
+          "text": "2.3637 \u00b1 0.0154",
+          "bbox": [
+            304.0689453125,
+            373.025,
+            382.0,
+            385.877
+          ]
+        },
+        {
+          "text": "Omit perimeter",
+          "bbox": [
+            36,
+            337.8,
+            114.55,
+            351.624
+          ]
+        },
+        {
+          "text": "2.2122 \u00b1 0.0176",
+          "bbox": [
+            304.0689453125,
+            338.025,
+            382.0,
+            350.877
+          ]
+        },
+        {
+          "text": "Omit treeadd",
+          "bbox": [
+            36,
+            302.8,
+            109.58125,
+            316.624
+          ]
+        },
+        {
+          "text": "1.7959 \u00b1 0.0087",
+          "bbox": [
+            304.0689453125,
+            303.025,
+            382.0,
+            315.877
+          ]
+        },
+        {
+          "text": "Omit tsp",
+          "bbox": [
+            36,
+            267.8,
+            80.45,
+            281.624
+          ]
+        },
+        {
+          "text": "2.3774 \u00b1 0.0170",
+          "bbox": [
+            304.0689453125,
+            268.025,
+            382.0,
+            280.877
+          ]
+        },
+        {
+          "text": "1.8",
+          "bbox": [
+            139.51250000000002,
+            223.125,
+            153.88750000000002,
+            235.545
+          ]
+        },
+        {
+          "text": "2.2",
+          "bbox": [
+            186.71250000000003,
+            223.125,
+            201.08750000000003,
+            235.545
+          ]
+        },
+        {
+          "text": "2.6",
+          "bbox": [
+            233.91250000000002,
+            223.125,
+            248.28750000000002,
+            235.545
+          ]
+        },
+        {
+          "text": "Arithmetic mean (ASan / baseline, \u00d7)",
+          "bbox": [
+            97.9765625,
+            205.0,
+            278.0234375,
+            217.96
+          ]
+        },
+        {
+          "text": "treeadd has the largest influence",
+          "bbox": [
+            36,
+            178.5,
+            229.6416015625,
+            193.62
+          ]
+        },
+        {
+          "text": "2.2705\u00d7 to 1.7959\u00d7 (-20.9%)",
+          "bbox": [
+            36,
+            156.775,
+            187.417529296875,
+            170.707
+          ]
+        },
+        {
+          "text": "Main result: all six programs retained.",
+          "bbox": [
+            36,
+            138.075,
+            214.704931640625,
+            150.711
+          ]
+        },
+        {
+          "text": "(b) Where time increases",
+          "bbox": [
+            420,
+            554.0,
+            590.1640625,
+            571.28
+          ]
+        },
+        {
+          "text": "Independent phase-timed diagnostic",
+          "bbox": [
+            420,
+            533.95,
+            596.16728515625,
+            547.126
+          ]
+        },
+        {
+          "text": "A: Baseline     C: Full ASan",
+          "bbox": [
+            420,
+            516.075,
+            551.299365234375,
+            528.711
+          ]
+        },
+        {
+          "text": "0",
+          "bbox": [
+            449.125,
+            223.125,
+            454.875,
+            235.545
+          ]
+        },
+        {
+          "text": "200",
+          "bbox": [
+            532.8035714285714,
+            223.125,
+            550.0535714285714,
+            235.545
+          ]
+        },
+        {
+          "text": "400",
+          "bbox": [
+            622.2321428571429,
+            223.125,
+            639.4821428571429,
+            235.545
+          ]
+        },
+        {
+          "text": "600",
+          "bbox": [
+            711.6607142857142,
+            223.125,
+            728.9107142857142,
+            235.545
+          ]
+        },
+        {
+          "text": "Elapsed time (ms)",
+          "bbox": [
+            564.8447265625,
+            205.0,
+            652.1552734375,
+            217.96
+          ]
+        },
+        {
+          "text": "Construction",
+          "bbox": [
+            420,
+            497.7,
+            494.06953125,
+            511.956
+          ]
+        },
+        {
+          "text": "Traversal",
+          "bbox": [
+            420,
+            366.7,
+            474.9849609375,
+            380.956
+          ]
+        },
+        {
+          "text": "A",
+          "bbox": [
+            427.4864501953125,
+            457.875,
+            436.5135498046875,
+            471.375
+          ]
+        },
+        {
+          "text": "108.300 \u00b1 0.230",
+          "bbox": [
+            685.7591796875,
+            478.975,
+            765.0,
+            492.043
+          ]
+        },
+        {
+          "text": "C",
+          "bbox": [
+            427.4864501953125,
+            414.875,
+            436.5135498046875,
+            428.375
+          ]
+        },
+        {
+          "text": "593.164 \u00b1 5.934",
+          "bbox": [
+            685.7591796875,
+            435.975,
+            765.0,
+            449.043
+          ]
+        },
+        {
+          "text": "A",
+          "bbox": [
+            427.4864501953125,
+            329.875,
+            436.5135498046875,
+            343.375
+          ]
+        },
+        {
+          "text": "16.836 \u00b1 0.028",
+          "bbox": [
+            691.8091796875,
+            350.975,
+            765.0,
+            364.043
+          ]
+        },
+        {
+          "text": "C",
+          "bbox": [
+            427.4864501953125,
+            286.875,
+            436.5135498046875,
+            300.375
+          ]
+        },
+        {
+          "text": "18.523 \u00b1 0.171",
+          "bbox": [
+            691.8091796875,
+            307.975,
+            765.0,
+            321.043
+          ]
+        },
+        {
+          "text": "Most added time is in construction",
+          "bbox": [
+            420,
+            178.5,
+            626.5,
+            193.62
+          ]
+        },
+        {
+          "text": "Construction: +484.864 \u00b1 6.143 ms",
+          "bbox": [
+            420,
+            156.95,
+            593.53427734375,
+            170.126
+          ]
+        },
+        {
+          "text": "Whole process: +494.427 \u00b1 5.871 ms",
+          "bbox": [
+            420,
+            137.95,
+            602.66044921875,
+            151.126
+          ]
+        },
+        {
+          "text": "(c) Runtime-linked control",
+          "bbox": [
+            814,
+            554.0,
+            996.203125,
+            571.28
+          ]
+        },
+        {
+          "text": "Whole-process elapsed time",
+          "bbox": [
+            814,
+            533.95,
+            951.5359375,
+            547.126
+          ]
+        },
+        {
+          "text": "0",
+          "bbox": [
+            842.125,
+            223.125,
+            847.875,
+            235.545
+          ]
+        },
+        {
+          "text": "200",
+          "bbox": [
+            927.5178571428571,
+            223.125,
+            944.7678571428571,
+            235.545
+          ]
+        },
+        {
+          "text": "400",
+          "bbox": [
+            1018.6607142857142,
+            223.125,
+            1035.9107142857142,
+            235.545
+          ]
+        },
+        {
+          "text": "600",
+          "bbox": [
+            1109.8035714285713,
+            223.125,
+            1127.0535714285713,
+            235.545
+          ]
+        },
+        {
+          "text": "Elapsed time (ms)",
+          "bbox": [
+            960.8447265625,
+            205.0,
+            1048.1552734375,
+            217.96
+          ]
+        },
+        {
+          "text": "A",
+          "bbox": [
+            821.305908203125,
+            457.75,
+            830.694091796875,
+            471.79
+          ]
+        },
+        {
+          "text": "130.820 \u00b1 0.242",
+          "bbox": [
+            1084.7591796875,
+            482.975,
+            1164.0,
+            496.043
+          ]
+        },
+        {
+          "text": "B",
+          "bbox": [
+            821.66455078125,
+            377.75,
+            830.33544921875,
+            391.79
+          ]
+        },
+        {
+          "text": "615.480 \u00b1 3.236",
+          "bbox": [
+            1084.7591796875,
+            402.975,
+            1164.0,
+            416.043
+          ]
+        },
+        {
+          "text": "C",
+          "bbox": [
+            821.305908203125,
+            297.75,
+            830.694091796875,
+            311.79
+          ]
+        },
+        {
+          "text": "625.247 \u00b1 5.643",
+          "bbox": [
+            1084.7591796875,
+            322.975,
+            1164.0,
+            336.043
+          ]
+        },
+        {
+          "text": "A  Baseline",
+          "bbox": [
+            814,
+            182.075,
+            868.586669921875,
+            194.711
+          ]
+        },
+        {
+          "text": "B  A's benchmark objects + ASan runtime",
+          "bbox": [
+            814,
+            165.075,
+            1011.49462890625,
+            177.711
+          ]
+        },
+        {
+          "text": "C  Full ASan",
+          "bbox": [
+            814,
+            148.075,
+            875.43642578125,
+            160.711
+          ]
+        },
+        {
+          "text": "C - B: +9.767 \u00b1 2.510 ms (+1.6%)",
+          "bbox": [
+            998.65751953125,
+            347.075,
+            1164.0,
+            359.711
+          ]
+        },
+        {
+          "text": "Mean \u00b1 sample SD across three VM batches (n = 3). Error bars show \u00b11 SD. Five timed processes per arm per batch.",
+          "bbox": [
+            36,
+            100.075,
+            584.72314453125,
+            112.711
+          ]
+        },
+        {
+          "text": "(a) Original formal data. (b-c) Three new diagnostic batches; all arms retain one optimized full tree traversal.",
+          "bbox": [
+            36,
+            81.075,
+            546.03544921875,
+            93.711
+          ]
+        },
+        {
+          "text": "Runtime-linked contrasts include runtime, interception and allocation/layout effects; they do not isolate allocator or pure checking costs.",
+          "bbox": [
+            36,
+            62.075,
+            674.75830078125,
+            74.711
+          ]
+        },
+        {
+          "text": "Sources: original exp-001 and supplementary treeadd diagnostic. Omissions are post hoc except the prespecified mst omission.",
+          "bbox": [
+            36,
+            43.075,
+            630.283447265625,
+            55.711
+          ]
+        }
+      ]
+    },
+    {
+      "stem": "module-05-hardware-compiler-preview-v0.1",
+      "page_points": [
+        1200,
+        675
+      ],
+      "pixels": [
+        3840,
+        2160
+      ],
+      "text_objects": 37,
+      "geometry_bounds": "pass",
+      "pdf_text_roundtrip": "pass",
+      "renderer_stderr": "",
+      "text_bounds": [
+        {
+          "text": "Hardware and compiler differences",
+          "bbox": [
+            36,
+            624.125,
+            392.986572265625,
+            649.505
+          ]
+        },
+        {
+          "text": "Paper performance setup and our reproduction",
+          "bbox": [
+            36,
+            600.75,
+            277.490234375,
+            614.79
+          ]
+        },
+        {
+          "text": "Setting",
+          "bbox": [
+            36,
+            526.875,
+            85.5,
+            544.695
+          ]
+        },
+        {
+          "text": "Paper (2012)",
+          "bbox": [
+            300,
+            526.875,
+            390.2666015625,
+            544.695
+          ]
+        },
+        {
+          "text": "Our reproduction",
+          "bbox": [
+            718,
+            526.875,
+            844.0380859375,
+            544.695
+          ]
+        },
+        {
+          "text": "Hardware",
+          "bbox": [
+            36,
+            489.5,
+            97.427734375,
+            504.62
+          ]
+        },
+        {
+          "text": "Platform",
+          "bbox": [
+            36,
+            462.175,
+            89.542529296875,
+            478.699
+          ]
+        },
+        {
+          "text": "HP Z600 workstation",
+          "bbox": [
+            300,
+            462.175,
+            431.745849609375,
+            478.699
+          ]
+        },
+        {
+          "text": "Apple Silicon host",
+          "bbox": [
+            718,
+            462.175,
+            831.89833984375,
+            478.699
+          ]
+        },
+        {
+          "text": "ARM64 Linux VM",
+          "bbox": [
+            718,
+            443.175,
+            837.00830078125,
+            459.699
+          ]
+        },
+        {
+          "text": "CPU and ISA",
+          "bbox": [
+            36,
+            415.175,
+            120.157470703125,
+            431.699
+          ]
+        },
+        {
+          "text": "2 \u00d7 quad-core Intel Xeon E5620",
+          "bbox": [
+            300,
+            415.175,
+            497.68974609375005,
+            431.699
+          ]
+        },
+        {
+          "text": "x86-64",
+          "bbox": [
+            300,
+            396.175,
+            343.34501953125,
+            412.699
+          ]
+        },
+        {
+          "text": "2 vCPU",
+          "bbox": [
+            718,
+            415.175,
+            766.88828125,
+            431.699
+          ]
+        },
+        {
+          "text": "aarch64; measurements pinned to CPU 0",
+          "bbox": [
+            718,
+            396.175,
+            968.2685546875,
+            412.699
+          ]
+        },
+        {
+          "text": "Memory",
+          "bbox": [
+            36,
+            368.175,
+            88.69086914062501,
+            384.699
+          ]
+        },
+        {
+          "text": "24 GB system RAM",
+          "bbox": [
+            300,
+            368.175,
+            425.38828125,
+            384.699
+          ]
+        },
+        {
+          "text": "3 GiB VM RAM",
+          "bbox": [
+            718,
+            368.175,
+            822.1416015625,
+            384.699
+          ]
+        },
+        {
+          "text": "2 GiB cgroup memory limit",
+          "bbox": [
+            718,
+            349.175,
+            888.832568359375,
+            365.699
+          ]
+        },
+        {
+          "text": "Operating system",
+          "bbox": [
+            36,
+            321.175,
+            143.50341796875,
+            337.699
+          ]
+        },
+        {
+          "text": "64-bit Linux",
+          "bbox": [
+            300,
+            321.175,
+            376.918359375,
+            337.699
+          ]
+        },
+        {
+          "text": "Distribution / kernel not reported",
+          "bbox": [
+            300,
+            302.175,
+            502.254345703125,
+            318.699
+          ]
+        },
+        {
+          "text": "Ubuntu 24.04.5 LTS",
+          "bbox": [
+            718,
+            321.175,
+            844.650830078125,
+            337.699
+          ]
+        },
+        {
+          "text": "Linux 6.8.0-147-generic",
+          "bbox": [
+            718,
+            302.175,
+            867.13017578125,
+            318.699
+          ]
+        },
+        {
+          "text": "Toolchain",
+          "bbox": [
+            36,
+            263.5,
+            95.9033203125,
+            278.62
+          ]
+        },
+        {
+          "text": "Compiler / runtime",
+          "bbox": [
+            36,
+            236.175,
+            153.282568359375,
+            252.699
+          ]
+        },
+        {
+          "text": "LLVM/Clang",
+          "bbox": [
+            300,
+            236.175,
+            384.142529296875,
+            252.699
+          ]
+        },
+        {
+          "text": "Evaluation version not reported",
+          "bbox": [
+            300,
+            217.175,
+            493.31938476562505,
+            233.699
+          ]
+        },
+        {
+          "text": "Clang / compiler-rt 18.1.3",
+          "bbox": [
+            718,
+            236.175,
+            877.342626953125,
+            252.699
+          ]
+        },
+        {
+          "text": "Optimization",
+          "bbox": [
+            36,
+            186.175,
+            116.735888671875,
+            202.699
+          ]
+        },
+        {
+          "text": "-O2",
+          "bbox": [
+            300,
+            186.175,
+            323.794189453125,
+            202.699
+          ]
+        },
+        {
+          "text": "-O2",
+          "bbox": [
+            718,
+            186.175,
+            741.794189453125,
+            202.699
+          ]
+        },
+        {
+          "text": "Hardware and toolchain differ; their individual effects were not isolated.",
+          "bbox": [
+            36,
+            140.2,
+            507.148046875,
+            156.61599999999999
+          ]
+        },
+        {
+          "text": "Both setups use -O2. This shared flag does not imply identical generated code or runtime behavior.",
+          "bbox": [
+            36,
+            115.875,
+            531.355224609375,
+            129.375
+          ]
+        },
+        {
+          "text": "Workloads also differ: SPEC CPU2006 in the paper and six Olden programs here (see experimental setup).",
+          "bbox": [
+            36,
+            91.875,
+            571.980224609375,
+            105.375
+          ]
+        },
+        {
+          "text": "Other common local options: -g and -fno-omit-frame-pointer. C builds also use -std=gnu89.",
+          "bbox": [
+            36,
+            68.075,
+            465.992138671875,
+            80.711
+          ]
+        },
+        {
+          "text": "Paper: Serebryany et al., USENIX ATC 2012, \u00a74. Local: frozen main-experiment environment.",
+          "bbox": [
+            36,
+            44.075,
+            483.06796875000003,
+            56.711
+          ]
+        }
+      ]
+    }
+  ],
+  "numeric_validation": "mean/sampleSD of source batch values checked; sealed diagnostic data hashes verified; original sources unchanged"
+}

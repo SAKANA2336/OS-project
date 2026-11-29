@@ -1,0 +1,25 @@
+{
+  "controlled_object_id": "presentation-module-01",
+  "exact_version": "v0.0",
+  "document_role": "append_only_version_archive",
+  "current_ref": "module.json",
+  "entries": [
+    {
+      "exact_version": "v0.0",
+      "date": "2026-11-27",
+      "status": "draft",
+      "reason": "The user accepted the two current opening/conclusion figures and their narration, and requested archival in their respective modules.",
+      "authorization": "帮我归档这两张图片及对应讲稿到各自部分",
+      "scope": "Only the corresponding approved PNG and complete English narration for this module, with necessary source/generation/provenance/review records.",
+      "known_results_at_creation": "The original paper, formal main/extension results and separate diagnostics have already been discussed. This archive adds no measurement or scientific verdict.",
+      "alternatives": "Preserve the accepted v0.1 PNG and full corresponding narration. Earlier previews, generator failure and standalone preview PDFs remain outside this archive.",
+      "migration": "Create this module index independently; preserve all existing module files. The shared original figure generator is retained unchanged.",
+      "affected_runs": [],
+      "rerun_decision": "No experimental rerun. Static figure and standalone notes rebuilding reproduced the original bytes.",
+      "current_document_sha256": "0671775596841b82c353f32eb12a9469eccfef64e3848df1c3c3959eeb58e33b",
+      "restoration_snapshot": "versions/module-v0.0.json",
+      "next_allowed_version": "v0.1",
+      "major_version_authorization": "absent"
+    }
+  ]
+}

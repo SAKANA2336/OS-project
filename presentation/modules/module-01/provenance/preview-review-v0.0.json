@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-27",
+  "status": "passed",
+  "preview_version": "v0.1",
+  "generation_record": "generation-v0.1.json",
+  "generation_sha256": "41f9e54874f6648f0fb25e9cd2307b03e23ffbe3dae796840983bc5500715d35",
+  "narration": "narration-zh-v0.1.json",
+  "narration_sha256": "da114e25b1782fe6483a71a20e00a492aa5d9b8ad39631735fbd5ed814d5811b",
+  "body_paragraph_counts": [
+    4,
+    5
+  ],
+  "root_visual_review": "Both complete final renders inspected; no clipping, overlap or unreadable glyphs.",
+  "independent_visual_review": "Both v0.1 figures passed after clarifying heap use-after-free, C/C++ SPEC scope, changed platform and requested-redzone runtime comparison.",
+  "independent_narration_review": "All nine paragraphs passed. Main and extension denominators, n=3 batch means/sample SD, local supported-direction boundary, treeadd combined-control effects and proposed future work are preserved.",
+  "checks": {
+    "numeric_rounding_and_original_summary_values": "passed",
+    "source_hashes": "unchanged",
+    "pdf_text_and_fonts": "passed",
+    "png_dimensions": [
+      3200,
+      1800
+    ],
+    "preserved_existing_module_files": 109,
+    "formal_module_01_07_archives": "absent"
+  },
+  "prior_preview": ".local/presentation-build/modules-01-07-preview-v0.0/",
+  "scope": "Preview discussion only; no English-notes PDF, final module archive, experiment or Git operation."
+}
