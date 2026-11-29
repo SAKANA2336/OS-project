@@ -3,12 +3,14 @@
 | Field | Value |
 | --- | --- |
 | Controlled object | `report` |
-| Version | `v0.1` |
+| Version | `v0.2` |
 | Status | Draft, pending member review |
 | Freeze state | `not_frozen` |
-| Updated | 2026-11-22 (Asia/Shanghai) |
-| Course | CS340 Research Paper Replication, AY2026–2027 |
+| Updated | 2026-11-29 (Asia/Shanghai) |
+| Course | CS340 Research Paper Replication, AY2026-2027 |
 | Version archive | [Report revision history](VERSION_ARCHIVE.md) |
+
+This updated English draft includes the completed supplementary diagnostics and the user-confirmed contribution allocation. It remains unfrozen and pending final group review. The [PDF edition](output/pdf/asan-replication-report-v0.2.pdf) and [rebuild instructions](README.md) use this same source.
 
 ## 1. Introduction and claim
 
@@ -57,6 +59,49 @@ The mean ratio exceeded the paper's 1.73× reference by **0.540457×**, or **31.
 
 The run design controls the ASan treatment within the formal environment. Differences between the publication and the formal environment varied together, so the available evidence cannot assign the 0.540457× gap to a specific factor. The project did not measure Valgrind or Dr. Memory in these formal batches.
 
+### Sensitivity to aggregation and program composition
+
+The supplementary reanalysis uses the original three main batches and adds no measurements. The primary arithmetic mean and the two prespecified sensitivities remain unchanged. Leaving out each program in turn gives the following three-batch summaries. The mst omission was prespecified; the other five omissions were proposed after seeing the main results. [Supplementary diagnostics and reproducible evidence package](../docs/supplementary-diagnostics.md)
+
+| Omitted program | Mean ratio | Sample SD | Analysis status |
+| --- | ---: | ---: | --- |
+| bisort | 2.416120x | 0.018228x | Post hoc |
+| em3d | 2.457419x | 0.017178x | Post hoc |
+| mst | 2.363722x | 0.015430x | Prespecified sensitivity |
+| perimeter | 2.212153x | 0.017646x | Post hoc |
+| treeadd | 1.795918x | 0.008677x | Post hoc |
+| tsp | 2.377409x | 0.017042x | Post hoc |
+
+All 18 omission-by-batch means exceeded one. Omitting treeadd reduced the mean ratio by about 20.90%, the largest change among the six omissions. These overlapping calculations share the same observations, so they do not constitute six independent experiments. They describe sensitivity to suite composition and do not justify deleting a program from the formal result or identify a cost mechanism.
+
+### Supplementary mst scale diagnostic
+
+The short mst measurement motivated a separate diagnostic at N=1000, 1500 and 2000. Three fresh VM batches produced 90 valid timed executions and 18 excluded warmups. Each size and arm had one warmup and five measurements in each batch; source-C graph checks and two independent minimum-spanning-tree algorithms validated the references. Readiness samples and original experiment samples are excluded from these statistics. The two failed host-validation readiness attempts and the later passing readiness are preserved in the evidence package.
+
+| N | Baseline mean time, ms | ASan mean time, ms | ASan / baseline mean ratio |
+| --- | ---: | ---: | ---: |
+| 1000 | 32.693 +/- 0.577 | 58.793 +/- 0.584 | 1.798603 +/- 0.028387x |
+| 1500 | 209.573 +/- 1.815 | 407.693 +/- 2.785 | 1.945370 +/- 0.003768x |
+| 2000 | 189.327 +/- 1.660 | 333.840 +/- 1.184 | 1.763392 +/- 0.016638x |
+
+Entries report means and sample SDs across three batch summaries. Both arms exceed 50 ms at the larger sizes, while the N=1000 baseline remains short. N=1500 took longer than N=2000 in both arms in every batch. Increasing N also changes the deterministic graph instance, including weights on shared vertices; it does not give nested enlargements of the same graph. The data establish neither a monotonic scale trend nor an isolated startup, cache or allocator explanation. [Diagnostic provenance and recomputation](../docs/supplementary-diagnostics.md)
+
+### Supplementary treeadd phase and runtime control diagnostic
+
+The treeadd diagnostic first inspected optimized source, IR, assembly and final executables. All original and phase-timed arms retained one complete top-level traversal and construction of 4,194,303 nodes, even though the source requested 100 traversals. A difference of 100 versus one executed traversal therefore does not explain the diagnostic contrasts. Construction includes separate malloc(24) calls and initialization for each node; traversal reads the existing tree.
+
+Three new VM batches compared an ordinary baseline, a runtime-linked control reusing the identical unsanitized benchmark objects, and full ASan. The design collected 45 measured processes and nine excluded warmups; six small-input inspection checks are excluded. Phase timers measured construction and traversal within each process. The following values are means and sample SDs of the three batch means.
+
+| Arm | Whole-process time, ms | Construction time, ms | Traversal time, ms |
+| --- | ---: | ---: | ---: |
+| Baseline | 130.820 +/- 0.242 | 108.300 +/- 0.230 | 16.836 +/- 0.028 |
+| Runtime-linked | 615.480 +/- 3.236 | 583.882 +/- 3.534 | 17.982 +/- 0.141 |
+| Full ASan | 625.247 +/- 5.643 | 593.164 +/- 5.934 | 18.523 +/- 0.171 |
+
+Relative to baseline, full ASan added 494.427 +/- 5.871 ms to whole-process time. Construction accounted for 484.864 +/- 6.143 ms of the increase and traversal for 1.687 +/- 0.197 ms. The whole-process runtime-linked/baseline ratio was 4.704822 +/- 0.032579x; full-ASan/baseline was 4.779503 +/- 0.051529x; full-ASan/runtime-linked was 1.015855 +/- 0.003997x.
+
+Most of the observed increase was already present with the ASan runtime linked to unsanitized objects. This identifies the construction phase and a combined runtime-linked effect under these conditions. It does not isolate allocator internals, cache behavior, shadow operations or pure checking cost. Full-ASan versus runtime-linked also includes resulting optimization and layout interactions. The difference between external time and the two phase times remains unattributed; phase timers themselves may perturb timing. The diagnostic uses fresh samples and does not replace the original treeadd ratio or main verdict. [Diagnostic interpretation, source bindings and raw evidence](../docs/supplementary-diagnostics.md)
+
 ### Earlier results
 
 | Record | Observed result | Evidence limit |
@@ -88,7 +133,10 @@ The change varied by workload. Tsp showed the highest mean ratio and two program
 
 ## 6. Conclusion
 
-The formal runs reproduce the direction of Figure 2 on the specified Olden workloads with a newer compiler and an ARM64 VM. Enabling ASan increased the mean wall-clock ratio in every batch. The measured 2.270457× and the paper's 1.73× describe different experimental settings. In the extension, increasing the configured heap redzone from 32 B to 64 B raised the equally weighted mean runtime by about 7.99% on the same workload. Both results can be recomputed from their individual timing records.
+Sensitivity analysis shows that the direction of the six-program aggregate remains above one under every single-program omission, while its magnitude depends on suite composition. The separate mst diagnostic does not support a simple monotonic scale explanation. The treeadd diagnostic locates most extra time in construction and shows a large combined runtime-linked effect. These findings narrow the local explanation without attributing the gap from the paper to one cause.
+
+
+The formal runs reproduce the direction of Figure 2 on the specified Olden workloads with a newer compiler and an ARM64 VM. Enabling ASan increased the mean wall-clock ratio in every batch. The measured 2.270457× and the paper's 1.73× describe different experimental settings. In the extension, the equal-weight mean of the per-program 64 B/32 B runtime ratios was 1.079945, corresponding to about 7.99% above one. Both results can be recomputed from their individual timing records.
 
 ## References
 
@@ -100,18 +148,28 @@ The formal runs reproduce the direction of Figure 2 on the specified Olden workl
 
 | Member | Student ID | Recorded contributions |
 | --- | --- | --- |
-| 张瀚洋 | 1240036026 | Project governance, dual-workspace setup and validated container environment. |
-| 王博文 | 1240026080 | x86_64 LLVM Olden pilot, source and evidence handoff, and member records. |
-| 成昊扬 | 1240026250 | Independent environment rebuilding, earlier runtime, memory and functional measurements, and claim registration. |
-| 陈卓康 | 1240026110 | Candidate claims, early experiment plans and the original report draft. |
+| Zhang Hanyang | 1240036026 | Project governance and dual-workspace setup; ARM64 main replication experiment; discrepancy analysis and supplementary mst/treeadd diagnostics; heap-redzone extension experiment; presentation planning and materials. |
+| Wang Bowen | 1240026080 | x86_64 LLVM Olden pilot, source and evidence handoff, and member records. |
+| Cheng Haoyang | 1240026250 | Independent environment rebuilding, earlier x86_64 runtime, memory and functional measurements, and claim registration. |
+| Chen Zhuokang | 1240026110 | Candidate claims, early experiment plans and the original report draft. |
 
-The final contribution statement will record the allocation of work on the ARM64 experiments after member review. [Contribution record](../docs/CONTRIBUTIONS.md)
+The user explicitly confirmed Zhang Hanyang's four experiment/presentation scopes on 2026-11-29. Names are transliterated here for the English report; the [contribution register](../docs/CONTRIBUTIONS.md) preserves official Chinese names, account mappings and historical corrections. Earlier members' distinct experiments, proposals and drafting remain separately credited. This statement records contribution allocation and does not rewrite Git authorship.
 
 ## AI usage
 
-AI assistance was used in planning, scripts, drafting and evidence analysis. The formal headline statistics were independently recomputed from the six per-batch CSV files during preparation of this draft. Member review and the final AI usage statement are pending.
+AI assistance was used for planning, implementation, debugging, statistical calculations, drafting, translation, report generation and presentation materials. Machine-readable outputs and recorded commands support the numerical results; human contribution ownership is recorded separately. Original formal statistics and the supplementary analyses were independently checked against their per-batch records. The updated report source, evidence bindings, PDF builder and validation receipt are versioned. Final group review of the report and AI-use wording remains pending.
+
+## Reproduction and evidence
+
+Run `python3 scripts/verify-arm64-formal-results.py` from the repository root to verify the published formal CSVs and recompute both headline results. The [standalone source package](../docs/reproduction-package.md) documents fresh-machine acquisition and main collection. It passed a separate same-host clean acceptance of three batches (2.273131x +/- 0.006420x); those observations are not pooled with the formal campaign. Another member's cross-machine replay remains pending.
+
+The [supplementary guide](../docs/supplementary-diagnostics.md) provides the focused source/evidence package and its offline checks. Complete local raw archives and their public subsets have distinct scopes. The [report evidence index](source/evidence-index-v0.2.json) binds selected report values to original logical paths and SHA-256 digests; diagnostic source paths are internal paths of the supplementary archive, rather than files assumed to exist at the release root. Raw run outputs, frozen plans and original verdicts remain unchanged.
+
+The [seven-module presentation materials](../presentation/README.md) include a figures-only PDF and a PDF with paired English narration. Their 16-page compilations are unabridged material collections. The [presentation plan](../presentation/PLAN.md) still requires timed selection, rehearsal and final delivery review.
 
 ## Items for final review
 
-- Add figures generated from the formal per-batch data with a reproducible plotting entry point.
-- Confirm the contribution and AI usage statements and review the final English PDF before submission.
+- Complete group review of the English draft, contribution statement and AI-use statement before final course submission.
+- Rehearse the presentation under the verified course time limit and confirm all members' participation.
+- Obtain the actual course group/repository registration receipt and complete another member's cross-machine replay.
+- Final delivery approval and the final `v1.0` tag remain separate steps.

@@ -4,7 +4,7 @@
 | --- | --- |
 | Controlled object | `report` |
 | Document role | Append-only version archive |
-| Current draft | [Report v0.1](report.md) |
+| Current draft | [Report v0.2](report.md) |
 
 ## v0.0
 
@@ -23,3 +23,16 @@
 - Scope and compatibility. Existing claim, run and campaign IDs remain stable. This revision changes presentation and references. Frozen plans, original observations, evidence hashes and run verdicts retain their existing values. The update requires no reruns and affects no existing run.
 - Recovery. Current report at `report/report.md` in the Git commit containing this version entry.
 - SHA-256. `25b1553a9fb4ab807c30558067466c92994fd05f1ec917963b07b043c5fb5c8c`.
+
+## v0.2
+
+- Date and status. 2026-11-29 (Asia/Shanghai), updated English draft, unfrozen and pending final group review.
+- Authority. The user confirmed Zhang Hanyang (1240036026) as contributor for the ARM64 main experiment, discrepancy analysis/diagnostics, redzone extension and presentation plan, then explicitly requested the proposed sequential GitHub publication.
+- Change. Adds prespecified sensitivity and full program-omission reanalysis, supplementary mst scale and treeadd phase/runtime-control diagnostics, their inference limits, evidence/reproduction links and the confirmed contribution allocation. Adds a reproducible English PDF edition of the same Markdown source.
+- Earlier and known results. Main/extension formal observations, original verdicts and the three completed supplementary analyses were known before revision. This is reporting and release preparation; no new observation or hypothesis is preregistered by this draft.
+- Alternatives and scope. Retain the original six-program primary statistic and separate diagnostic samples. Do not replace original results with omissions, pool new diagnostics, infer an isolated allocator/checking/cache cause, or label the report final. Earlier x86_64 results retain their original provenance and limitations.
+- Migration and compatibility. Preserve all run IDs, frozen plans/configurations and raw evidence. The earlier report is recoverable at `5475c7a:report/report.md` and in `versions/report-v0.1.md.snapshot`. Other contributors' work and Git history remain unchanged.
+- Affected runs and rerun decision. None; no rerun is required for this reporting revision.
+- Recovery. `versions/report-v0.2.md.snapshot` is an exact copy of `report.md`. The version entry and current source are included together in the authorized release commit.
+- SHA-256. `bcfd699be129bff2eb645fa17914db49d3a8c4c79ee90a25af81327d8f536e47`.
+- PDF and checks. `output/pdf/asan-replication-report-v0.2.pdf`; builder and validation are described in `README.md` and `validation/report-v0.2-validation.json`.

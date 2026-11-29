@@ -1,0 +1,55 @@
+{
+  "report_version": "v0.2",
+  "status": "passed",
+  "source_sha256": "bcfd699be129bff2eb645fa17914db49d3a8c4c79ee90a25af81327d8f536e47",
+  "pdf_sha256": "9c4edcc38879e574952c529d68de03796592d75d87a1aac0172ff081018eb115",
+  "pdf_bytes": 117146,
+  "pages": 7,
+  "source_paragraph_heading_and_table_cell_segments_checked": 235,
+  "formatted_supplementary_numeric_values_checked": 54,
+  "original_evidence_hashes_checked": 6,
+  "embedded_dejavu_fonts": [
+    "/AAAAAA+DejaVuSans",
+    "/AAAAAA+DejaVuSans-Bold",
+    "/AAAAAA+DejaVuSans-Oblique",
+    "/AAAAAA+DejaVuSansMono"
+  ],
+  "snapshot_and_archive_digest": "passed",
+  "pdf_scope": "Updated English draft; final course submission review remains pending",
+  "validation_date": "2026-11-29",
+  "pdf_generation": {
+    "builder": "build-report.py",
+    "reportlab": "4.4.9",
+    "pypdf": "6.21.4",
+    "font_family": "DejaVu 2.37",
+    "builder_sha256": "885c08e6cb25d596ce81ffac1e0ce868d8a0b88e405ff7545e7e0701688d1587",
+    "validator_sha256": "ac74b22a70b53dc93285698dfd1d82f648126c69836e7069013a4fd62a131cd5"
+  },
+  "deterministic_rebuild": {
+    "status": "passed",
+    "sha256": "9c4edcc38879e574952c529d68de03796592d75d87a1aac0172ff081018eb115",
+    "matches_published_pdf": true
+  },
+  "visual_review": {
+    "status": "passed",
+    "pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "renderer": "Poppler pdftoppm, PNG,1500px long edge",
+    "scope": "Full pages checked for table wrapping, type, margins, page furniture and clipping. Final pages1-5 have identical rendered PNG bytes to the fully reviewed prior rendering; corrected pages6-7 inspected again.",
+    "findings": "No clipped text, overlapping content, missing glyphs or table overflow. Runtime-linked label fits as one line and references are separate entries."
+  },
+  "review_corrections": [
+    "Widened diagnostic arm label column and compacted contribution table spacing.",
+    "Rendered numbered reference entries separately.",
+    "Independent review corrected the conclusion to name the mean of per-program ratios rather than a ratio of aggregate runtimes.",
+    "Text validator excludes repeated page furniture before matching paragraphs split across pages."
+  ],
+  "experiment_effect": "None: existing observed data, original methods and verdicts are unchanged."
+}

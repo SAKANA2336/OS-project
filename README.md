@@ -10,7 +10,7 @@ This CS340 research paper replication studies *AddressSanitizer: A Fast Address 
 | ARM64 Olden runtime overhead | ASan took **2.270457× ± 0.015098×** the baseline wall-clock time. The paper reports 1.73× on a different benchmark suite and platform. |
 | ARM64 Olden heap redzone extension | A 64-byte redzone took **1.079945× ± 0.003477×** the wall-clock time of a 32-byte redzone. |
 
-Each formal ARM64 experiment used three independent batches, with 180 valid measurements and 36 warmups. Ratios are reported as the mean and sample standard deviation across batches. See the [methods, results, and evidence index](docs/arm64-formal-results.md) and the [draft report](report/report.md).
+Each formal ARM64 experiment used three independent batches, with 180 valid measurements and 36 warmups. Ratios are reported as the mean and sample standard deviation across batches. See the [methods, results, and evidence index](docs/arm64-formal-results.md) and the [updated English draft report](report/report.md) and its [PDF](report/output/pdf/asan-replication-report-v0.2.pdf).
 
 From the repository root, verify and recompute the formal results with Python 3:
 
@@ -51,4 +51,4 @@ The [presentation archive](presentation/README.md) contains all seven approved m
 
 Development takes place in the independent `<workspace-parent>/OS-project-local` repository, which has no remote. The independent release repository tracks GitHub and is used for explicitly authorized publication. Use `scripts/check-workspace-zone.sh` to verify the active repository's role.
 
-The course requires four members, a [group and repository registration](https://v.wjx.cn/vm/rZCQLSE.aspx), and an English final report in PDF. The GitHub review is scheduled for Sundays at 23:59, subject to the course's time-zone guidance. The tentative presentation date is December 1, 2026. The separate presentation instructions and form receipt still need verification. The final release uses the `v1.0` tag after the final deliverables are reviewed and approved.
+The course requires four members, a [group and repository registration](https://v.wjx.cn/vm/rZCQLSE.aspx), and an English final report in PDF. The GitHub review is scheduled for Sundays at 23:59, subject to the course's time-zone guidance. The tentative presentation date is December 1, 2026. The verified presentation instruction requires an English five-minute presentation and two-minute Q&A with every member participating; see the presentation plan. The course-registration receipt and timed rehearsal remain pending. The final release uses the `v1.0` tag after the final deliverables are reviewed and approved.

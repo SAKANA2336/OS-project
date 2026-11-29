@@ -16,7 +16,7 @@ The six formal batches were independently rehashed and recomputed. See the [publ
 
 The historical x86_64 benchmark series registered C-001 (2.22× time), C-002 (2.58× peak RSS), and C-003 (seven functional checks). The first two ratios can be recovered from the published six-row summaries. Missing per-trial records prevent recomputing the original variability. The memory result uses a different metric from the paper's peak virtual memory. For C-003, the recorded compilation used `-O1` while the register says `-O2`. The checks establish the observed behavior for their specific test cases. [Earlier claims](CLAIMS.md)
 
-Four members are documented in [the contribution record](CONTRIBUTIONS.md). The formal results are integrated into the [English report draft](../report/report.md). The final PDF and presentation, final contribution and AI-use statements, course registration receipt, and the separate Presentation Instruction are pending review. No final tag has been approved.
+Four members are documented in [the contribution record](CONTRIBUTIONS.md). The formal results are integrated into the [English report draft](../report/report.md). The updated English report draft and its PDF, contribution register and AI-use statement are included. The separate Presentation Instruction has been verified and indexed by the presentation plan. Final team review, timed presentation rehearsal, speaker allocation, cross-machine replay and the course-registration receipt remain pending. No final tag has been approved.
 
 The independent daily and release repositories were verified. Publication decisions, evidence scope, and authorship are recorded in [DECISIONS.md](DECISIONS.md). The [handoff](HANDOFF.md) lists the remaining report and evidence work.
 
@@ -45,3 +45,10 @@ All deviations above use mean +/- sample SD across three batches. Original sampl
 ## Complete presentation materials and draft delivery plan
 
 All seven approved modules are indexed by the [presentation entry](../presentation/README.md). Newly published Modules 1, 2, 5, 6 and 7 complement the unchanged Modules 3 and 4. The two [sixteen-page compilations](../presentation/compilations/seven-modules/compilation.json) provide figures with right-side English narration and figures alone; source image bytes and individual module archives are preserved. The [presentation plan v0.0](../presentation/PLAN.md) records the English five-minute presentation plus two-minute Q&A requirements verified from the course instruction, source hash and page references, a proposed timing split and pending rehearsal/speaker allocation. This is a complete materials collection and a draft delivery plan. It does not record a rehearsed final talk. Contributor: Zhang Hanyang (student ID 1240036026).
+
+
+## English records and report update
+
+The [contribution register](CONTRIBUTIONS.md) preserves all four members and their historical work, and records the user's confirmed Zhang Hanyang attribution for the ARM64 main experiment, discrepancy analysis/diagnostics, redzone extension and presentation planning/materials. The [English report v0.2](../report/report.md) and its [PDF](../report/output/pdf/asan-replication-report-v0.2.pdf) incorporate the supplementary results while retaining the original formal statistics and claim boundaries. The report remains an updated draft for team review. Source/builder, numerical provenance and visual QA accompany the PDF.
+
+The current protocol index is v0.18. Its [append-only archive](PROTOCOL_VERSION_ARCHIVE.md) reconciles the independent public v0.12 and local v0.12-v0.17 histories using exact recovery hashes; the original frozen experiments remain v0.2. This release completes the authorized evidence/materials/English-record publication sequence, without a new scientific run or a final tag.

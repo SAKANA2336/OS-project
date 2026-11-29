@@ -84,3 +84,27 @@ The daily repository retains the original snapshots at `docs/governance/snapshot
 
 - Recovery. `docs/PROTOCOL.md` in the Git revision containing this entry.
 - Body SHA-256. `2412bce62e1e0a40eba64b764aad818bdc72262583359ff518d509f60c4fbcb9`.
+
+
+## Local v0.12 through v0.17 and independent public v0.12
+
+Reconciliation recorded on 2026-11-29. The existing public v0.12 entry above remains unchanged. Recover its English text from `b427cbd6630f7a95691cf76122deab927dce26d6:docs/PROTOCOL.md`; its SHA-256 is `2412bce62e1e0a40eba64b764aad818bdc72262583359ff518d509f60c4fbcb9`. Local supplementary work independently continued the numbering after v0.11. It is a distinct historical lineage, not a replacement for the public v0.12 bytes. The diagnostic source/evidence package retains the local archive and restoration copies with original logical-path semantics.
+
+| Local version | Observed scope and known results at revision | Original document SHA-256 |
+| --- | --- | --- |
+| v0.12 | Sensitivity analysis complete; MST diagnostic adopted, readiness pending | `51b58a6eb712964befaed29f607e2838dca0ad55468c1859dfc5a38e66dfd244` |
+| v0.13 | MST collection frozen after passed readiness, before timed collection | `edfaf66c29349f86a97fcdaeb085205c0a576f35aba702db604efb70225761f0` |
+| v0.14 | MST diagnostic complete; original criteria and results preserved | `0de3ea85afe6a2ebf98fa1589b9df8ef8017dc77ca29ce2ed0a24df039ad301b` |
+| v0.15 | Treeadd diagnostic adopted for inspection; conditional collection pending | `b2423025d32e4134ebff04599b81987dde9cc18e216751fe73293cfb98c76de4` |
+| v0.16 | Treeadd work inspection passed; collection frozen before phase measurements | `6100a1597b4b7f573ac13f963882a549a10e4c62bd90a8c3992c55000bf67736` |
+| v0.17 | Treeadd diagnostic complete; lifecycle closure only | `3a8f3c8609595b60b12e723ea40548a22f9ed768cb3a144b37b4446575400ef3` |
+
+Versions retain their original dates, snapshots, authorizations, affected-run and rerun statements inside the packaged archive. No historical version is renumbered or rewritten. Retained alternatives include draft-only/readiness-pending states, which are superseded for current use by actual later completion evidence.
+
+## v0.18
+
+2026-11-29 (Asia/Shanghai). Controlled object `project-protocol-index`; status `active_index`. Sequential successor to local v0.17, reconciling the separate public v0.12 text under D-036. Adds English supplementary diagnostic/evidence navigation, verified presentation-instruction/plan and updated-draft report entries. Preserves both preceding lineages and all original hashes. Results known at revision: completed original formal main/extension, completed sensitivity/MST/treeadd work, seven approved presentation modules and their full compilations. Scope: documentation and publication index only. Frozen experiment versions, source data, criteria, verdicts, and current sampling budgets are unchanged. Affected runs: none; rerun: not required. Major-version authorization: absent; next allowed version v0.19.
+
+- Current body SHA-256: `b154bf349cf77e86da6d3e6f8e66924b62d67153e253a0b36dec10a108db61b7`.
+- Exact restoration copy: `governance/snapshots/project-protocol-index-v0.18.md.snapshot`.
+- Git recovery: `docs/PROTOCOL.md` in the commit that publishes this entry.
