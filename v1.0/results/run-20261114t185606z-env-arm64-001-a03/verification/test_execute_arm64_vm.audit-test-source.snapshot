@@ -1,0 +1,190 @@
+import base64
+import contextlib
+import importlib.util
+import io
+import json
+from pathlib import Path
+import tarfile
+import tempfile
+import unittest
+from unittest.mock import patch
+
+
+SCRIPT = Path(__file__).resolve().parents[1] / "scripts/execute-arm64-vm.py"
+SPEC = importlib.util.spec_from_file_location("arm64_receiver", SCRIPT)
+receiver = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(receiver)
+
+
+def archive(name="record.txt", payload=b"evidence"):
+    buffer = io.BytesIO()
+    with tarfile.open(fileobj=buffer, mode="w:gz") as stream:
+        member = tarfile.TarInfo(name)
+        member.size = len(payload)
+        stream.addfile(member, io.BytesIO(payload))
+    return buffer.getvalue()
+
+
+def frame(data):
+    return b"ASAN_EVIDENCE_SHA256 " + receiver.digest(data).encode() + b"\n\nASAN_EVIDENCE_BEGIN\n" \
+        + base64.b64encode(data) + b"\nASAN_EVIDENCE_END\n"
+
+
+def summary():
+    checks = [{"name": name, "passed": True} for name in sorted(receiver.NORMAL_CHECKS)]
+    checks += [{"name": name, "passed": True, "expected": category} for name, category in receiver.EXPECTED_ERRORS.items()]
+    return {"kind": "environment-functional-validation-arm64-vm", "status": "passed",
+            "paper_claims_tested": [], "checks_passed": 7, "checks": checks}
+
+
+class ReceiverTests(unittest.TestCase):
+    def test_archive_requires_unique_matching_sha_marker(self):
+        data = archive()
+        self.assertEqual(receiver.parse_serial_archive(frame(data)), data)
+        for damaged in (frame(data).split(b"\n", 1)[1], frame(data).replace(receiver.digest(data).encode(), b"0" * 64),
+                        frame(data) + b"ASAN_EVIDENCE_END\n"):
+            with self.assertRaises(receiver.EvidenceError):
+                receiver.parse_serial_archive(damaged)
+
+    def test_archive_traversal_is_rejected_without_writing_outside_guest(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            with self.assertRaises(receiver.EvidenceError):
+                receiver.extract_evidence(archive("../escaped"), root / "guest")
+            self.assertFalse((root / "escaped").exists())
+
+    def test_duplicate_names_and_truthy_pass_flags_are_rejected(self):
+        receiver.validate_checks(summary())
+        duplicate = summary()
+        duplicate["checks"][-1]["name"] = duplicate["checks"][0]["name"]
+        with self.assertRaises(receiver.EvidenceError):
+            receiver.validate_checks(duplicate)
+        truthy = summary()
+        truthy["checks"][0]["passed"] = "true"
+        with self.assertRaises(receiver.EvidenceError):
+            receiver.validate_checks(truthy)
+
+    def test_evidence_hashes_require_full_coverage_and_unchanged_bytes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "record.txt").write_bytes(b"original")
+            report = {"evidence_sha256": {"record.txt": receiver.digest(b"original")}}
+            self.assertEqual(receiver.validate_summary_hashes(root, report), 1)
+            (root / "record.txt").write_bytes(b"tampered")
+            with self.assertRaises(receiver.EvidenceError):
+                receiver.validate_summary_hashes(root, report)
+            (root / "unlisted.txt").write_bytes(b"extra")
+            with self.assertRaises(receiver.EvidenceError):
+                receiver.validate_summary_hashes(root, report)
+
+    def test_claimed_pass_does_not_override_raw_error_exit_code(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            validation = Path(tmp)
+            logs = validation / "logs"
+            logs.mkdir()
+            stdout = b""
+            stderr = b"ERROR: AddressSanitizer: heap-buffer-overflow\ncases.c:15:31\nSUMMARY: AddressSanitizer: heap-buffer-overflow\n"
+            command = {"argv": ["/tmp/asan", "heap"], "timeout_seconds": 10,
+                       "asan_options": receiver.ASAN_OPTIONS, "symbolizer": "/usr/bin/llvm-symbolizer-18"}
+            result = {"argv": command["argv"], "timed_out": False, "returncode": 86,
+                      "stdout": "", "stderr": stderr.decode(), "stdout_sha256": receiver.digest(stdout),
+                      "stderr_sha256": receiver.digest(stderr)}
+            receiver.write_json_new(logs / "heap.command.json", command)
+            receiver.write_json_new(logs / "heap.result.json", result)
+            (logs / "heap.stdout.log").write_bytes(stdout)
+            (logs / "heap.stderr.log").write_bytes(stderr)
+            receiver.validate_raw_result(validation, "heap")
+            result["returncode"] = 139
+            (logs / "heap.result.json").write_text(json.dumps(result))
+            with self.assertRaises(receiver.EvidenceError):
+                receiver.validate_raw_result(validation, "heap")
+
+    def test_source_commit_disagreement_is_rejected_before_trusting_snapshots(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(receiver.EvidenceError):
+                receiver.validate_provenance(Path(tmp), {"base_commit": "a" * 40},
+                                             {"source_commit": "a" * 40}, {"source_commit": "b" * 40}, {})
+
+    def test_read_only_run_checksum_recomputation_rejects_missing_or_changed_files(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "record.txt").write_bytes(b"original")
+            receiver.write_json_new(root / "SHA256SUMS.json", {"record.txt": receiver.digest(b"original")})
+            before = (root / "SHA256SUMS.json").read_bytes()
+            self.assertEqual(receiver.validate_run_hashes(root), 1)
+            self.assertEqual((root / "SHA256SUMS.json").read_bytes(), before)
+            (root / "record.txt").write_bytes(b"changed")
+            with self.assertRaises(receiver.EvidenceError):
+                receiver.validate_run_hashes(root)
+            (root / "record.txt").unlink()
+            with self.assertRaises(receiver.EvidenceError):
+                receiver.validate_run_hashes(root)
+
+    def test_extracted_bytes_must_equal_the_captured_archive(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            data = archive()
+            receiver.extract_evidence(data, root / "guest")
+            self.assertEqual(receiver.validate_extracted_archive(data, root / "guest"), 1)
+            (root / "guest/record.txt").write_bytes(b"changed after extraction")
+            with self.assertRaises(receiver.EvidenceError):
+                receiver.validate_extracted_archive(data, root / "guest")
+
+    def test_failed_finalization_writes_hashes_and_terminal_run_cannot_be_rewritten(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            run = Path(tmp)
+            receiver.write_json_new(run / "run-manifest.json", {"status": "running"})
+            receiver.finalize_attempt(run, {"status": "running"}, receiver.EvidenceError("damaged archive"))
+            manifest = receiver.read_json(run / "run-manifest.json")
+            self.assertEqual(manifest["status"], "failed")
+            self.assertIn("damaged archive", manifest["failure_reason"])
+            self.assertIn("run-manifest.json", receiver.read_json(run / "SHA256SUMS.json"))
+            original = (run / "run-manifest.json").read_bytes()
+            with self.assertRaises(receiver.EvidenceError):
+                receiver.finalize_attempt(run, {"status": "passed"})
+            self.assertEqual((run / "run-manifest.json").read_bytes(), original)
+
+    def test_parse_and_unpack_errors_close_the_running_attempt(self):
+        for console in (b"incomplete serial capture", frame(b"not a tar archive")):
+            with self.subTest(console=console[:20]), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                run_id = "run-20261114t000000z-env-arm64-001-a99"
+                local = root / ".local/arm64-vm"
+                instance = local / "instances" / run_id
+                instance.mkdir(parents=True)
+                (local / "active-run-id").write_text(run_id)
+                run = root / "runs" / run_id
+                (run / "config").mkdir(parents=True)
+                (run / "logs").mkdir()
+                receiver.write_json_new(run / "run-manifest.json", {"status": "ready"})
+                receiver.write_json_new(instance / "local-paths.json", {key: "/tmp/" + key for key in ("disk", "seed", "kernel", "initrd")})
+                receiver.write_json_new(run / "config/boot-inputs.json", {})
+                (local / "bin").mkdir()
+                (local / "bin/run-arm64-vm").write_bytes(b"fake launcher, never executed")
+                (root / "scripts").mkdir()
+                (root / "scripts/run-arm64-vm.m").write_bytes(b"fake source")
+
+                class Process:
+                    pid = 123
+
+                    def wait(self, timeout=None):
+                        return 0
+
+                    def poll(self):
+                        return 0
+
+                def start(argv, stdout, stderr):
+                    stdout.write(console)
+                    stderr.write(b'{"event":"host_finished","exit_code":0,"reason":"guest_powered_off"}\n')
+                    return Process()
+
+                with patch.object(receiver.subprocess, "Popen", side_effect=start), contextlib.redirect_stdout(io.StringIO()):
+                    self.assertEqual(receiver.execute_one(root), 1)
+                manifest = receiver.read_json(run / "run-manifest.json")
+                self.assertEqual(manifest["status"], "failed")
+                self.assertIn("failure_reason", manifest)
+                self.assertTrue((run / "SHA256SUMS.json").is_file())
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "verified_at": "2026-11-26T14:06:49.923880+00:00",
+  "protected_file_count": 8969,
+  "changed_files": [],
+  "protected_inventory_sha256": "401c666d6de415bfea536754d3b8d20a4782d1e6809977569544916a1535c497",
+  "scope": "Original sources, helpers, experiments/configs/runs/results and presentation bytes preserved; pre-existing unrelated work untouched."
+}

@@ -1,0 +1,57 @@
+{
+  "kind": "host-launcher-cli-checks",
+  "vm_started": false,
+  "source_sha256": "480656d5ed6dfa1be8b302d85a61624b1f80bbb25416f17f4bff3d59f1bc5af2",
+  "executable_sha256": "ac2bedc208267b51d0b47d385ebc9f1c44bd726b70de31bf20eeb1d5093c3376",
+  "checks": [
+    {
+      "name": "help",
+      "passed": true,
+      "exit_code": 0,
+      "stdout": "Usage: run-arm64-vm --disk RAW --seed ISO --kernel IMAGE [--initrd INITRD] [--timeout SECONDS] [--network nat|none] [--check-only]\nFixed: 2 vCPUs, 3072 MiB RAM, disk <=30 GiB. Timeout 30..1800 s, default1200. Network default none.\nstdout: guest hvc0; stderr: JSON host events. Exit0 means guest powered off, not ASan acceptance.\nSIGINT/TERM requests shutdown; own VM is force-stopped after30s if needed.\n",
+      "stderr": ""
+    },
+    {
+      "name": "missing-required",
+      "passed": true,
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "{\"at\":\"2026-11-14T18:42:45Z\",\"error\":\"Missing option: --disk\",\"event\":\"host_preflight_failed\"}\n"
+    },
+    {
+      "name": "unknown-option",
+      "passed": true,
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "{\"at\":\"2026-11-14T18:42:45Z\",\"error\":\"Unknown, repeated or incomplete option: --unknown\",\"event\":\"host_preflight_failed\"}\n"
+    },
+    {
+      "name": "duplicate-flag",
+      "passed": true,
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "{\"at\":\"2026-11-14T18:42:45Z\",\"error\":\"Repeated --check-only\",\"event\":\"host_preflight_failed\"}\n"
+    },
+    {
+      "name": "invalid-timeout",
+      "passed": true,
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "{\"at\":\"2026-11-14T18:42:45Z\",\"error\":\"--timeout must be an integer from30 through1800\",\"event\":\"host_preflight_failed\"}\n"
+    },
+    {
+      "name": "invalid-network",
+      "passed": true,
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "{\"at\":\"2026-11-14T18:42:45Z\",\"error\":\"--network must be nat or none\",\"event\":\"host_preflight_failed\"}\n"
+    },
+    {
+      "name": "non-arm64-kernel",
+      "passed": true,
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "{\"at\":\"2026-11-14T18:42:45Z\",\"error\":\"Kernel must be an uncompressed ARM64 Linux Image (ARM64 magic missing)\",\"event\":\"host_preflight_failed\"}\n"
+    }
+  ]
+}

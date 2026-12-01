@@ -1,0 +1,474 @@
+"""Launch one task VM and independently validate its create-only serial evidence."""
+import argparse
+import base64
+from datetime import datetime, timezone
+import hashlib
+import io
+import json
+import math
+import os
+from pathlib import Path, PurePosixPath
+import re
+import subprocess
+import tarfile
+import time
+import uuid
+
+
+MAX_EVIDENCE_BYTES = 20 * 1024**2
+EXPECTED_ERRORS = {
+    "heap": "heap-buffer-overflow", "uaf": "heap-use-after-free",
+    "stack": "stack-buffer-overflow", "global": "global-buffer-overflow",
+}
+NORMAL_CHECKS = {"normal-baseline", "normal-asan", "normal-cpp"}
+EXPECTED_CHECKS = NORMAL_CHECKS | set(EXPECTED_ERRORS)
+QUERY_NAMES = {"clang-version", "clangxx-version", "compiler-target", "symbolizer-version", "packages", "cpu"}
+BUILD_NAMES = {"build-baseline", "build-asan", "build-cpp"}
+ASAN_OPTIONS = (
+    "detect_leaks=0:detect_stack_use_after_return=0:"
+    "halt_on_error=1:abort_on_error=0:exitcode=86:symbolize=1"
+)
+TERMINAL = {"passed", "failed", "stopped", "cancelled", "invalid"}
+
+
+class EvidenceError(RuntimeError):
+    pass
+
+
+def require(condition, message):
+    if not condition:
+        raise EvidenceError(message)
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def utc_now():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def _unique_pairs(pairs):
+    value = {}
+    for key, item in pairs:
+        require(key not in value, "Duplicate JSON key: " + key)
+        value[key] = item
+    return value
+
+
+def read_json(path):
+    return json.loads(Path(path).read_text(), object_pairs_hook=_unique_pairs,
+                      parse_constant=lambda value: (_ for _ in ()).throw(EvidenceError("Non-finite JSON number: " + value)))
+
+
+def write_json_new(path, value):
+    with Path(path).open("x", encoding="utf-8") as handle:
+        json.dump(value, handle, indent=2, sort_keys=True)
+        handle.write("\n")
+
+
+def replace_manifest(path, value, allowed):
+    existing = read_json(path)
+    require(existing.get("status") in allowed, "Refusing to overwrite a terminal or concurrently changed run")
+    temporary = path.with_name(".manifest-" + uuid.uuid4().hex + ".tmp")
+    write_json_new(temporary, value)
+    os.replace(temporary, path)
+
+
+def parse_serial_archive(console):
+    require(len(console) <= 40 * 1024**2, "Serial evidence exceeds the bounded capture size")
+    console = console.replace(b"\r", b"")
+    for marker in (rb"^ASAN_EVIDENCE_SHA256 [a-f0-9]{64}$", rb"^ASAN_EVIDENCE_BEGIN$", rb"^ASAN_EVIDENCE_END$"):
+        require(len(re.findall(marker, console, re.MULTILINE)) == 1, "Missing or ambiguous evidence SHA/frame marker")
+    match = re.search(
+        rb"^ASAN_EVIDENCE_SHA256 ([a-f0-9]{64})\n\s*ASAN_EVIDENCE_BEGIN\n([A-Za-z0-9+/=\n]+)\nASAN_EVIDENCE_END(?:\n|$)",
+        console, re.MULTILINE,
+    )
+    require(match is not None, "No complete SHA-bound serial evidence frame")
+    archive = base64.b64decode(re.sub(rb"\s+", b"", match.group(2)), validate=True)
+    require(len(archive) <= MAX_EVIDENCE_BYTES, "Compressed guest evidence exceeds the bound")
+    require(digest(archive) == match.group(1).decode("ascii"), "Serial evidence checksum mismatch")
+    return archive
+
+
+def extract_evidence(archive, guest):
+    guest.mkdir(exist_ok=False)
+    with tarfile.open(fileobj=io.BytesIO(archive), mode="r:gz") as stream:
+        members = stream.getmembers()
+        require(len(members) <= 2000 and sum(member.size for member in members) <= MAX_EVIDENCE_BYTES,
+                "Guest evidence exceeds the allowed expanded bound")
+        seen = set()
+        for member in members:
+            name = PurePosixPath(member.name)
+            require(not name.is_absolute() and ".." not in name.parts and "\\" not in member.name
+                    and (member.isfile() or member.isdir()), "Unsafe evidence archive member")
+            normalized = name.as_posix()
+            require(normalized not in seen, "Duplicate evidence archive member")
+            seen.add(normalized)
+        for member in members:
+            target = guest.joinpath(*PurePosixPath(member.name).parts)
+            if member.isdir():
+                target.mkdir(parents=True, exist_ok=True)
+            else:
+                target.parent.mkdir(parents=True, exist_ok=True)
+                with target.open("xb") as handle:
+                    handle.write(stream.extractfile(member).read())
+
+
+def validate_checks(summary):
+    require(summary.get("kind") == "environment-functional-validation-arm64-vm", "Unexpected guest summary kind")
+    require(summary.get("paper_claims_tested") == [], "Guest evidence must not claim a paper experiment")
+    require(summary.get("status") == "passed" and type(summary.get("checks_passed")) is int
+            and summary["checks_passed"] == 7, "Guest summary is not an explicit seven-check pass")
+    checks = summary.get("checks")
+    require(isinstance(checks, list) and len(checks) == 7, "Exactly seven check entries are required")
+    names = [check.get("name") for check in checks if isinstance(check, dict)]
+    require(len(names) == 7 and len(set(names)) == 7 and set(names) == EXPECTED_CHECKS,
+            "The seven unique predefined check names are required")
+    for check in checks:
+        require(check.get("passed") is True, "A check did not explicitly pass")
+        if check["name"] in EXPECTED_ERRORS:
+            require(check.get("expected") == EXPECTED_ERRORS[check["name"]], "Wrong expected ASan error category")
+
+
+def validate_summary_hashes(validation, summary):
+    hashes = summary.get("evidence_sha256")
+    require(isinstance(hashes, dict) and hashes, "Guest summary lacks evidence hashes")
+    actual = set()
+    for path in validation.rglob("*"):
+        require(not path.is_symlink(), "Symlink in validation evidence")
+        if path.is_file() and path != validation / "summary.json":
+            actual.add(path.relative_to(validation).as_posix())
+    require(set(hashes) == actual, "Guest hash list does not exactly cover validation evidence")
+    for name, expected in hashes.items():
+        require(re.fullmatch(r"[0-9a-f]{64}", expected or "") is not None, "Invalid evidence hash")
+        require(digest((validation / name).read_bytes()) == expected, "Guest evidence hash mismatch: " + name)
+    return len(hashes)
+
+
+def validate_raw_result(validation, name):
+    logs = validation / "logs"
+    result = read_json(logs / (name + ".result.json"))
+    command = read_json(logs / (name + ".command.json"))
+    require(isinstance(command.get("argv"), list) and command["argv"]
+            and all(isinstance(arg, str) for arg in command["argv"]), "Invalid command argv: " + name)
+    require(result.get("argv") == command["argv"], "Command/result argv mismatch: " + name)
+    require(command.get("asan_options") == ASAN_OPTIONS and command.get("symbolizer") == "/usr/bin/llvm-symbolizer-18",
+            "Unexpected ASan or symbolizer settings: " + name)
+    cap = 60 if name in BUILD_NAMES else 10
+    timeout = command.get("timeout_seconds")
+    require(type(timeout) in (int, float) and math.isfinite(timeout) and 0 < timeout <= cap,
+            "Invalid command timeout: " + name)
+    require(result.get("timed_out") is False and type(result.get("returncode")) is int,
+            "Missing exit status or timed-out command: " + name)
+    for channel in ("stdout", "stderr"):
+        raw = (logs / (name + "." + channel + ".log")).read_bytes()
+        require(result.get(channel + "_sha256") == digest(raw), "Raw output hash mismatch: " + name + "/" + channel)
+        require(result.get(channel) == raw.decode("utf-8", errors="replace"), "Raw output text mismatch: " + name + "/" + channel)
+    if name in NORMAL_CHECKS:
+        passed = result["returncode"] == 0 and result["stdout"].strip() == "OK 7" and not result["stderr"].strip()
+    elif name in EXPECTED_ERRORS:
+        category = EXPECTED_ERRORS[name]
+        passed = result["returncode"] == 86 and f"ERROR: AddressSanitizer: {category}" in result["stderr"] \
+            and f"SUMMARY: AddressSanitizer: {category}" in result["stderr"] \
+            and re.search(r"cases\.c:\d+", result["stderr"]) is not None
+    else:
+        passed = result["returncode"] == 0
+    require(passed, "Independent raw-result classification failed: " + name)
+    return result
+
+
+def validate_provenance(run, manifest, summary, sources, environment):
+    base = manifest.get("base_commit")
+    require(isinstance(base, str) and re.fullmatch(r"[0-9a-f]{40}", base) is not None,
+            "Run has no exact base commit")
+    require(sources.get("source_commit") == summary.get("source_commit") == base, "Source commit differs across run and guest evidence")
+    source_manifest = read_json(run / "provenance/source-manifest.json")
+    require(isinstance(source_manifest, dict), "Source manifest is not a mapping")
+    snapshots = set()
+    for logical, expected in source_manifest.items():
+        name = PurePosixPath(logical)
+        require(not name.is_absolute() and ".." not in name.parts, "Unsafe source-manifest path")
+        snapshot = logical.replace("/", "__") + ".snapshot"
+        require(snapshot not in snapshots, "Ambiguous source snapshot name")
+        snapshots.add(snapshot)
+        require(digest((run / "provenance/source" / snapshot).read_bytes()) == expected,
+                "Source snapshot hash mismatch: " + logical)
+    validator = source_manifest.get("scripts/verify-arm64-vm.py")
+    require(isinstance(validator, str) and sources.get("validator_sha256") == validator,
+            "Guest validator differs from the frozen source manifest")
+    expected_fixtures = {name: source_manifest.get("outputs/asan-environment/" + name) for name in ("cases.c", "normal.cpp")}
+    require(all(isinstance(value, str) for value in expected_fixtures.values())
+            and sources.get("fixtures_sha256") == sources.get("expected_fixtures_sha256") == expected_fixtures,
+            "Guest fixtures differ from the source manifest")
+    boot = read_json(run / "config/boot-inputs.json")
+    require(boot.get("run_id") == manifest.get("run_id") == run.name, "Run ID mismatch")
+    require(boot.get("vcpus") == 2 and boot.get("memory_mib") == 3072
+            and 0 < boot.get("disk_max_bytes", 0) <= 30 * 1024**3, "Boot resource bounds differ from the approved VM")
+    require(boot.get("host_directory_shares") == [] and boot.get("host_port_forwards") == [], "Unexpected host shares or forwarded ports")
+    guest_sources = boot.get("guest_sources_sha256", {})
+    for name, value in expected_fixtures.items():
+        require(guest_sources.get("/opt/asan-check/" + name) == value, "Boot fixture hash mismatch")
+    require(guest_sources.get("/opt/asan-check/verify-arm64-vm.py") == validator, "Boot validator hash mismatch")
+    require(guest_sources.get("/opt/asan-check/setup.sh") == digest((run / "config/guest-setup.sh").read_bytes()), "Guest setup hash mismatch")
+    allocation = environment.get("declared_vm_allocation", {})
+    require(allocation.get("vcpus") == 2 and allocation.get("memory_mib") == 3072
+            and allocation.get("host_config_sha256") == digest((run / "config/validation-plan.json").read_bytes()),
+            "Guest declaration is not bound to the run configuration")
+    host_launch = read_json(run / "config/host-launch.json")
+    require(host_launch.get("configuration_sha256") == digest((run / "config/boot-inputs.json").read_bytes())
+            and host_launch.get("host_launcher_sha256") == source_manifest.get("scripts/run-arm64-vm.m"),
+            "Host launch configuration/source hash mismatch")
+    require(digest((run / "provenance/PLAN.md.snapshot").read_bytes()) == manifest.get("plan_sha256"), "Plan snapshot hash mismatch")
+
+
+def validate_environment(environment, summary, offline):
+    require(environment.get("system") == "Linux" and environment.get("architecture") in ("aarch64", "arm64"), "Guest is not Linux ARM64")
+    require(type(environment.get("uid")) is int and environment["uid"] > 0, "Functional checks did not run as a non-root user")
+    os_fields = environment.get("os_release_fields", {})
+    require(os_fields.get("ID") == "ubuntu" and os_fields.get("VERSION_ID") == "24.04", "Guest OS is not Ubuntu 24.04")
+    require(environment.get("online_cpu_count") == 2 and 2 * 1024**3 < environment.get("guest_mem_total_bytes", 0) <= 3 * 1024**3,
+            "Guest CPU/memory observation violates the VM bounds")
+    require(environment.get("asan_options") == ASAN_OPTIONS, "Environment ASan options differ")
+    require(environment.get("execution_profile") == summary.get("execution_profile") == "systemd-scope", "Missing actual systemd validation profile")
+    cgroup = environment.get("cgroup_v2", {})
+    require(cgroup.get("membership", "").endswith((".scope", ".service")), "No systemd cgroup membership")
+    levels = cgroup.get("levels", [])
+    calculated = {}
+    for name in ("memory.max", "memory.swap.max", "pids.max"):
+        values = [level.get("files", {}).get(name, {}).get("value", "") for level in levels]
+        numeric = [int(value) for value in values if isinstance(value, str) and value.isdigit()]
+        calculated[name] = min(numeric) if numeric else None
+    quotas = []
+    for level in levels:
+        parts = level.get("files", {}).get("cpu.max", {}).get("value", "").split()
+        if len(parts) == 2 and all(part.isdigit() for part in parts) and int(parts[1]) > 0:
+            quotas.append(int(parts[0]) / int(parts[1]))
+    calculated["cpu_quota_cpus"] = min(quotas) if quotas else None
+    require(calculated == cgroup.get("effective_numeric_upper_bounds"), "Cgroup effective bounds do not match their raw observations")
+    for name, limit in (("memory.max", 3 * 1024**3), ("pids.max", 128), ("cpu_quota_cpus", 2)):
+        value = calculated[name]
+        require(value is not None and 0 < value <= limit, "Actual cgroup bound missing or too high: " + name)
+    require(calculated["memory.swap.max"] == 0, "Validation cgroup did not disable swap")
+    require(isinstance(offline, list) and offline and any(item.get("ifname") == "lo" for item in offline), "Offline network observations are missing")
+    for interface in offline:
+        if interface.get("ifname") != "lo":
+            require("UP" not in interface.get("flags", []) and interface.get("operstate") == "DOWN"
+                    and interface.get("addr_info") == [], "A non-loopback guest interface was not offline")
+
+
+def validate_guest_evidence(run, manifest, host_exit_code):
+    """Read-only audit; uses frozen run snapshots, never current repository code."""
+    run = Path(run)
+    require(type(host_exit_code) is int and host_exit_code == 0, "Host VM launcher did not exit zero")
+    require(manifest.get("kind") == "environment-functional-validation" and manifest.get("paper_claims_tested") == [], "Unexpected run kind or paper claims")
+    guest = run / "guest-evidence"
+    for name in ("setup-exit-code.txt", "validation-exit-code.txt"):
+        require((guest / name).read_text().strip() == "0", "Guest nonzero or missing exit code: " + name)
+    validation = guest / "validation"
+    summary = read_json(validation / "summary.json")
+    validate_checks(summary)
+    count = validate_summary_hashes(validation, summary)
+    sources = read_json(validation / "sources.json")
+    environment = read_json(validation / "environment.json")
+    validate_provenance(run, manifest, summary, sources, environment)
+    validate_environment(environment, summary, read_json(guest / "network-offline.json"))
+    records = {name: validate_raw_result(validation, name) for name in sorted(QUERY_NAMES | BUILD_NAMES | EXPECTED_CHECKS)}
+    for name in ("clang-version", "clangxx-version"):
+        require(re.search(r"\bclang version 18\.", records[name]["stdout"]) is not None, "Compiler version is not Clang 18")
+    require(records["compiler-target"]["stdout"].strip().startswith("aarch64"), "Compiler target is not aarch64")
+    binaries = {}
+    for name in sorted(BUILD_NAMES):
+        argv = records[name]["argv"]
+        require(argv.count("-o") == 1 and argv.index("-o") == len(argv) - 2, "Unexpected binary output argument")
+        require(all(flag in argv for flag in ("-O1", "-g", "-fno-omit-frame-pointer", "-fno-optimize-sibling-calls")), "Compile settings differ from the functional plan")
+        require(("-fsanitize=address" in argv) == (name != "build-baseline"), "Build instrumentation settings mismatch")
+        source = "/opt/asan-check/normal.cpp" if name == "build-cpp" else "/opt/asan-check/cases.c"
+        require(source in argv, "Build command does not use the frozen guest source path")
+        binaries[name] = argv[-1]
+    for name in EXPECTED_CHECKS:
+        if name == "normal-baseline":
+            expected = [binaries["build-baseline"], "normal"]
+        elif name == "normal-cpp":
+            expected = [binaries["build-cpp"]]
+        else:
+            expected = [binaries["build-asan"], "normal" if name == "normal-asan" else name]
+        require(records[name]["argv"] == expected, "Check command is not bound to its expected built binary: " + name)
+    elapsed = summary.get("elapsed_seconds")
+    require(type(elapsed) in (int, float) and math.isfinite(elapsed) and 0 <= elapsed <= 300, "Guest validation exceeded the total time bound")
+    lifecycle = [json.loads(line) for line in (run / "logs/vm-lifecycle.log").read_text().splitlines() if line.startswith("{")]
+    require(any(item.get("event") == "host_finished" and item.get("exit_code") == 0
+                and item.get("reason") == "guest_powered_off" for item in lifecycle), "No normal guest-poweroff evidence")
+    return {"kind": "independent-arm64-evidence-audit", "status": "passed", "checks_recomputed": 7,
+            "evidence_hashes_verified": count, "source_commit": manifest["base_commit"],
+            "validator_sha256": sources["validator_sha256"], "paper_claims_tested": []}
+
+
+def validate_run_hashes(run):
+    expected = read_json(run / "SHA256SUMS.json")
+    require(isinstance(expected, dict) and expected, "Run SHA256SUMS is missing or empty")
+    actual = set()
+    for path in run.rglob("*"):
+        require(not path.is_symlink(), "Symlink in the original run evidence")
+        if path.is_file() and path != run / "SHA256SUMS.json":
+            actual.add(path.relative_to(run).as_posix())
+    require(set(expected) == actual, "Run SHA256SUMS does not exactly cover the original run files")
+    for name, value in expected.items():
+        logical = PurePosixPath(name)
+        require(not logical.is_absolute() and ".." not in logical.parts, "Unsafe run checksum path")
+        require(isinstance(value, str) and re.fullmatch(r"[0-9a-f]{64}", value) is not None, "Invalid run SHA-256 value")
+        require(digest((run / name).read_bytes()) == value, "Original run SHA256SUMS mismatch: " + name)
+    return len(expected)
+
+
+def validate_extracted_archive(archive, guest):
+    """Bind the captured serial archive to extracted records without extracting again."""
+    archived = {}
+    seen = set()
+    with tarfile.open(fileobj=io.BytesIO(archive), mode="r:gz") as stream:
+        members = stream.getmembers()
+        require(len(members) <= 2000 and sum(member.size for member in members) <= MAX_EVIDENCE_BYTES,
+                "Guest evidence exceeds the allowed expanded bound")
+        for member in members:
+            name = PurePosixPath(member.name)
+            require(not name.is_absolute() and ".." not in name.parts and "\\" not in member.name
+                    and (member.isfile() or member.isdir()), "Unsafe evidence archive member")
+            normalized = name.as_posix()
+            require(normalized not in seen, "Duplicate evidence archive member")
+            seen.add(normalized)
+            if member.isfile():
+                archived[normalized] = digest(stream.extractfile(member).read())
+    observed = {}
+    for path in guest.rglob("*"):
+        require(not path.is_symlink(), "Symlink in extracted guest evidence")
+        if path.is_file():
+            observed[path.relative_to(guest).as_posix()] = digest(path.read_bytes())
+    require(observed == archived, "Extracted guest records differ from the SHA-bound serial archive")
+    return len(archived)
+
+
+def audit_run(root, run_id):
+    """Recompute an original run's checksums and acceptance; never write to it."""
+    require(re.fullmatch(r"run-[a-z0-9-]+", run_id) is not None, "Invalid audit run ID")
+    run = Path(root).resolve() / "runs" / run_id
+    count = validate_run_hashes(run)
+    manifest = read_json(run / "run-manifest.json")
+    require(manifest.get("status") == "passed", "An audit pass requires an original passed run")
+    archive = parse_serial_archive((run / "logs/guest-console.log").read_bytes())
+    archive_sha = digest(archive)
+    require(archive_sha == manifest.get("guest_evidence_archive_sha256"), "Serial archive hash differs from the run manifest")
+    guest_count = validate_extracted_archive(archive, run / "guest-evidence")
+    audit = validate_guest_evidence(run, manifest, manifest.get("host_exit_code"))
+    audit.update(run_id=run_id, read_only=True, run_hashes_verified=count,
+                 archive_files_matched=guest_count, serial_archive_sha256=archive_sha,
+                 input_manifest_sha256=digest((run / "run-manifest.json").read_bytes()),
+                 input_checksums_sha256=digest((run / "SHA256SUMS.json").read_bytes()),
+                 audit_receiver_sha256=digest(Path(__file__).read_bytes()))
+    return audit
+
+
+def finalize_attempt(run, manifest, error=None):
+    """Only close our nonterminal attempt; never rewrite an existing terminal run."""
+    if error is not None:
+        manifest["status"] = "failed"
+        manifest["failure_reason"] = f"{type(error).__name__}: {error}"
+    manifest["finished_at"] = utc_now()
+    replace_manifest(run / "run-manifest.json", manifest, {"preparing", "ready", "running"})
+    hashes = {path.relative_to(run).as_posix(): digest(path.read_bytes()) for path in sorted(run.rglob("*"))
+              if path.is_file() and path.name != "SHA256SUMS.json"}
+    write_json_new(run / "SHA256SUMS.json", hashes)
+
+
+def execute_one(root):
+    root = Path(root).resolve()
+    local = root / ".local/arm64-vm"
+    run_id = (local / "active-run-id").read_text().strip()
+    require(re.fullmatch(r"run-[a-z0-9-]+", run_id) is not None, "Invalid active run ID")
+    run = root / "runs" / run_id
+    manifest_path = run / "run-manifest.json"
+    manifest = read_json(manifest_path)
+    require(manifest.get("status") in ("preparing", "ready"), "Refusing to overwrite a terminal or running attempt")
+    instance = local / "instances" / run_id
+    with (instance / ".receiver.lock").open("x") as lock:
+        lock.write(str(os.getpid()) + "\n")
+    process = None
+    started = time.monotonic()
+    error = None
+    try:
+        paths = read_json(instance / "local-paths.json")
+        executable = local / "bin/run-arm64-vm"
+        argv = [str(executable), "--disk", paths["disk"], "--seed", paths["seed"], "--kernel", paths["kernel"],
+                "--initrd", paths["initrd"], "--network", "nat", "--timeout", "1200"]
+        command = {"argv_logical": [".local/arm64-vm/bin/run-arm64-vm", "--disk", "root.raw", "--seed", "seed.iso",
+                   "--kernel", "Image", "--initrd", "verified Ubuntu initrd", "--network", "nat", "--timeout", "1200"],
+                   "binary_sha256": digest(executable.read_bytes()),
+                   "host_launcher_sha256": digest((root / "scripts/run-arm64-vm.m").read_bytes()),
+                   "configuration_sha256": digest((run / "config/boot-inputs.json").read_bytes())}
+        write_json_new(run / "config/host-launch.json", command)
+        manifest.update(status="running", vm_started_at=utc_now())
+        replace_manifest(manifest_path, manifest, {"preparing", "ready"})
+        stdout_path = run / "logs/guest-console.log"
+        raw_stderr = local / "host-logs" / run_id / "vm-lifecycle.raw.log"
+        raw_stderr.parent.mkdir(parents=True, exist_ok=True)
+        with stdout_path.open("xb") as out, raw_stderr.open("xb") as err:
+            process = subprocess.Popen(argv, stdout=out, stderr=err)
+            print("Host launcher PID:", process.pid, "run:", run_id, flush=True)
+            try:
+                result = process.wait(timeout=1250)
+            except subprocess.TimeoutExpired:
+                process.terminate()
+                try:
+                    result = process.wait(timeout=45)
+                except subprocess.TimeoutExpired:
+                    process.kill()
+                    result = process.wait(timeout=5)
+                raise EvidenceError("Host VM watchdog expired; no acceptance is permitted")
+        stderr_bytes = raw_stderr.read_bytes()
+        with (run / "logs/vm-lifecycle.log").open("x") as public:
+            public.write(stderr_bytes.decode("utf-8", errors="replace").replace(str(root), "<work-zone>"))
+        manifest.update(host_exit_code=result, vm_elapsed_seconds=time.monotonic() - started,
+                        raw_host_log_sha256=digest(stderr_bytes),
+                        raw_host_log_logical_path=".local/arm64-vm/host-logs/" + run_id + "/vm-lifecycle.raw.log",
+                        host_log_promotion="Personal work-zone path replaced only if present; raw bytes retained locally.")
+        archive = parse_serial_archive(stdout_path.read_bytes())
+        with (instance / "guest-evidence.tar.gz").open("xb") as handle:
+            handle.write(archive)
+        extract_evidence(archive, run / "guest-evidence")
+        manifest["guest_evidence_archive_sha256"] = digest(archive)
+        audit = validate_guest_evidence(run, manifest, result)
+        manifest.update(status="passed", checks_passed=7, guest_summary_status="passed", receiver_audit=audit)
+    except (Exception, KeyboardInterrupt) as exc:
+        error = exc
+        if process is not None and process.poll() is None:
+            process.terminate()
+            try:
+                process.wait(timeout=45)
+            except subprocess.TimeoutExpired:
+                process.kill()
+                process.wait(timeout=5)
+    finally:
+        manifest.setdefault("vm_elapsed_seconds", time.monotonic() - started)
+        finalize_attempt(run, manifest, error)
+    print("Attempt finished:", manifest["status"], "checks:", manifest.get("checks_passed", 0), flush=True)
+    return 0 if manifest["status"] == "passed" else 1
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, required=True)
+    parser.add_argument("--audit-run", help="Recompute and print a read-only audit of an existing terminal run")
+    args = parser.parse_args()
+    if args.audit_run:
+        try:
+            audit = audit_run(args.root, args.audit_run)
+        except (Exception, KeyboardInterrupt) as exc:
+            print(json.dumps({"kind": "independent-arm64-evidence-audit", "status": "failed", "read_only": True,
+                              "run_id": args.audit_run, "error": f"{type(exc).__name__}: {exc}"}, sort_keys=True))
+            return 1
+        print(json.dumps(audit, sort_keys=True))
+        return 0
+    return execute_one(args.root)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

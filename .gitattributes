@@ -61,3 +61,15 @@ presentation/modules/module-04/data/*.csv whitespace=cr-at-eol
 
 # Keep compiled presentation source inventories and registered output hashes exact.
 presentation/compilations/** -text
+
+# Preserve exact English delivery bytes and raw result line endings.
+/v1.0/** -text
+/v1.0/results/** -text -whitespace
+/v1.0/report/source/fonts/** -text -whitespace
+/os-project-v1.0.zip binary
+/os-project-v1.0.sha256 -text
+/packages/asan-reproduction-source-v0.3.* -text
+/packages/reproduction-v0.3/** -text
+/report/** -text
+/presentation/output/** -text
+/presentation/exports/pdf-v0.5/** -text

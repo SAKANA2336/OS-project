@@ -1,31 +1,23 @@
-# English report draft and PDF
+# Integrated English report v0.4
 
-The updated report v0.2 integrates the original ARM64 main/extension results, supplementary sensitivity and diagnostic evidence, and the user-confirmed contribution allocation. It remains an unfrozen draft pending final group review. The [English PDF](output/pdf/asan-replication-report-v0.2.pdf) contains the complete current [Markdown source](report.md), with selectable text, linked references, section bookmarks and page numbers.
+The current [English PDF](output/pdf/asan-replication-report-v0.4.pdf) and [editable Markdown source](report.md) integrate the original ARM64 main/exp-002 results, sensitivity analysis, MST/treeadd diagnostics, the independent 32/64/128 B time/peak-RSS experiment and the confirmed member contributions. This is the selected report edition for the [v1.0 delivery](../v1.0/README.md). It does not assert an unrecorded group review, course receipt or cross-machine replay.
 
-## Rebuild the PDF
+## Rebuild
 
-Use Python 3.10 or later, `reportlab==4.4.9` and the DejaVu fonts 2.37. Set `REPORT_FONT_DIR` to a directory containing `DejaVuSans.ttf`, `DejaVuSans-Bold.ttf`, `DejaVuSans-Oblique.ttf` and `DejaVuSansMono.ttf`. This path is a machine-specific input; it is not stored in project source. The four font files are external dependencies and are not redistributed as source files here. Their version, license and build-input hashes are recorded in [the font manifest](source/fonts-v0.2.json).
+Use Python 3.10+, ReportLab 4.4.9 and DejaVu fonts 2.37. Set REPORT_FONT_DIR to an existing directory containing DejaVuSans.ttf, DejaVuSans-Bold.ttf, DejaVuSans-Oblique.ttf and DejaVuSansMono.ttf. The four original font files are external build dependencies; their official license and exact input hashes are recorded in [the font manifest](source/fonts-v0.4.json). The PDF embeds their required subsets.
 
-From the repository root:
+From the repository root, run python3 report/build-report.py --font-dir "$REPORT_FONT_DIR". The builder reads the current Markdown directly and produces the nine-page A4 PDF above, with selectable text, linked references, section bookmarks and page numbers. It runs no experiment and makes no network request. Fixed PDF metadata makes rebuilding deterministic with the same source, font bytes and pinned ReportLab version. A build takes about one second after dependencies are available.
 
-```sh
-python3 report/build-report.py --font-dir "$REPORT_FONT_DIR"
-```
+## Validate
 
-The builder reads `report/report.md` directly and writes `report/output/pdf/asan-replication-report-v0.2.pdf`. It does not run workloads, access the network or modify experimental records. It uses fixed PDF metadata dates to make rebuilding deterministic; the report's version table gives its actual revision date. The same source, font files and pinned ReportLab version produced byte-identical PDF bytes in two builds. The output is a 7-page A4 document. A build normally takes less than one second after dependencies are available.
+Use pypdf 6.21.4 and run python3 report/validate-report.py. The validator checks every source heading, paragraph and table cell against extracted PDF text, 144 displayed source-bound supplementary/resource values, nine pages, numbered footers, embedded fonts, English current content and the exact source snapshot/archive hash. It prints a JSON receipt and writes no file unless --output is supplied. The accepted [validation record](validation/report-v0.4-validation.json) additionally records full-page visual review and the deterministic rebuild comparison.
 
-## Validate content and evidence bindings
+The [evidence index](source/evidence-index-v0.4.json) holds original local source bindings. With a complete original-evidence directory, add --evidence-root PATH to verify all ten original byte hashes. This optional mode is not a validator for translated delivery counterparts. English-derived files have new hashes and are validated by the reproduction package's own lineage, numeric-reanalysis and member-hash checks. A regenerated public inventory is not an original run seal.
 
-Use `pypdf==6.21.4` and run:
+## Evidence and version boundary
 
-```sh
-python3 report/validate-report.py
-```
+The current [reproduction guide](../docs/reproduction-package.md) describes the v0.3 English-derived archive, fresh supported collection and seven offline reanalyses. Its transformed public evidence and original local sealed records have distinct scopes; reported observations and sample identities remain unchanged. The report index labels original hashes explicitly rather than claiming those original files are enclosed in the all-English archive.
 
-This checks every source paragraph, heading and table cell against extracted PDF text, displayed supplementary values, seven pages, embedded DejaVu fonts, the exact restoration snapshot and the report SHA-256 in the version archive. It prints a JSON receipt and writes no file by default. The [accepted validation record](validation/report-v0.2-validation.json) adds the final full-page visual review and deterministic rebuild result. The numerical source bindings are in [the report evidence index](source/evidence-index-v0.2.json).
+The [version archive](VERSION_ARCHIVE.md) retains the sequential report history. Current source recovery is [v0.4](versions/report-v0.4.md.snapshot). The paused v0.3 preparation and old local v0.0 recovery are historical material, not competing current PDF deliverables. The original report draft remains credited to Chen Zhuokang. The current integration, updated reproduction package and exp-003 responsibility are credited to Zhang Hanyang as confirmed by the user.
 
-For an original or extracted evidence directory containing all six source entries listed in that index, add `--evidence-root PATH` to verify their complete byte hashes. Supplementary results live inside the [focused diagnostic source/evidence package](../docs/supplementary-diagnostics.md); they are not assumed to exist in the release root. The formal CSVs remain independently checkable with `python3 scripts/verify-arm64-formal-results.py`.
-
-## Revision and acceptance boundary
-
-The [append-only archive](VERSION_ARCHIVE.md) records v0.0, v0.1 and v0.2. Exact v0.1 and v0.2 Markdown recovery copies are under `versions/`. This document update changes no frozen plan, run, observation or verdict. The old source report and independent member contributions remain recoverable in Git history. Final course submission, group review, timed presentation rehearsal, cross-machine validation and the final release tag remain separate tasks.
+This reporting revision changes no scientific method, original observation, raw archive or claim verdict, and requires no experimental rerun. Administrative receipt, independent cross-machine replay, human review, presentation rehearsal, course submission and final tag authorization retain their actual evidence-dependent status.

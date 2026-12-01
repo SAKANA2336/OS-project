@@ -1,22 +1,11 @@
-# Project handoff
+# Handoff
 
-Last verified on 2026-11-29 (Asia/Shanghai).
+Verified integration:2026-12-02(UTC+08:00). [Completev1.0delivery](../v1.0/README.md) and[root download](../os-project-v1.0.zip) are the current entry points. Reportv0.4,currentgroup6v0.5PPTX/PDF and English-derived reproductionv0.3are integrated. The package passed250offline tests,seven raw-data reanalyses and strict English/member-hash checks. No new samples were collected;all experimental budgets remain closed.
 
-Read the [project status](PROJECT_STATE.md), [protocol index v0.18](PROTOCOL.md), [decisions](DECISIONS.md), and [workspace rules](../AGENTS.md). Develop in the independent remote-free work repository. Use the release repository only for authorized publication, preserving actual authors and existing edits.
+The new data representation retains original English observations and supplies translated metadata with source/derivative hash mappings. It does not claim complete original seals after translation. Original full archives remain unchanged in local controlled storage and are not embedded in the English deliverable. D-041 records user selection and publication scope.
 
-## Available evidence and materials
+Confirmed contributions retain all four members. Zhang Hanyang owns exp-003,current reproduction maintenance and final report integration. Chen Zhuokang's original drafting credit and other members' distinct work remain unchanged. Cross-machine human replay,actual course-registration receipt and final human submission review remain pending. Final Git tag is not created by this publication.
 
-- The [formal evidence index](arm64-formal-results.md) and `python3 -B scripts/verify-arm64-formal-results.py` reproduce the original main and heap-redzone extension summaries from six public per-batch CSVs. Full original sealed runs retain their own scope and hashes.
-- The [diagnostic source/evidence guide](supplementary-diagnostics.md) provides sensitivity, MST size and treeadd phase/runtime-control evidence, with an offline extraction and recomputation workflow. These data do not change the original main/extension results or criteria. Preserve failed attempts and post-hoc labels.
-- The [standalone reproduction package](reproduction-package.md) supports clean-main engineering replay. Its one-host validation remains separate from original formal results. Another member's cross-machine replay is pending and needs new run IDs and a bounded allowance.
-- The [presentation archive](../presentation/README.md) contains seven approved modules and both sixteen-page compilations. Its [draft delivery plan](../presentation/PLAN.md) indexes the verified course instruction and proposed timing. Rehearsal and speaker allocation are still pending.
-- The [English updated-draft report](../report/report.md) and [PDF](../report/output/pdf/asan-replication-report-v0.2.pdf) include the formal and supplementary results. The [contribution register](CONTRIBUTIONS.md) distinguishes Zhang Hanyang's confirmed ARM64/diagnostic/extension/presentation work from other members' earlier contributions.
+The canonical Git history records the content publication;older milestone details remain in prior commits and experimental records. No force push,squash or author rewriting is permitted.
 
-## Remaining delivery work
-
-1. Complete team review of the updated draft report, contribution and AI-use statements; confirm the final English PDF for course submission.
-2. Select and rehearse the five-minute English talk and two-minute Q&A, distribute speaking roles among all four members, and pre-test any demo/media and classroom display backup. The unabridged sixteen-page collection is not timing acceptance.
-3. Obtain the actual course-registration receipt. Recover the missing original trial-level C-001/C-002 evidence if available, or retain its documented limitations. Keep RSS distinct from VmPeak.
-4. If additional measurements are needed, adopt scope/budget and use new run IDs. No sampling allowance follows from this publication. Create or push the final v1.0 tag only after final-delivery verification and explicit user authorization.
-
-The original publication lineage and the local supplementary protocol lineage are both retained in the protocol archive. Do not replace current public English records with stale local pending-state prose. Each new publication must review its exact paths and Git history.
+Future work:use current integration links;do not repeat completed sampling or imply administrative completion. Any final tag/push needs its specific authorization. Verify the independent work/release roles before edits or release operations.

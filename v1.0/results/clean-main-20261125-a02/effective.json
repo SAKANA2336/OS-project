@@ -1,0 +1,148 @@
+{
+  "archive_sha256": "d77798bbe0eb7e4b87b7b00d5f84a626c6abd91b0f674c8212788703950958dc",
+  "asan_flags": "-fsanitize=address",
+  "asan_options": "detect_leaks=0:redzone=32:max_redzone=32:quarantine_size_mb=0:thread_local_quarantine_size_kb=0:malloc_context_size=0:detect_stack_use_after_return=0:halt_on_error=1:exitcode=86",
+  "base_disk_path": ".local/asan-reproduction/sessions/clean-main-a01/base/root.raw",
+  "base_sha256": "beef3dfb6ad500321073094730d1da536b677a77440b2b1411a6695ad06a5af8",
+  "benchmarks": [
+    {
+      "args": [
+        "700000"
+      ],
+      "directory": "MultiSource/Benchmarks/Olden/bisort",
+      "name": "bisort",
+      "task": "bitonic sorting"
+    },
+    {
+      "args": [
+        "1024",
+        "1000",
+        "125"
+      ],
+      "directory": "MultiSource/Benchmarks/Olden/em3d",
+      "name": "em3d",
+      "task": "graph-based electromagnetic computation"
+    },
+    {
+      "args": [
+        "1000"
+      ],
+      "directory": "MultiSource/Benchmarks/Olden/mst",
+      "name": "mst",
+      "task": "minimum spanning tree"
+    },
+    {
+      "args": [
+        "10"
+      ],
+      "directory": "MultiSource/Benchmarks/Olden/perimeter",
+      "name": "perimeter",
+      "task": "quadtree perimeter computation"
+    },
+    {
+      "args": [
+        "22"
+      ],
+      "directory": "MultiSource/Benchmarks/Olden/treeadd",
+      "name": "treeadd",
+      "task": "binary tree traversal"
+    },
+    {
+      "args": [
+        "1024000"
+      ],
+      "directory": "MultiSource/Benchmarks/Olden/tsp",
+      "name": "tsp",
+      "task": "travelling salesperson heuristic"
+    }
+  ],
+  "build_timeout_seconds": 120,
+  "c_flags": "-O2 -g -fno-omit-frame-pointer -std=gnu89",
+  "campaign_budget_seconds": 3600,
+  "campaign_id": "clean-main-20261125-a02",
+  "cc": "clang-18",
+  "collection_role": "independent_reproduction",
+  "command_timeout_seconds": 60,
+  "configure_timeout_seconds": 60,
+  "cxx": "clang++-18",
+  "cxx_flags": "-O2 -g -fno-omit-frame-pointer",
+  "execution_authorized": true,
+  "execution_profile": "systemd-vm",
+  "expected_guest": {
+    "cmake_version": "3.28.3",
+    "compiler_version": "18.1.3",
+    "kernel_release": "6.8.0-147-generic",
+    "ninja_version": "1.11.1",
+    "os_version": "24.04.5 LTS",
+    "packages_sha256": "f15305a128a316e4f4e428c42a7fce024818129af61bdcd7c912887defd51c89"
+  },
+  "expected_host_power": {
+    "settings": "Battery Power:\n Sleep On Power Button 1\n lowpowermode         1\n standby              1\n ttyskeepawake        1\n hibernatemode        3\n powernap             1\n hibernatefile        /var/vm/sleepimage\n displaysleep         10\n womp                 0\n networkoversleep     0\n sleep                1\n lessbright           1\n tcpkeepalive         1\n disksleep            10\nAC Power:\n Sleep On Power Button 1\n lowpowermode         1\n standby              1\n ttyskeepawake        1\n hibernatemode        3\n powernap             1\n hibernatefile        /var/vm/sleepimage\n displaysleep         10\n womp                 1\n networkoversleep     0\n sleep                1\n tcpkeepalive         1\n disksleep            10\n",
+    "source": "Now drawing from 'AC Power'"
+  },
+  "experiment_id": "exp-001",
+  "formal_guest_sha256": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a",
+  "frozen": true,
+  "frozen_at": "2026-11-24T18:12:58.259498+00:00",
+  "initrd_path": ".local/asan-reproduction/sessions/clean-main-a01/assets/boot/noble-server-cloudimg-arm64-initrd-generic",
+  "initrd_sha256": "86e1b682fc0655e7b6d455c44f8ea2d7f0d35a8ff097e292da6ee46a206041fd",
+  "kernel_path": ".local/asan-reproduction/sessions/clean-main-a01/base/Image",
+  "kernel_sha256": "ce78832564a2705c98d474fe487f11dbd6823eb0c5f5c162ebf1e760089b504f",
+  "kind": "formal-olden-arm64",
+  "launcher_path": ".local/asan-reproduction/sessions/clean-main-a01/run-arm64-vm",
+  "launcher_sha256": "9fa02b1bcf0406510a7ea3f4071daedfece77628b524082be457f2a2882f9641",
+  "limits": {
+    "build_jobs": 2,
+    "cpus": 2,
+    "memory": "2g",
+    "pids": 128,
+    "tmpfs": "768m"
+  },
+  "lock_sha256": "169b5f76f4cd73bd0d9ad0c25d3f636e9dc316d0bd9369d3cf4631e2ba0a56f0",
+  "minimum_interpretable_seconds": 0.05,
+  "operator_request": {
+    "historical_approval_reused": false,
+    "record_kind": "explicit_cli_request",
+    "run_budget_seconds": 3600
+  },
+  "overall_timeout_seconds": 240,
+  "pilot_runner_sha256": "203f54943b80568eaa6aa136d22fd62b11a0f57c7b5d72b1bce09df8d6cc28d6",
+  "plan_path": "experiments/reproduction-001/PLAN.md",
+  "plan_sha256": "e5bcecd56d64ef756b5c47b7d348dcc8a9bdcf134c32f4dff2ddfa6190c03626",
+  "plan_version": "v0.1",
+  "project_commit": "uncommitted",
+  "reference_line_endings": "normalize-crlf-to-lf-for-comparison-only",
+  "repetitions": 5,
+  "reproduction_bindings": {
+    "config/arm64-vm.entitlements.plist": "71b58d0af6a31957de993934e94ad7c9e238a435994b3ac98a607b89c7a316c6",
+    "config/asan-reproduction.json": "a1d2b634fa992bcc545ece65f46b102bca1f565cdfa2a4fffbaf2c82458d8331",
+    "experiments/reproduction-001/PLAN.md": "e5bcecd56d64ef756b5c47b7d348dcc8a9bdcf134c32f4dff2ddfa6190c03626",
+    "scripts/analyze-asan-formal.py": "f4121244ed7173c4e7a81949e0b94c12af177e686dbf5b277d2e755037729be8",
+    "scripts/asan-reproduce.py": "19d529dc6e13629039c65e6b895459c7943a2ae75da27312288e794bef50054a",
+    "scripts/fetch-arm64-ubuntu.py": "bc6617eb55512517c2b1f966843d1fb7c9f0bbf1851e01a80c6b878018290703",
+    "scripts/llvm-asan-formal.py": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a",
+    "scripts/llvm-asan.py": "203f54943b80568eaa6aa136d22fd62b11a0f57c7b5d72b1bce09df8d6cc28d6",
+    "scripts/prepare-arm64-formal-base.py": "df581dbd9d6762da08f7f2c1233520a81a037a8bf43f5ff23a21c2373d04f97d",
+    "scripts/run-arm64-formal.py": "18405952d71f842320d09111d95a6ab086cf071a44cab37b044053bf51816106",
+    "scripts/run-arm64-pilot.py": "e5a32412faab685ec031bfa214eea59145fc9359d2ed9ad0e65ccb04135ec1b4",
+    "scripts/run-arm64-vm.m": "480656d5ed6dfa1be8b302d85a61624b1f80bbb25416f17f4bff3d59f1bc5af2",
+    "workloads/llvm-suite-lock.json": "169b5f76f4cd73bd0d9ad0c25d3f636e9dc316d0bd9369d3cf4631e2ba0a56f0"
+  },
+  "run_id": "run-20261124t180158z-reproduction-001-a04",
+  "session": "clean-main-a01",
+  "source": {
+    "commit": "72a946a42cbce06afef68b2326ff6c3869d09799",
+    "sparse_directories": [
+      "cmake",
+      "tools",
+      "litsupport",
+      "MultiSource/Benchmarks/Olden"
+    ],
+    "tag": "llvmorg-18.1.3",
+    "url": "https://github.com/llvm/llvm-test-suite.git"
+  },
+  "source_fetch_timeout_seconds": 300,
+  "source_path": ".local/asan-reproduction/sessions/clean-main-a01/source",
+  "template_sha256": "a1d2b634fa992bcc545ece65f46b102bca1f565cdfa2a4fffbaf2c82458d8331",
+  "warmups": 1
+}

@@ -1,0 +1,73 @@
+{
+  "kind": "descriptive_interpretation",
+  "status": "complete",
+  "campaign_id": "mst-scaling-20261126t053538z",
+  "source_summary_sha256": "c2ec4711311333e0b5de6cfbf2209e6be3be004841884432ac9b82fd020d4d9f",
+  "observations": [
+    "ASan/baseline runtime ratios are above one for every size and batch under these fixed conditions.",
+    "N1500 has higher absolute baseline and ASan times than N2000 in every new batch. Elapsed time and runtime ratio are nonmonotonic in N.",
+    "N1000 baseline means remain below 0.050 seconds in all three batches. Both arms at N1500 and N2000 exceed that descriptive threshold; no short-time observation is removed.",
+    "N1500-minus-N1000 paired ratio changes are positive in all three batches. N2000-minus-N1000 changes have one positive and two negative values; the negative average is not a universal batch reduction.",
+    "Within-batch CV does not decrease for every arm/batch when N increases."
+  ],
+  "paired_ratio_changes": [
+    {
+      "size_n": 1000,
+      "batch_values": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "sample_sd": 0.0,
+      "n_vm_batches": 3
+    },
+    {
+      "size_n": 1500,
+      "batch_values": [
+        0.17051503552734482,
+        0.15344460800189164,
+        0.11634066406202748
+      ],
+      "mean": 0.14676676919708798,
+      "sample_sd": 0.027697667397142915,
+      "n_vm_batches": 3
+    },
+    {
+      "size_n": 2000,
+      "batch_values": [
+        0.0008368939366274475,
+        -0.02247968949804635,
+        -0.08399202710350129
+      ],
+      "mean": -0.0352116075549734,
+      "sample_sd": 0.043824225769137415,
+      "n_vm_batches": 3
+    }
+  ],
+  "boundaries": [
+    "Descriptive supplementary diagnostic after the original main results were known; no new claim verdict or significance test.",
+    "N changes the deterministic graph instance, including shared-vertex weights; graphs are not nested enlargements of one fixed graph.",
+    "Three batches on the same host do not isolate startup, cache, allocator or other causal mechanisms, nor establish cross-machine stability.",
+    "Readiness samples, original main/pilot/clean-entry samples and the redzone extension are not pooled with these observations.",
+    "All three N values and all valid planned measurements remain in the summary, including short-time observations."
+  ],
+  "original_main_result_unchanged": true,
+  "original_samples_pooled": false,
+  "new_claim_verdict": null,
+  "significance_test": null,
+  "cause_not_established": "N changes edge weights even among shared vertices. The data cannot isolate startup, cache, allocation, architecture or any one mechanism.",
+  "readiness_attempts": {
+    "failed_host_validation": [
+      "run-20261126t055223z-diagnostic-mst-scaling-001-a01",
+      "run-20261126t055724z-diagnostic-mst-scaling-001-a02"
+    ],
+    "passed_excluded": "run-20261126t060330z-diagnostic-mst-scaling-001-a03",
+    "failure_meaning": "New host-validator namespace/path mismatches were repaired before freezing collection; these are engineering failures, not evidence against the paper."
+  },
+  "collection_attempts": {
+    "passed": 3,
+    "failed": 0,
+    "planned_sizes_retained": 3
+  }
+}

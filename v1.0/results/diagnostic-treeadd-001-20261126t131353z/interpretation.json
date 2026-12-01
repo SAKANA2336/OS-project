@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "experiment_id": "diagnostic-treeadd-001",
+  "campaign_id": "treeadd-diagnostic-20261126t131353z",
+  "created_at": "2026-11-26T14:06:49.926252+00:00",
+  "analysis_role": "Descriptive supplementary mechanism diagnosis after original results were known. No new claim verdict or significance test.",
+  "summary_ref": "summary.json",
+  "analysis_run_id": "run-20261126t135722z-treeadd-analysis-001-a01",
+  "counts": {
+    "independent_vm_batches": 3,
+    "measured_fresh_processes": 45,
+    "excluded_warmups": 9,
+    "inspection_small_checks_excluded": 6,
+    "failed_vm_attempts": 0
+  },
+  "work_inspection": {
+    "review_ref": "../../experiments/diagnostic-treeadd-001/work-equivalence-review-v0.0.json",
+    "configured_source_iterations": 100,
+    "executed_top_level_traversals_each_arm": 1,
+    "construction_nodes": 4194303,
+    "conclusion": "Both original and phase variants execute the same one full traversal in all three arms. An unequal retained100-versus1 traversal count does not explain this diagnostic difference."
+  },
+  "supported_findings": [
+    {
+      "id": "finding-001",
+      "conclusion": "The observed full-ASan increase is concentrated in construction, rather than traversal.",
+      "evidence": {
+        "whole_process_added_seconds": {
+          "batch_values": [
+            0.5008600000000001,
+            0.48936,
+            0.49306000000000005
+          ],
+          "mean": 0.49442666666666674,
+          "sample_sd": 0.00587054795852429,
+          "n_vm_batches": 3
+        },
+        "construction_added_seconds": {
+          "batch_values": [
+            0.4914924084,
+            0.47936100859999997,
+            0.4837395588000001
+          ],
+          "mean": 0.4848643252666667,
+          "sample_sd": 0.006143414358503226,
+          "n_vm_batches": 3
+        },
+        "traversal_added_seconds": {
+          "batch_values": [
+            0.0015296083999999967,
+            0.001907575000000005,
+            0.001624816400000003
+          ],
+          "mean": 0.0016873332666666682,
+          "sample_sd": 0.00019658574882797276,
+          "n_vm_batches": 3
+        }
+      },
+      "mechanistic_context": "Construction retains4194303 separate malloc(24) calls and per-node initialization; traversal reads the existing tree without allocations. This identifies the phase, without isolating a single allocator/cache/shadow submechanism."
+    },
+    {
+      "id": "finding-002",
+      "conclusion": "Linking the ASan runtime while reusing identical unsanitized benchmark objects already produces most of the observed whole-process increase.",
+      "evidence": {
+        "runtime_vs_baseline": {
+          "contrast": "runtime_vs_baseline",
+          "numerator_arm": "runtime",
+          "denominator_arm": "baseline",
+          "stage": "real_seconds",
+          "ratio": {
+            "batch_values": [
+              4.741041347626341,
+              4.677906621910284,
+              4.695519192537086
+            ],
+            "mean": 4.704822387357904,
+            "sample_sd": 0.03257929516143653,
+            "n_vm_batches": 3
+          },
+          "additional_seconds": {
+            "batch_values": [
+              0.48858000000000007,
+              0.4821000000000001,
+              0.48330000000000006
+            ],
+            "mean": 0.4846600000000001,
+            "sample_sd": 0.003447433828226435,
+            "n_vm_batches": 3
+          },
+          "relative_increase_percent": {
+            "batch_values": [
+              374.1041347626341,
+              367.79066219102845,
+              369.5519192537086
+            ],
+            "mean": 370.48223873579036,
+            "sample_sd": 3.257929516143631,
+            "n_vm_batches": 3
+          }
+        },
+        "asan_vs_runtime": {
+          "contrast": "asan_vs_runtime",
+          "numerator_arm": "asan",
+          "denominator_arm": "runtime",
+          "stage": "real_seconds",
+          "ratio": {
+            "batch_values": [
+              1.019832681934171,
+              1.0118399165008642,
+              1.0158936946326211
+            ],
+            "mean": 1.015855431022552,
+            "sample_sd": 0.003996520098267666,
+            "n_vm_batches": 3
+          },
+          "additional_seconds": {
+            "batch_values": [
+              0.012279999999999958,
+              0.007259999999999933,
+              0.009759999999999991
+            ],
+            "mean": 0.009766666666666627,
+            "sample_sd": 0.0025100066400974706,
+            "n_vm_batches": 3
+          },
+          "relative_increase_percent": {
+            "batch_values": [
+              1.9832681934170981,
+              1.1839916500864245,
+              1.5893694632621136
+            ],
+            "mean": 1.585543102255212,
+            "sample_sd": 0.3996520098267666,
+            "n_vm_batches": 3
+          }
+        }
+      },
+      "mechanistic_context": "B-A is the combined effect of linking/runtime/interceptors/allocation/layout under unsanitized objects. Full instrumentation is not required to observe the large increase in this controlled comparison."
+    },
+    {
+      "id": "finding-003",
+      "conclusion": "Full ASan adds a smaller further increase over the runtime-linked control in every batch.",
+      "evidence": {
+        "whole_process": {
+          "contrast": "asan_vs_runtime",
+          "numerator_arm": "asan",
+          "denominator_arm": "runtime",
+          "stage": "real_seconds",
+          "ratio": {
+            "batch_values": [
+              1.019832681934171,
+              1.0118399165008642,
+              1.0158936946326211
+            ],
+            "mean": 1.015855431022552,
+            "sample_sd": 0.003996520098267666,
+            "n_vm_batches": 3
+          },
+          "additional_seconds": {
+            "batch_values": [
+              0.012279999999999958,
+              0.007259999999999933,
+              0.009759999999999991
+            ],
+            "mean": 0.009766666666666627,
+            "sample_sd": 0.0025100066400974706,
+            "n_vm_batches": 3
+          },
+          "relative_increase_percent": {
+            "batch_values": [
+              1.9832681934170981,
+              1.1839916500864245,
+              1.5893694632621136
+            ],
+            "mean": 1.585543102255212,
+            "sample_sd": 0.3996520098267666,
+            "n_vm_batches": 3
+          }
+        },
+        "construction": {
+          "contrast": "asan_vs_runtime",
+          "numerator_arm": "asan",
+          "denominator_arm": "runtime",
+          "stage": "build_seconds",
+          "ratio": {
+            "batch_values": [
+              1.0199589941684586,
+              1.0116536798250861,
+              1.0160334623432992
+            ],
+            "mean": 1.0158820454456146,
+            "sample_sd": 0.004154727053999497,
+            "n_vm_batches": 3
+          },
+          "additional_seconds": {
+            "batch_values": [
+              0.011733316200000066,
+              0.006772483400000029,
+              0.00934155840000006
+            ],
+            "mean": 0.009282452666666718,
+            "sample_sd": 0.0024809445042510937,
+            "n_vm_batches": 3
+          },
+          "relative_increase_percent": {
+            "batch_values": [
+              1.9958994168458588,
+              1.1653679825086138,
+              1.6033462343299165
+            ],
+            "mean": 1.588204544561463,
+            "sample_sd": 0.41547270539994974,
+            "n_vm_batches": 3
+          }
+        },
+        "traversal": {
+          "contrast": "asan_vs_runtime",
+          "numerator_arm": "asan",
+          "denominator_arm": "runtime",
+          "stage": "traverse_seconds",
+          "ratio": {
+            "batch_values": [
+              1.0278740262269488,
+              1.0315738462118422,
+              1.030828337756759
+            ],
+            "mean": 1.0300920700651834,
+            "sample_sd": 0.001956715248930691,
+            "n_vm_batches": 3
+          },
+          "additional_seconds": {
+            "batch_values": [
+              0.0004988251999999971,
+              0.0005728914000000009,
+              0.0005520248000000019
+            ],
+            "mean": 0.0005412471333333333,
+            "sample_sd": 3.819121718004684e-05,
+            "n_vm_batches": 3
+          },
+          "relative_increase_percent": {
+            "batch_values": [
+              2.787402622694879,
+              3.1573846211842227,
+              3.0828337756759083
+            ],
+            "mean": 3.0092070065183365,
+            "sample_sd": 0.19567152489306908,
+            "n_vm_batches": 3
+          }
+        }
+      },
+      "mechanistic_context": "C-B includes instrumentation and resulting optimization/layout interactions; it is not a universal or isolated pure checking cost."
+    }
+  ],
+  "inference_boundaries": [
+    "These are the current source/compiler/platform and phase-timed new batches; original main ratio and verdict remain unchanged, and samples are not pooled.",
+    "No isolated attribution to allocator internals, cache misses, shadow-memory operation counts or hardware/compiler differences is established.",
+    "The external minus phase times is an unattributed residual; do not call it startup time.",
+    "Work equivalence proves preserved effective tree work, not zero perturbation from the added clocks/output/stack layout."
+  ],
+  "statistics": "Five measured processes per arm/batch; ratios and deltas calculated within each matched VM batch; arithmetic mean and sample SD across three batches, n=3.",
+  "units": "Machine data seconds; display milliseconds only after multiplying means and SDs by1000.",
+  "recompute_command": "python3 -B scripts/analyze-treeadd-diagnostic.py --root . --campaign-id treeadd-diagnostic-20261126t131353z --output /tmp/treeadd-recomputed runs/run-20261126t135040z-diagnostic-treeadd-001-a02 runs/run-20261126t135248z-diagnostic-treeadd-001-a03 runs/run-20261126t135448z-diagnostic-treeadd-001-a04",
+  "original_artifact_policy": "No chart/speaker-note/presentation archive or Git operation in this campaign."
+}

@@ -1,0 +1,70 @@
+{
+  "scope": "Current report delivery allowlist only; historical recovery files are excluded.",
+  "report_version": "v0.4",
+  "files": [
+    {
+      "path": "report/report.md",
+      "bytes": 29124,
+      "sha256": "470401a4f8b28668cf6ef67d6cdd8810cc5b22f1ef53acf35b2378b0c064b752"
+    },
+    {
+      "path": "report/README.md",
+      "bytes": 3751,
+      "sha256": "b7383cc1a3a635e0da3709a045c1bf18bfbb6c95e656bc795da0b7e193daa7a4",
+      "original_sha256": "9e3d3ec3bf8f34cdb78b15bf106a7eff59c1408740187dcff6e57ce0252df7a9",
+      "transformation": "Relocate integration navigation link;report source/PDF unchanged"
+    },
+    {
+      "path": "report/VERSION_ARCHIVE.md",
+      "bytes": 9291,
+      "sha256": "71ec7df60eb648115c19cc51ea5042b838af5098065688e18da138a167cd3430"
+    },
+    {
+      "path": "report/build-report.py",
+      "bytes": 10196,
+      "sha256": "01ffc4373bd4f171a1c39c1956665d0af91721e801f072f4142f2f16d15e89db"
+    },
+    {
+      "path": "report/validate-report.py",
+      "bytes": 6306,
+      "sha256": "80a0971375aca8fdba50dcd3c7d42acf487872c38be564da0b95849b7d60ee58"
+    },
+    {
+      "path": "report/output/pdf/asan-replication-report-v0.4.pdf",
+      "bytes": 127589,
+      "sha256": "fbcf82ed5eff5fbed6a2e1d658c87a85938f0a590cb8ffda4c66e34a7624f2ec"
+    },
+    {
+      "path": "report/source/evidence-index-v0.4.json",
+      "bytes": 88675,
+      "sha256": "f64d1bb3ab31eb789e29840d3c88f7ed33ccbb4399ea934aa82f0f0076e18605"
+    },
+    {
+      "path": "report/source/fonts-v0.4.json",
+      "bytes": 20041,
+      "sha256": "f4a12804254f0187aec106fa90de38c04038f39f2e7c27c200a5a0d8404f277b"
+    },
+    {
+      "path": "report/source/import-v0.2-receipt.json",
+      "bytes": 1645,
+      "sha256": "46c879319ac9a6b35aefbe5b8f4952b051e97fcc44d58b3d1189d576dbf29b2b"
+    },
+    {
+      "path": "report/validation/report-v0.4-validation.json",
+      "bytes": 3672,
+      "sha256": "4bf1786b9afbe20a73ab03535c212053ddfb48e477e8e47a0599a33627d9e4aa"
+    },
+    {
+      "path": "report/versions/report-v0.4.md.snapshot",
+      "bytes": 29124,
+      "sha256": "470401a4f8b28668cf6ef67d6cdd8810cc5b22f1ef53acf35b2378b0c064b752"
+    }
+  ],
+  "excluded_recovery_files": [
+    "versions/report-v0.0-local-recovery.md.snapshot",
+    "versions/report-v0.3.md.snapshot",
+    "source/evidence-index-v0.3.json",
+    "source/fonts-v0.3.json"
+  ],
+  "source_commit": "36eb42b0c58726b7fdc313d8f557785f6d909ab7"
+}

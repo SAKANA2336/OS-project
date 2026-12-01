@@ -1,0 +1,241 @@
+{
+  "analysis_kind": "mst-scaling-descriptive-analysis",
+  "exact_version": "v0.0",
+  "status": "complete_descriptive_analysis",
+  "experiment_id": "diagnostic-mst-scaling-001",
+  "campaign_id": "mst-scaling-20261126t053538z",
+  "source_run_ids": [
+    "run-20261126t060655z-diagnostic-mst-scaling-001-a04",
+    "run-20261126t060856z-diagnostic-mst-scaling-001-a05",
+    "run-20261126t061103z-diagnostic-mst-scaling-001-a06"
+  ],
+  "n_vm_batches": 3,
+  "counts": {
+    "warmups_excluded": 18,
+    "timed_executions": 90,
+    "formal_records": 108,
+    "sizes": 3,
+    "arms": 2
+  },
+  "statistical_unit": "independent new VM batch; n=3 for every across-batch mean/sample SD",
+  "ratio_definition": "Within batch and N: mean(5 ASan wall times)/mean(5 baseline wall times); summarize the three batch ratios without pooling timings",
+  "paired_change_definition": "For each new batch: R[b,N]-R[b,1000]; then mean and sample SD of the three paired changes",
+  "within_batch_cv_definition": "Sample SD of five timings divided by their mean; reported separately from across-batch SD",
+  "minimum_interpretable_seconds": 0.05,
+  "sizes": [
+    {
+      "size_n": 1000,
+      "n_vm_batches": 3,
+      "baseline_mean_seconds": {
+        "batch_values": [
+          0.03336,
+          0.03236,
+          0.03236
+        ],
+        "mean": 0.03269333333333333,
+        "sample_sd": 0.0005773502691896263,
+        "n_vm_batches": 3
+      },
+      "asan_mean_seconds": {
+        "batch_values": [
+          0.0591,
+          0.058120000000000005,
+          0.059160000000000004
+        ],
+        "mean": 0.058793333333333336,
+        "sample_sd": 0.0005838949677239319,
+        "n_vm_batches": 3
+      },
+      "runtime_ratio": {
+        "batch_values": [
+          1.7715827338129495,
+          1.796044499381953,
+          1.8281829419035849
+        ],
+        "mean": 1.798603391699496,
+        "sample_sd": 0.0283867369804173,
+        "n_vm_batches": 3
+      },
+      "additional_seconds": {
+        "batch_values": [
+          0.02574,
+          0.025760000000000005,
+          0.026800000000000004
+        ],
+        "mean": 0.0261,
+        "sample_sd": 0.0006063002556489661,
+        "n_vm_batches": 3
+      },
+      "paired_ratio_change_from_n1000": {
+        "batch_values": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "n_vm_batches": 3
+      },
+      "fractional_additional_runtime_percent": {
+        "batch_values": [
+          77.15827338129495,
+          79.60444993819532,
+          82.81829419035849
+        ],
+        "mean": 79.86033916994958,
+        "sample_sd": 2.83867369804173,
+        "n_vm_batches": 3
+      },
+      "short_run_batch_flags": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "size_n": 1500,
+      "n_vm_batches": 3,
+      "baseline_mean_seconds": {
+        "batch_values": [
+          0.21070000000000003,
+          0.20747999999999997,
+          0.21054
+        ],
+        "mean": 0.2095733333333333,
+        "sample_sd": 0.0018146441340751718,
+        "n_vm_batches": 3
+      },
+      "asan_mean_seconds": {
+        "batch_values": [
+          0.40920000000000006,
+          0.40448000000000006,
+          0.40940000000000004
+        ],
+        "mean": 0.4076933333333334,
+        "sample_sd": 0.002784624451040625,
+        "n_vm_batches": 3
+      },
+      "runtime_ratio": {
+        "batch_values": [
+          1.9420977693402943,
+          1.9494891073838447,
+          1.9445236059656124
+        ],
+        "mean": 1.9453701608965837,
+        "sample_sd": 0.0037676864196576863,
+        "n_vm_batches": 3
+      },
+      "additional_seconds": {
+        "batch_values": [
+          0.19850000000000004,
+          0.1970000000000001,
+          0.19886000000000004
+        ],
+        "mean": 0.19812000000000007,
+        "sample_sd": 0.000986508996411051,
+        "n_vm_batches": 3
+      },
+      "paired_ratio_change_from_n1000": {
+        "batch_values": [
+          0.17051503552734482,
+          0.15344460800189164,
+          0.11634066406202748
+        ],
+        "mean": 0.14676676919708798,
+        "sample_sd": 0.027697667397142915,
+        "n_vm_batches": 3
+      },
+      "fractional_additional_runtime_percent": {
+        "batch_values": [
+          94.20977693402943,
+          94.94891073838447,
+          94.45236059656123
+        ],
+        "mean": 94.53701608965838,
+        "sample_sd": 0.37676864196576565,
+        "n_vm_batches": 3
+      },
+      "short_run_batch_flags": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "size_n": 2000,
+      "n_vm_batches": 3,
+      "baseline_mean_seconds": {
+        "batch_values": [
+          0.18912,
+          0.18778,
+          0.19108
+        ],
+        "mean": 0.18932666666666667,
+        "sample_sd": 0.001659678683761808,
+        "n_vm_batches": 3
+      },
+      "asan_mean_seconds": {
+        "batch_values": [
+          0.3352,
+          0.33304,
+          0.33327999999999997
+        ],
+        "mean": 0.33383999999999997,
+        "sample_sd": 0.0011838918869559055,
+        "n_vm_batches": 3
+      },
+      "runtime_ratio": {
+        "batch_values": [
+          1.772419627749577,
+          1.7735648098839067,
+          1.7441909148000836
+        ],
+        "mean": 1.7633917841445224,
+        "sample_sd": 0.01663829613322396,
+        "n_vm_batches": 3
+      },
+      "additional_seconds": {
+        "batch_values": [
+          0.14608,
+          0.14526,
+          0.14219999999999997
+        ],
+        "mean": 0.1445133333333333,
+        "sample_sd": 0.0020449286866131527,
+        "n_vm_batches": 3
+      },
+      "paired_ratio_change_from_n1000": {
+        "batch_values": [
+          0.0008368939366274475,
+          -0.02247968949804635,
+          -0.08399202710350129
+        ],
+        "mean": -0.0352116075549734,
+        "sample_sd": 0.043824225769137415,
+        "n_vm_batches": 3
+      },
+      "fractional_additional_runtime_percent": {
+        "batch_values": [
+          77.2419627749577,
+          77.35648098839067,
+          74.41909148000836
+        ],
+        "mean": 76.33917841445225,
+        "sample_sd": 1.6638296133223947,
+        "n_vm_batches": 3
+      },
+      "short_run_batch_flags": [
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "limitations": [
+    "Descriptive supplementary diagnostic after the original main results were known; no new claim verdict or significance test.",
+    "N changes the deterministic graph instance, including shared-vertex weights; graphs are not nested enlargements of one fixed graph.",
+    "Three batches on the same host do not isolate startup, cache, allocator or other causal mechanisms, nor establish cross-machine stability.",
+    "Readiness samples, original main/pilot/clean-entry samples and the redzone extension are not pooled with these observations.",
+    "All three N values and all valid planned measurements remain in the summary, including short-time observations."
+  ]
+}

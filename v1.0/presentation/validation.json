@@ -1,0 +1,376 @@
+{
+  "status": "passed",
+  "source": "presentation/output/pptx/group6.pptx",
+  "source_sha256": "dfc217a22eb685cf01c222c7165f6762f90ed88446501c0d102501361cddfe08",
+  "pdf_sha256": "9cc97c3d781717542c2edbca8e1450bd96c61891a4c5aaabbf119c56be64d563",
+  "pdf_bytes": 7274650,
+  "page_count": 18,
+  "page_size_points": [
+    960,
+    540
+  ],
+  "resolution_dpi": 240,
+  "image_encoding": {
+    "codec": "JPEG",
+    "quality": 92,
+    "subsampling": 0,
+    "optimize": true,
+    "resize": false,
+    "crop": false
+  },
+  "all_18_embedded_images_match_their_encoded_pages": true,
+  "format": "Image-based PDF derived from the exact v0.5 PPTX render. Text is not selectable. JPEG compression is lossy; the full resolution and page frame are preserved.",
+  "pages": [
+    {
+      "page": 1,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "1e9598570254694b8ee02e1f6204d69d02c86ec04277f5c3bce05c870efb0536",
+      "jpeg_sha256": "f63ee8007d0b7ad38a7aa63d7636640f68de98b1fc23a69de7ae1df53a0cb3b1",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.05937204861111111,
+      "poppler_render_sha256": "7a0922c91e2b5698ecc5939f119ab4df2efb26247f59940b9c0232a939679769",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.05106354166666666
+    },
+    {
+      "page": 2,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "bbeb896f86625a835cdca9681dd610198bc7dfcb66d49a9374375218c9528cc4",
+      "jpeg_sha256": "acbd8f2473528bfd37b150a4c97c0f86514911aea2989ce753ef2fc14526f180",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.09680781249999999,
+      "poppler_render_sha256": "953c10bb9da2fd996d7983212cacc95ff8167bb159b7d40333161e3c6c9ddb63",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.08330243055555556
+    },
+    {
+      "page": 3,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "291fece6bc89f5cc3a8c56c19e0e1e71cce735a3fca464dd3ad9e8fa18bfaee7",
+      "jpeg_sha256": "855b23be02ab7b7a358f9a2323a283e152ab5048b9547965e9c9ca9d2382fd83",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.15263350694444444,
+      "poppler_render_sha256": "243c087c8e0d963f5ee5ba22fd2b57afdf14fa01611bfff6ca79575b04e8b778",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.1358828125
+    },
+    {
+      "page": 4,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "c7da8ca7ca030c0dcb9ca9dff7bf950db5006a8a1c2628aa7d34315eb777f75f",
+      "jpeg_sha256": "a55dd9487c2a416868c74bcb150436ebdd943b0432bc43f365d33ede17c2ba6d",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.14975833333333333,
+      "poppler_render_sha256": "0db7da43712ad6c6068976457171676ed21621d0fd2df0aaa0c00fe856e9d591",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.13360694444444443
+    },
+    {
+      "page": 5,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "57ddb17f9bfec8fb99fd26582de5f7146ab8ce36a3b88f6ade2b792c1293606f",
+      "jpeg_sha256": "ea8cf1bf14a0a6e2e23aed94032ac3e252775e4d7c6392b24232591796d6e75a",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.18523819444444445,
+      "poppler_render_sha256": "cc2ef8ce931838eb4799d0df2c68792f0100ca7b11ccfa51647725e8198bb645",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.16936302083333332
+    },
+    {
+      "page": 6,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "dfdd43ed227a276daf2d0133b423b4c4c2f012ef923650b69fcde5211aa9dbcd",
+      "jpeg_sha256": "8df676704c41ebf26031f6a8d05c256b102ada1e59cdf75734971e3e51d19765",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.21574982638888887,
+      "poppler_render_sha256": "5207eb743e86cc2451685e9d00cb9885dcfd7c40b1942a43453e12dffc5ef02b",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.1718333912037037
+    },
+    {
+      "page": 7,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "6ffb76b4bd6e89184caf44009bc9bbbbfa9123d881c1be2a8c34f21e28e69519",
+      "jpeg_sha256": "2884e038e87eb8420979a0e45d5fa7ea748ea10f32733c20126d9836cba1fa6a",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.32907297453703704,
+      "poppler_render_sha256": "b1c09967ef078efc143c99c0771bb5ffeba040bdac92556929b5c3f1a5bf71fe",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.25210028935185186
+    },
+    {
+      "page": 8,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "d787d731cda7f03b4f632a4e64be8428545af74a0fff8ab72bb2a52df6415321",
+      "jpeg_sha256": "52563a252c4086114a9dd90d94da0c90e33f99e35d629e447e8d033bbfc0d9e2",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.3071185763888889,
+      "poppler_render_sha256": "d281d1cafd08d075cf191782b7ac9eac6e18b2f31aa7bef7cf7adfb9c2e40add",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.240809375
+    },
+    {
+      "page": 9,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "ca19e6b5fc9d45176a78ebe12b45829766007bc086cf7facb6d6398f744bf5f2",
+      "jpeg_sha256": "c1c089e9b8e19abf7a358589a884975a394665aaa8739706d112437213fadec2",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.357528125,
+      "poppler_render_sha256": "f37c3cfb1e6ed6f037adf45b865596c07834812bd71f5af41bdb97c3675435f6",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.2869493055555556
+    },
+    {
+      "page": 10,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "527c2a66ecfd0f203c498a7c7a08ef569b491019dda49a1f667331bedeb5c2a5",
+      "jpeg_sha256": "540ad8f71f7fcfb8e84190c4b4cf697bed9166a17d2a5903e0f1de9b8e19f0ab",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.3187082175925926,
+      "poppler_render_sha256": "bda07ffb0123525f22affde2e5b44d99ef45743514645b62d0e33b972476fa89",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.2399141782407407
+    },
+    {
+      "page": 11,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "3142c02b1792d48968daac62b2d052529ff714e39f87ef1b78000e0e038031a2",
+      "jpeg_sha256": "bbc11e3fe2a005ef34bd1f372a3a4dae9a6902daa0684ec6eeda6d423061ccf1",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.11285121527777779,
+      "poppler_render_sha256": "0b708bd3e84fc94bbfe269257ebf8d13e7a7902f466e6610ba94b534db3d1e31",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.11063315972222222
+    },
+    {
+      "page": 12,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "0e896f4337e9e507869ea2a5cf611be3f685c8e54243182d2eaa9d5b0a9a67da",
+      "jpeg_sha256": "d236022a270dd9c7cc0877627ab5aa3926cfca08e2eab8abc5aad052bbe45cc9",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.08033940972222223,
+      "poppler_render_sha256": "d747d2e9bc2afac92f5eccaa20a7934551e6b04657b10346a5e415ffaf8867f1",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.0762125
+    },
+    {
+      "page": 13,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "e9c996e923adad5bf213b250231c78c5aac76eb5f8f3a54eba382526527cb9ef",
+      "jpeg_sha256": "b2326543c986c744330aac266dde9a95a1888b7be547989defbdf681efa60901",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.15057552083333334,
+      "poppler_render_sha256": "8ad88457fc6a1b7e475f26dc53c82efa2c45a4b6ca2412a221b368bf93e06a6e",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.149453125
+    },
+    {
+      "page": 14,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "21c8f1486e81add966df56a3f29829f98e4bd6596102b087e7e053149b4b3127",
+      "jpeg_sha256": "00a8402d9c2c60c6dbb22bda3187388f2c993f093c90761ed1c35b3db0d9a3fe",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.10987430555555555,
+      "poppler_render_sha256": "94ee313f5b6d5787038ac5ebfbc84c62a589c30a7bbaada09b5c2df217376c50",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.10647934027777778
+    },
+    {
+      "page": 15,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "83fcd37570cdfbd95c450996bab76a579b7a4a493d2193446adee8399dbb882c",
+      "jpeg_sha256": "3b32df3a898838c34c827a9e60cb9ea34cc276ca2745a888444a19ab8b1842ef",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.1549579861111111,
+      "poppler_render_sha256": "711ada54028ea9f99ffd6601dcfdb5d611ec9c975cef3d7350f3c3db5d348f88",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.16583958333333335
+    },
+    {
+      "page": 16,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "4dcc661292849bff6393d0ec7519d00fe5ac967e36feab0e16b976a111da8a84",
+      "jpeg_sha256": "ce793c1cabe35e41111d5f07daef39454a2438cfe42c4aa08546c4f147cfd1f6",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.10559027777777778,
+      "poppler_render_sha256": "9a462edf80614da3c84024856ad0b4a0c1d4260af669ffb7732f935b8024a881",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.11787170138888887
+    },
+    {
+      "page": 17,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "984aefbddba27e04bd64cf01a7ec7f72afc6195edc1aa839c322ab0f0e1ab35d",
+      "jpeg_sha256": "4d5ccdec769b465ae59dd787a580db2e5a971dbea864e1f485600ea0b42f643f",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.08204253472222223,
+      "poppler_render_sha256": "ca327ca8466363a98252c586e1608601733b9c90dff04d5932b512f7410f5c84",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.07332916666666667
+    },
+    {
+      "page": 18,
+      "dimensions": [
+        3200,
+        1800
+      ],
+      "source_render_sha256": "1ddfc20819472c0a2f6db3f8b17859fa134e1bda3b133baf5e627bc74e1fa35e",
+      "jpeg_sha256": "5ca0129b8347433d4fe2d6dc96f5c4db57473b59616f1293e575d64f1ffd4bb7",
+      "embedded_image_matches_encoded_page": true,
+      "jpeg_mean_absolute_channel_difference_from_source": 0.018125,
+      "poppler_render_sha256": "f2860e6e75e0680d7b92c24d63b6c7d7690bd9c1b7a3420b4d68535e7636f2a0",
+      "render_dimensions_match_lossless_reference": true,
+      "render_mean_absolute_channel_difference_from_lossless_reference": 0.015274479166666667
+    }
+  ],
+  "all_18_pdf_pages_rendered": true,
+  "pixel_identity_scope": "The PDF embeds each JPEG stream unchanged in its corresponding page. JPEG compression and PDF rendering change edge pixels; pixel identity with the original PNG is not claimed.",
+  "compact_render_review": {
+    "status": "passed",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "scope": "Each complete compact-PDF page inspected individually at 1600x900; dense page 13 also inspected at 3200x1800. English content, numbering, page frame, tables and plots match the accepted lossless reference."
+  },
+  "source_pptx_language_scan": {
+    "status": "passed",
+    "cjk_matches": []
+  },
+  "pdf_metadata": {
+    "/Author": "anonymous",
+    "/CreationDate": "D:20000101000000+00'00'",
+    "/Creator": "Project presentation PDF export",
+    "/Keywords": "",
+    "/ModDate": "D:20000101000000+00'00'",
+    "/Producer": "ReportLab PDF Library - (opensource)",
+    "/Subject": "Full-frame 240-dpi JPEG-92 derivative of the final v0.5 presentation",
+    "/Title": "AddressSanitizer - CS340 presentation",
+    "/Trapped": "/False"
+  },
+  "page_count_and_order": "18 pages in source manifest order; each encoded image matched its source page before embedding.",
+  "exact_version": "v0.1",
+  "controlled_object_id": "asan-presentation-pdf-v05",
+  "completed_date": "2026-12-02 (UTC+08:00)",
+  "visual_reference_review": "All 18 lossless-reference pages individually inspected at full render resolution before compact export.",
+  "source_unchanged": true,
+  "page_counters": [
+    "1 / 18",
+    "2 / 18",
+    "3 / 18",
+    "4 / 18",
+    "5 / 18",
+    "6 / 18",
+    "7 / 18",
+    "8 / 18",
+    "9 / 18",
+    "10 / 18",
+    "11 / 18",
+    "12 / 18",
+    "13 / 18",
+    "14 / 18",
+    "15 / 18",
+    "16 / 18",
+    "17 / 18",
+    "18 / 18"
+  ],
+  "extension_page_mapping": {
+    "15": "Redzone extension numerical results, two native source tables",
+    "16": "Redzone extension runtime and memory cost, native source chart"
+  },
+  "runtime_versions": {
+    "python": "3.12.14",
+    "pillow": "13.0.0",
+    "pypdf": "6.21.4",
+    "reportlab": "4.4.9",
+    "artifact_tool": "2.8.194",
+    "poppler": "26.11.0"
+  },
+  "source_scripts": {
+    "source/render-pages-v0.0.mjs": "566aa21302e6a5b3f081859d3722083b8eee54674d69b5c50daa9c2e352430bc",
+    "source/build-pdf-v0.0.py": "5e8a363b652c311d33dac00ff9b81c54c1a0c15d0e29e8a01b9ccb78a0cc148e",
+    "source/verify-renders-v0.0.py": "380375b0f83a50c1aa8e1bd89f199bf5f40c9552127564aef7098ca11ace0029",
+    "source/build-compact-pdf-v0.1.py": "4e06c0510e884c2759e54f1f482c0c59d60f6fba64b5c55fdf3e093ca2fe1ef5",
+    "source/verify-compact-v0.1.py": "8e67d3ef73f72af5d56d0abaa73111fb8a36bde838004a379fc21ee556c28e4e"
+  },
+  "lossless_reference": {
+    "path": "output/group6-v0.5.pdf",
+    "sha256": "16afda6745b94131b7cf15191e033326ef3ea54cbf5f9831b0c03f32aef87ce2",
+    "bytes": 20005004,
+    "validation": "lossless-validation-v0.1.json"
+  },
+  "preserved_v04_pdf": {
+    "path": "presentation/output/pdf/asan-presentation-v0.4.pdf",
+    "sha256": "ef1f5b753b9e6f63dab080e635582d543745babed62554cead6fb2d528f6e9b3"
+  },
+  "native_powerpoint_open_tested": false,
+  "scientific_data_changed": false,
+  "git_operations": false
+}

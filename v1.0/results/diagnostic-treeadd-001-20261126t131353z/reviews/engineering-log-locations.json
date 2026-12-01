@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "source_record": "engineering-history.json",
+  "archived_logical_aliases": {
+    "review-staging/host/tests-final.log": "host-tests-final.log",
+    "review-staging/independent-engineering-review-a01.json": "independent-engineering-review-a01.json"
+  },
+  "pre_vm_failure_raw_file_policy": "Original tool-call stderr was not saved into separate raw files; retrospective engineering-history explicitly declares that gap and never fabricates a raw log. All actual VM run outputs and failures remain independently recorded."
+}

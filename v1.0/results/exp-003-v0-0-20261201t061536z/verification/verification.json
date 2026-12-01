@@ -1,0 +1,32 @@
+{
+  "actual_recovery_seconds": 0.02975925,
+  "budget_seconds": 3600,
+  "campaign_id": "exp-003-v0-0-20261201t061536z",
+  "collection_debited_seconds": 655.7953935,
+  "figure_output_hashes_valid": true,
+  "figure_svg_xml_valid": true,
+  "independent_analysis_equal": true,
+  "postprocess_debit_note": "Conservative accounting allowance covering both finalization attempts, independent audits and visual QA; not an observed execution time.",
+  "postprocess_debit_seconds": 120,
+  "prior_scientific_files_unchanged": {
+    "config/asan-exp-002-v0.2.json": "e6ebe074a1b3cda4c267de845e68ba17a1ad973db3ac61d806ceaad768938bab",
+    "experiments/exp-002/PLAN.md": "a9694a652dcba283f4ce3674b532721eebc96900ace676cb6984766bef13d79d",
+    "scripts/analyze-asan-formal.py": "f4121244ed7173c4e7a81949e0b94c12af177e686dbf5b277d2e755037729be8",
+    "scripts/llvm-asan-formal.py": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a",
+    "scripts/run-arm64-formal.py": "18405952d71f842320d09111d95a6ab086cf071a44cab37b044053bf51816106",
+    "scripts/run-asan-campaign.py": "74bb8b4bec3bebeb9eeace420db1f5cbe3926d58eaa6f7f61c7cb0cfb209e52e"
+  },
+  "program_table_rows": 18,
+  "raw_rss_audited": 324,
+  "source_code_hashes_match": {
+    "scripts/analyze-redzone-resources.py": "64d2871ca63877911a371f2640fdb431c896a15c16a1e0aff13ebfbd424d12d1",
+    "scripts/llvm-asan-formal.py": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a",
+    "scripts/llvm-asan-redzone.py": "9750443f46be7b6485da687ccd00cb3f246ca1ee4faf0c1bcf1dd660e59f6a40",
+    "scripts/llvm-asan.py": "203f54943b80568eaa6aa136d22fd62b11a0f57c7b5d72b1bce09df8d6cc28d6",
+    "scripts/run-arm64-pilot.py": "e5a32412faab685ec031bfa214eea59145fc9359d2ed9ad0e65ccb04135ec1b4",
+    "scripts/run-arm64-redzone.py": "00adc40741a86d3f588ba2fadc158150ed23a7212719d515e0efc6282ce7890b",
+    "scripts/run-redzone-campaign.py": "d6e09b11e6c07e51c1bb1531808f44b38537b2e629a3c3a0e9def29528abf7b4"
+  },
+  "status": "verified_complete",
+  "total_debited_seconds": 775.7953935
+}

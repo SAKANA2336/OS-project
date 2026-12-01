@@ -1,0 +1,192 @@
+{
+  "controlled_object_id": "treeadd-independent-engineering-review",
+  "exact_version": "v0.0",
+  "experiment_id": "diagnostic-treeadd-001",
+  "campaign_id": "treeadd-diagnostic-20261126t131353z",
+  "reviewed_at": "2026-11-26T14:01:17.945915+00:00",
+  "operations": "Read-only seal/configuration/source snapshot, recorded command and lifecycle replay. No VM, compiler, benchmark, tests, dependency installation, download or repository mutation.",
+  "runs": [
+    {
+      "run_id": "run-20261126t133927z-diagnostic-treeadd-001-a01",
+      "mode": "inspect",
+      "batch_slot": 0,
+      "status": "passed_inspection",
+      "outer_files_checked": 330,
+      "guest_files_checked": 301,
+      "records_checked": 6,
+      "counts": {
+        "warmups": 0,
+        "measurements": 0,
+        "preflights": 6
+      },
+      "outer_manifest_sha256": "b82cddbee0c0c7b7feba3ccdb50396f70ca2b466dcb925db5825b0a48c118241",
+      "config_sha256": "d2984ac61036188e12f0dec2aa707935ceb53a53d8a17987cc8f1a4c2a1e93c8",
+      "archive_sha256": "0c7ab2668b9d87edca6fea2607da67caeb606a0bfbc9989b915217482834791a",
+      "source_helper_snapshots": "all six runtime files match frozen configuration and installed files",
+      "source_files_verified": 222,
+      "actual_command_replay": "passed exact split-output timer, true child exit, complete reference, phase JSON, comparison command and build/probe/disassembly command guards",
+      "isolation": "offline2vCPU/3GiB/30GiB VM; no shares/ports; nonroot cgroup2GiB/no swap/pids128/private netns/CPU0/tmpfs768MiB",
+      "shutdown": "guest_powered_off, native exit0",
+      "started_at": "2026-11-26T13:39:27.789033+00:00",
+      "finished_at": "2026-11-26T13:41:02.674794+00:00",
+      "remaining_seconds_at_start": 3865,
+      "remaining_seconds_at_end": 3770.325213,
+      "elapsed_seconds": 94.8892996249997,
+      "peak_guest_memory_bytes": 282624000,
+      "memory_limit_or_oom_events": 0,
+      "provenance_path": "runs/run-20261126t133927z-diagnostic-treeadd-001-a01/provenance/source",
+      "guest_path": "runs/run-20261126t133927z-diagnostic-treeadd-001-a01/guest-evidence/data/run-20261126t133927z-diagnostic-treeadd-001-a01"
+    },
+    {
+      "run_id": "run-20261126t135040z-diagnostic-treeadd-001-a02",
+      "mode": "collect",
+      "batch_slot": 0,
+      "status": "passed_batch",
+      "outer_files_checked": 462,
+      "guest_files_checked": 432,
+      "records_checked": 18,
+      "counts": {
+        "warmups": 3,
+        "measurements": 15,
+        "preflights": 0
+      },
+      "outer_manifest_sha256": "e90e79a0fee3934f5d9fd8d69b03128c78e641c6b9dcfe855c46d572878fbb42",
+      "config_sha256": "cec5bd4583255380a859b4dd7bcc561d292936db71ad565c91272456ccead4fb",
+      "archive_sha256": "b6a1e5dc34505a2575dd3f1e42b3aab6091d6d7e9b96860c4c2a0ff036e68d4e",
+      "source_helper_snapshots": "all six runtime files match frozen configuration and installed files",
+      "source_files_verified": 222,
+      "actual_command_replay": "passed exact split-output timer, true child exit, complete reference, phase JSON, comparison command and build/probe/disassembly command guards",
+      "isolation": "offline2vCPU/3GiB/30GiB VM; no shares/ports; nonroot cgroup2GiB/no swap/pids128/private netns/CPU0/tmpfs768MiB",
+      "shutdown": "guest_powered_off, native exit0",
+      "started_at": "2026-11-26T13:50:40.874395+00:00",
+      "finished_at": "2026-11-26T13:52:15.990031+00:00",
+      "remaining_seconds_at_start": 3192,
+      "remaining_seconds_at_end": 3097.009976,
+      "elapsed_seconds": 95.11918358299954,
+      "peak_guest_memory_bytes": 515506176,
+      "memory_limit_or_oom_events": 0,
+      "provenance_path": "runs/run-20261126t135040z-diagnostic-treeadd-001-a02/provenance/source",
+      "guest_path": "runs/run-20261126t135040z-diagnostic-treeadd-001-a02/guest-evidence/data/run-20261126t135040z-diagnostic-treeadd-001-a02"
+    },
+    {
+      "run_id": "run-20261126t135248z-diagnostic-treeadd-001-a03",
+      "mode": "collect",
+      "batch_slot": 1,
+      "status": "passed_batch",
+      "outer_files_checked": 462,
+      "guest_files_checked": 432,
+      "records_checked": 18,
+      "counts": {
+        "warmups": 3,
+        "measurements": 15,
+        "preflights": 0
+      },
+      "outer_manifest_sha256": "216d0a71016ee21c6bd8daa3ac1f8a4970eb0403b3f170f6fb6db0fbd7327cae",
+      "config_sha256": "cec5bd4583255380a859b4dd7bcc561d292936db71ad565c91272456ccead4fb",
+      "archive_sha256": "302dbb1f39d025f1322569578eb085ebb5b61d9a97cc91cdef1f3f99263abbe9",
+      "source_helper_snapshots": "all six runtime files match frozen configuration and installed files",
+      "source_files_verified": 222,
+      "actual_command_replay": "passed exact split-output timer, true child exit, complete reference, phase JSON, comparison command and build/probe/disassembly command guards",
+      "isolation": "offline2vCPU/3GiB/30GiB VM; no shares/ports; nonroot cgroup2GiB/no swap/pids128/private netns/CPU0/tmpfs768MiB",
+      "shutdown": "guest_powered_off, native exit0",
+      "started_at": "2026-11-26T13:52:48.241356+00:00",
+      "finished_at": "2026-11-26T13:54:23.033969+00:00",
+      "remaining_seconds_at_start": 3064,
+      "remaining_seconds_at_end": 2969.966039,
+      "elapsed_seconds": 94.79614608300108,
+      "peak_guest_memory_bytes": 515358720,
+      "memory_limit_or_oom_events": 0,
+      "provenance_path": "runs/run-20261126t135248z-diagnostic-treeadd-001-a03/provenance/source",
+      "guest_path": "runs/run-20261126t135248z-diagnostic-treeadd-001-a03/guest-evidence/data/run-20261126t135248z-diagnostic-treeadd-001-a03"
+    },
+    {
+      "run_id": "run-20261126t135448z-diagnostic-treeadd-001-a04",
+      "mode": "collect",
+      "batch_slot": 2,
+      "status": "passed_batch",
+      "outer_files_checked": 462,
+      "guest_files_checked": 432,
+      "records_checked": 18,
+      "counts": {
+        "warmups": 3,
+        "measurements": 15,
+        "preflights": 0
+      },
+      "outer_manifest_sha256": "7b5b95666ec16bdc909cccf89832e40cf6c9221ede77afc02ca4fc0176fc130c",
+      "config_sha256": "cec5bd4583255380a859b4dd7bcc561d292936db71ad565c91272456ccead4fb",
+      "archive_sha256": "cdfa5bb785801f66b0638caea86e64565ab9d8badce255d81dc6c420c1c58d73",
+      "source_helper_snapshots": "all six runtime files match frozen configuration and installed files",
+      "source_files_verified": 222,
+      "actual_command_replay": "passed exact split-output timer, true child exit, complete reference, phase JSON, comparison command and build/probe/disassembly command guards",
+      "isolation": "offline2vCPU/3GiB/30GiB VM; no shares/ports; nonroot cgroup2GiB/no swap/pids128/private netns/CPU0/tmpfs768MiB",
+      "shutdown": "guest_powered_off, native exit0",
+      "started_at": "2026-11-26T13:54:48.433144+00:00",
+      "finished_at": "2026-11-26T13:56:22.921315+00:00",
+      "remaining_seconds_at_start": 2944,
+      "remaining_seconds_at_end": 2850.078693,
+      "elapsed_seconds": 94.49169354200058,
+      "peak_guest_memory_bytes": 515497984,
+      "memory_limit_or_oom_events": 0,
+      "provenance_path": "runs/run-20261126t135448z-diagnostic-treeadd-001-a04/provenance/source",
+      "guest_path": "runs/run-20261126t135448z-diagnostic-treeadd-001-a04/guest-evidence/data/run-20261126t135448z-diagnostic-treeadd-001-a04"
+    }
+  ],
+  "issues": [],
+  "prior_review_attempt": {
+    "logical_path": "review-staging/independent-engineering-review-a01.json",
+    "status": "fail",
+    "reason": "Sandbox denied read-only ps; all four run replays had already passed. Retained without alteration."
+  },
+  "status": "pass",
+  "run_attempts": 4,
+  "inspection_runs": 1,
+  "collection_runs": 3,
+  "failed_vm_runs": 0,
+  "measured_executions": 45,
+  "excluded_warmups": 9,
+  "excluded_small_preflights": 6,
+  "installed_tests": {
+    "total_passed": 65,
+    "receipts": [
+      {
+        "logical_path": ".local/arm64-treeadd-diagnostic/treeadd-diagnostic-20261126t131353z/installed-test_run_treeadd_diagnostic.py.receipt.json",
+        "sha256": "7a4e63f96b564fb14783b1643fd2be4d8ec808991deaa420b79981a0eb223473",
+        "tests_passed": 21,
+        "rerun_during_review": false
+      },
+      {
+        "logical_path": ".local/arm64-treeadd-diagnostic/treeadd-diagnostic-20261126t131353z/installed-test_llvm_asan_treeadd.py.receipt.json",
+        "sha256": "772658597498d6734a25e4a82d76accb364310876e04100269a476e1a7bad69b",
+        "tests_passed": 29,
+        "rerun_during_review": false
+      },
+      {
+        "logical_path": ".local/arm64-treeadd-diagnostic/treeadd-diagnostic-20261126t131353z/installed-analysis-tests.receipt.json",
+        "sha256": "5c0b7c6b45650b905677d145eddaa2d15a8a7f9336568658cc751143d86044fe",
+        "tests_passed": 15,
+        "rerun_during_review": false
+      }
+    ],
+    "tests_rerun": false
+  },
+  "budget": {
+    "started_at": "2026-11-26T13:13:53+00:00",
+    "deadline_at": "2026-11-26T14:43:53+00:00",
+    "activity_seconds": 5400,
+    "policy": "entire shared wall interval, no resets or omitted waits",
+    "all_vm_runs_finished_with_audit_reserve": true,
+    "remaining_seconds_at_review": 2553.724568
+  },
+  "host_vm_processes": [],
+  "asset_precheck": {
+    "logical_path": ".local/arm64-treeadd-diagnostic/treeadd-diagnostic-20261126t131353z/asset-precheck-a01.json",
+    "sha256": "0868d5a09bc94657ff40ab224125ae885fcf8c2503f9a5d53bc398fd36fbfd2b",
+    "status": "pass",
+    "large_asset_hashes_not_repeated": true
+  },
+  "limitations": [
+    "Engineering acceptance does not replace the separate scientific/statistical audit or prove isolated allocator/checking causality.",
+    "Installed test success is audited from retained execution receipts; tests were not rerun in this review."
+  ],
+  "elapsed_seconds": 1.3298557919988525
+}

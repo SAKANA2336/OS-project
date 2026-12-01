@@ -1,0 +1,45 @@
+{
+  "status": "failed_final_acceptance_review",
+  "started_at": "2026-11-26T06:24:30.827122+00:00",
+  "finished_at": "2026-11-26T06:24:30.891000+00:00",
+  "elapsed_seconds": 0.06389000000126543,
+  "checks": {
+    "analysis_seal": {
+      "files_checked": 17,
+      "sha256": "69c1c5469aba9dc0dffd50750d5bb623d679f49e6664fc6404b32c7464a82132",
+      "result_files_checked": 11
+    },
+    "protected_files_unchanged": 81,
+    "plan_and_config_archives": {
+      "current_lifecycle_version": "v0.4",
+      "frozen_execution_version": "v0.3",
+      "plan_snapshots": 5,
+      "config_snapshots": 4,
+      "current_plan_sha256": "4796e3937f3b3f3c9880cee3e08811f00d50c9c198f4f360428cb50642d8349d"
+    },
+    "protocol_archive": {
+      "current_version": "v0.14",
+      "sha256": "0de3ea85afe6a2ebf98fa1589b9df8ef8017dc77ca29ce2ed0a24df039ad301b",
+      "snapshot": "docs/governance/snapshots/project-protocol-index-v0.14.md.snapshot"
+    },
+    "new_file_scan": {
+      "files_checked": 29,
+      "largest_bytes": 23921,
+      "personal_paths": "none",
+      "symlinks": "none",
+      "files_above_50MiB": false
+    },
+    "interpretation_and_budget": {
+      "observations_checked": 5,
+      "no_causal_or_significance_claim": true,
+      "recorded_budget_close": "2026-11-26T06:21:18.682173+00:00",
+      "recorded_elapsed_seconds": 2740.682173,
+      "later_final_QA": "must be recorded in a new acceptance receipt; analysis run seal stays unchanged"
+    }
+  },
+  "errors": [
+    "execution config snapshot mismatch: v0.3"
+  ],
+  "scope": "New analysis run/results, controlled version archives and 81 explicit protected files only. No VM run rescans, new tests, benchmarks or source mutations.",
+  "source_mutations": false
+}

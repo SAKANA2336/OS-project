@@ -1,0 +1,170 @@
+{
+  "analysis_id": "analysis-001",
+  "exact_version": "v0.1",
+  "interpretation_en": [
+    "All three batch ratios remain above one after excluding mst; the direction of the runtime increase does not depend on that short-running program.",
+    "Arithmetic and geometric summaries differ in magnitude; aggregation affects the estimate, and the original arithmetic primary metric is retained.",
+    "Every batch ratio exceeds one in all six leave-one-program-out analyses. Suite magnitude depends on program composition, with omission of treeadd having the largest effect."
+  ],
+  "leave_one_program_out": [
+    {
+      "absolute_shift_from_primary": 0.14566326165588972,
+      "all_batches_above_one": true,
+      "analysis_id": "without-bisort",
+      "analysis_status": "post_hoc",
+      "batch_values": [
+        2.427572979381116,
+        2.425686627251877,
+        2.395100341082381
+      ],
+      "between_batch_sample_sd": 0.01822796141499037,
+      "excluded_program": "bisort",
+      "mean_runtime_ratio": 2.416119982571791,
+      "n_vm_batches": 3,
+      "relative_shift_from_primary_percent": 6.415592964799136
+    },
+    {
+      "absolute_shift_from_primary": 0.1869619924063386,
+      "all_batches_above_one": true,
+      "analysis_id": "without-em3d",
+      "analysis_status": "post_hoc",
+      "batch_values": [
+        2.4698719529095596,
+        2.464562602466542,
+        2.437821584590619
+      ],
+      "between_batch_sample_sd": 0.01717797693049131,
+      "excluded_program": "em3d",
+      "mean_runtime_ratio": 2.45741871332224,
+      "n_vm_batches": 3,
+      "relative_shift_from_primary_percent": 8.234554338076887
+    },
+    {
+      "absolute_shift_from_primary": 0.09326521196755033,
+      "all_batches_above_one": true,
+      "analysis_id": "without-mst",
+      "analysis_status": "prespecified_sensitivity",
+      "batch_values": [
+        2.3655150065162047,
+        2.3781769121080196,
+        2.3474738800261306
+      ],
+      "between_batch_sample_sd": 0.015429853516632397,
+      "excluded_program": "mst",
+      "mean_runtime_ratio": 2.363721932883452,
+      "n_vm_batches": 3,
+      "relative_shift_from_primary_percent": 4.1077731677671965
+    },
+    {
+      "absolute_shift_from_primary": -0.05830339150339947,
+      "all_batches_above_one": true,
+      "analysis_id": "without-perimeter",
+      "analysis_status": "post_hoc",
+      "batch_values": [
+        2.2211652464850253,
+        2.2234733426935955,
+        2.191821399058885
+      ],
+      "between_batch_sample_sd": 0.017645746540037647,
+      "excluded_program": "perimeter",
+      "mean_runtime_ratio": 2.212153329412502,
+      "n_vm_batches": 3,
+      "relative_shift_from_primary_percent": -2.567914682816764
+    },
+    {
+      "absolute_shift_from_primary": -0.4745389634347539,
+      "all_batches_above_one": true,
+      "analysis_id": "without-treeadd",
+      "analysis_status": "post_hoc",
+      "batch_values": [
+        1.805292562891215,
+        1.7942926563750272,
+        1.7881680531772006
+      ],
+      "between_batch_sample_sd": 0.008677149499702039,
+      "excluded_program": "treeadd",
+      "mean_runtime_ratio": 1.7959177574811476,
+      "n_vm_batches": 3,
+      "relative_shift_from_primary_percent": -20.90059497999702
+    },
+    {
+      "absolute_shift_from_primary": 0.10695188890837581,
+      "all_batches_above_one": true,
+      "analysis_id": "without-tsp",
+      "analysis_status": "post_hoc",
+      "batch_values": [
+        2.386324823664919,
+        2.38814312387039,
+        2.3577578819375233
+      ],
+      "between_batch_sample_sd": 0.017042296904136615,
+      "excluded_program": "tsp",
+      "mean_runtime_ratio": 2.3774086098242773,
+      "n_vm_batches": 3,
+      "relative_shift_from_primary_percent": 4.710589192170616
+    }
+  ],
+  "limitations_en": [
+    "The leave-one-out analyses share the original data; they are neither six independent samples nor new experiments.",
+    "The complete leave-one-out analysis was proposed after observing results; all omissions except mst are post hoc.",
+    "Program omission is used only for statistical sensitivity analysis and does not justify removing samples from the formal primary result.",
+    "This analysis does not identify overhead mechanisms, establish unbiased short-duration timing, or attribute differences from the SPEC paper to one factor."
+  ],
+  "n_vm_batches": 3,
+  "new_measurements": 0,
+  "prespecified": [
+    {
+      "absolute_shift_from_primary": 0.0,
+      "all_batches_above_one": true,
+      "analysis_id": "six-program-arithmetic",
+      "analysis_status": "prespecified_primary",
+      "batch_values": [
+        2.27929042864134,
+        2.2790558774609084,
+        2.2530238566454566
+      ],
+      "between_batch_sample_sd": 0.015097758809435247,
+      "excluded_program": "",
+      "mean_runtime_ratio": 2.2704567209159014,
+      "n_vm_batches": 3,
+      "relative_shift_from_primary_percent": 0.0
+    },
+    {
+      "absolute_shift_from_primary": 0.09326521196755033,
+      "all_batches_above_one": true,
+      "analysis_id": "without-mst-arithmetic",
+      "analysis_status": "prespecified_sensitivity",
+      "batch_values": [
+        2.3655150065162047,
+        2.3781769121080196,
+        2.3474738800261306
+      ],
+      "between_batch_sample_sd": 0.015429853516632397,
+      "excluded_program": "mst",
+      "mean_runtime_ratio": 2.363721932883452,
+      "n_vm_batches": 3,
+      "relative_shift_from_primary_percent": 4.1077731677671965
+    },
+    {
+      "absolute_shift_from_primary": -0.2091476560322274,
+      "all_batches_above_one": true,
+      "analysis_id": "six-program-geometric",
+      "analysis_status": "prespecified_sensitivity",
+      "batch_values": [
+        2.069515941395188,
+        2.0656248269828894,
+        2.0487864262729447
+      ],
+      "between_batch_sample_sd": 0.011018055689349018,
+      "excluded_program": "",
+      "mean_runtime_ratio": 2.061309064883674,
+      "n_vm_batches": 3,
+      "relative_shift_from_primary_percent": -9.211699747699102
+    }
+  ],
+  "runtime_ratio_definition": "mean(5 ASan timings) / mean(5 baseline timings), within each program and batch",
+  "source_campaign": "exp-001-v0-2-20261118t170938z",
+  "statistical_unit": "original VM batch",
+  "status": "complete_reanalysis",
+  "timing_unit": "seconds; original wall-clock time including startup, initialization and output"
+}

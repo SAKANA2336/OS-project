@@ -1,0 +1,21 @@
+{
+  "batch_slot": 2,
+  "cumulative_seconds": 654.735620291,
+  "elapsed_seconds": 175.62158408399995,
+  "error": null,
+  "failure_class": null,
+  "host_load_1_5_15": [
+    2.12060546875,
+    2.275390625,
+    2.1103515625
+  ],
+  "host_power": {
+    "mode_settings": {
+      "lowpowermode": "1"
+    },
+    "source": "AC Power"
+  },
+  "return_code": 0,
+  "run_id": "run-20261201t062326z-exp-003-a03",
+  "status": "passed_batch"
+}

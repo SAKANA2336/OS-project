@@ -1,0 +1,88 @@
+{
+  "status": "passed_independent_analyzer_crosscheck",
+  "result_summary": "results/diagnostic-mst-scaling-001-20261126t053538z/summary.json",
+  "result_summary_sha256": "c2ec4711311333e0b5de6cfbf2209e6be3be004841884432ac9b82fd020d4d9f",
+  "independent_raw_review_sha256": "35f95c2866aa6a50b57c5aa29b0f294dc52ea17385ea679b2f0937c60f1ccbf2",
+  "checks": [
+    {
+      "n": 1000,
+      "metric": "baseline_mean_seconds",
+      "status": "matched"
+    },
+    {
+      "n": 1000,
+      "metric": "asan_mean_seconds",
+      "status": "matched"
+    },
+    {
+      "n": 1000,
+      "metric": "runtime_ratio",
+      "status": "matched"
+    },
+    {
+      "n": 1000,
+      "metric": "additional_seconds",
+      "status": "matched"
+    },
+    {
+      "n": 1000,
+      "metric": "paired_ratio_change_from_n1000",
+      "status": "matched"
+    },
+    {
+      "n": 1500,
+      "metric": "baseline_mean_seconds",
+      "status": "matched"
+    },
+    {
+      "n": 1500,
+      "metric": "asan_mean_seconds",
+      "status": "matched"
+    },
+    {
+      "n": 1500,
+      "metric": "runtime_ratio",
+      "status": "matched"
+    },
+    {
+      "n": 1500,
+      "metric": "additional_seconds",
+      "status": "matched"
+    },
+    {
+      "n": 1500,
+      "metric": "paired_ratio_change_from_n1000",
+      "status": "matched"
+    },
+    {
+      "n": 2000,
+      "metric": "baseline_mean_seconds",
+      "status": "matched"
+    },
+    {
+      "n": 2000,
+      "metric": "asan_mean_seconds",
+      "status": "matched"
+    },
+    {
+      "n": 2000,
+      "metric": "runtime_ratio",
+      "status": "matched"
+    },
+    {
+      "n": 2000,
+      "metric": "additional_seconds",
+      "status": "matched"
+    },
+    {
+      "n": 2000,
+      "metric": "paired_ratio_change_from_n1000",
+      "status": "matched"
+    }
+  ],
+  "relative_tolerance": 1e-12,
+  "absolute_tolerance": 1e-15,
+  "elapsed_seconds": 0.00044187500134285074,
+  "project_analyzer_imported": false,
+  "source_mutations": false
+}

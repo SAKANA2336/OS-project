@@ -1,0 +1,472 @@
+{
+  "aggregate": {
+    "arithmetic_mean_runtime_ratio": {
+      "batch_values": [
+        2.2673129096052915,
+        2.2720607401028943,
+        2.280018869283658
+      ],
+      "mean": 2.273130839663948,
+      "n": 3,
+      "sample_sd": 0.006420217102247743
+    },
+    "arithmetic_mean_runtime_ratio_without_mst": {
+      "batch_values": [
+        2.3666088248596835,
+        2.3690512441258385,
+        2.364813203612366
+      ],
+      "mean": 2.366824424199296,
+      "n": 3,
+      "sample_sd": 0.0021272303953473507
+    },
+    "benchmarks": {
+      "bisort": {
+        "batch_values": [
+          1.5856769632703243,
+          1.5517506142506141,
+          1.5428857214303577
+        ],
+        "mean": 1.5601044329837654,
+        "n": 3,
+        "sample_sd": 0.022585666032273365
+      },
+      "em3d": {
+        "batch_values": [
+          1.3568947087119188,
+          1.3224593096827681,
+          1.322219325686479
+        ],
+        "mean": 1.3338577813603887,
+        "n": 3,
+        "sample_sd": 0.0199509251522173
+      },
+      "mst": {
+        "batch_values": [
+          1.7708333333333333,
+          1.7871082199881725,
+          1.856047197640118
+        ],
+        "mean": 1.804662916987208,
+        "n": 3,
+        "sample_sd": 0.045237995176286724
+      },
+      "perimeter": {
+        "batch_values": [
+          2.5274297324754484,
+          2.5648542696437704,
+          2.583276566757493
+        ],
+        "mean": 2.5585201896255705,
+        "n": 3,
+        "sample_sd": 0.028457119532539772
+      },
+      "treeadd": {
+        "batch_values": [
+          4.641374045801527,
+          4.676245796392542,
+          4.6534802959383965
+        ],
+        "mean": 4.657033379377489,
+        "n": 3,
+        "sample_sd": 0.017705311315092728
+      },
+      "tsp": {
+        "batch_values": [
+          1.7216686740391982,
+          1.7299462306594975,
+          1.7222041082491033
+        ],
+        "mean": 1.7246063376492664,
+        "n": 3,
+        "sample_sd": 0.004632225757540408
+      }
+    },
+    "geometric_mean_runtime_ratio": {
+      "batch_values": [
+        2.062381314203087,
+        2.058533573230165,
+        2.0687592206281495
+      ],
+      "mean": 2.0632247026871338,
+      "n": 3,
+      "sample_sd": 0.005164730804044388
+    }
+  },
+  "attempts": [
+    {
+      "batch": {
+        "arithmetic_mean_runtime_ratio": 2.2673129096052915,
+        "arithmetic_mean_runtime_ratio_without_mst": 2.3666088248596835,
+        "benchmarks": {
+          "bisort": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 0.61908,
+                "n": 5,
+                "sample_sd_seconds": 0.013346048104214235
+              },
+              "baseline": {
+                "mean_seconds": 0.39042,
+                "n": 5,
+                "sample_sd_seconds": 0.006880188950893722
+              }
+            },
+            "runtime_ratio": 1.5856769632703243,
+            "short_run_warning": false
+          },
+          "em3d": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 3.0465,
+                "n": 5,
+                "sample_sd_seconds": 0.03745871060247547
+              },
+              "baseline": {
+                "mean_seconds": 2.2452,
+                "n": 5,
+                "sample_sd_seconds": 0.02617966768314681
+              }
+            },
+            "runtime_ratio": 1.3568947087119188,
+            "short_run_warning": false
+          },
+          "mst": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 0.0612,
+                "n": 5,
+                "sample_sd_seconds": 0.0017677669529663706
+              },
+              "baseline": {
+                "mean_seconds": 0.03456,
+                "n": 5,
+                "sample_sd_seconds": 0.0021102132593650356
+              }
+            },
+            "runtime_ratio": 1.7708333333333333,
+            "short_run_warning": true
+          },
+          "perimeter": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 0.29853999999999997,
+                "n": 5,
+                "sample_sd_seconds": 0.0013464768843169988
+              },
+              "baseline": {
+                "mean_seconds": 0.11812,
+                "n": 5,
+                "sample_sd_seconds": 0.004251117500140405
+              }
+            },
+            "runtime_ratio": 2.5274297324754484,
+            "short_run_warning": false
+          },
+          "treeadd": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 0.60802,
+                "n": 5,
+                "sample_sd_seconds": 0.0014429137188342422
+              },
+              "baseline": {
+                "mean_seconds": 0.131,
+                "n": 5,
+                "sample_sd_seconds": 0.0006204836822995404
+              }
+            },
+            "runtime_ratio": 4.641374045801527,
+            "short_run_warning": false
+          },
+          "tsp": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 0.62896,
+                "n": 5,
+                "sample_sd_seconds": 0.001458766602304829
+              },
+              "baseline": {
+                "mean_seconds": 0.36532000000000003,
+                "n": 5,
+                "sample_sd_seconds": 0.003562583332358691
+              }
+            },
+            "runtime_ratio": 1.7216686740391982,
+            "short_run_warning": false
+          }
+        },
+        "geometric_mean_runtime_ratio": 2.062381314203087
+      },
+      "batch_slot": 0,
+      "counts": {
+        "measured_pairs": 30,
+        "measurements": 60,
+        "warmups": 12
+      },
+      "included": true,
+      "outer_seal_sha256": "e5c141685f290a580443502844cd6cf885a3f6a1734cbf414e67adf9d289aec7",
+      "records_sha256": "469d74cfd7d3155500e6e6bebe91d58c164485667f8c861ff30adad06b6202cf",
+      "run_id": "run-20261124t181411z-exp-001-a01",
+      "status": "passed_batch",
+      "vm_id": "run-20261124t181411z-exp-001-a01"
+    },
+    {
+      "batch": {
+        "arithmetic_mean_runtime_ratio": 2.2720607401028943,
+        "arithmetic_mean_runtime_ratio_without_mst": 2.3690512441258385,
+        "benchmarks": {
+          "bisort": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 0.6063,
+                "n": 5,
+                "sample_sd_seconds": 0.008045806361080269
+              },
+              "baseline": {
+                "mean_seconds": 0.39072,
+                "n": 5,
+                "sample_sd_seconds": 0.005767755195914613
+              }
+            },
+            "runtime_ratio": 1.5517506142506141,
+            "short_run_warning": false
+          },
+          "em3d": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 3.03068,
+                "n": 5,
+                "sample_sd_seconds": 0.0024883729623992917
+              },
+              "baseline": {
+                "mean_seconds": 2.2917,
+                "n": 5,
+                "sample_sd_seconds": 0.036340198128243635
+              }
+            },
+            "runtime_ratio": 1.3224593096827681,
+            "short_run_warning": false
+          },
+          "mst": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 0.06044,
+                "n": 5,
+                "sample_sd_seconds": 0.002351169921549696
+              },
+              "baseline": {
+                "mean_seconds": 0.03382,
+                "n": 5,
+                "sample_sd_seconds": 0.0021428952377566196
+              }
+            },
+            "runtime_ratio": 1.7871082199881725,
+            "short_run_warning": true
+          },
+          "perimeter": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 0.30096,
+                "n": 5,
+                "sample_sd_seconds": 0.0018756332264064837
+              },
+              "baseline": {
+                "mean_seconds": 0.11734,
+                "n": 5,
+                "sample_sd_seconds": 0.0012601587201618723
+              }
+            },
+            "runtime_ratio": 2.5648542696437704,
+            "short_run_warning": false
+          },
+          "treeadd": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 0.61184,
+                "n": 5,
+                "sample_sd_seconds": 0.007335734455390276
+              },
+              "baseline": {
+                "mean_seconds": 0.13083999999999998,
+                "n": 5,
+                "sample_sd_seconds": 0.0006804410334481554
+              }
+            },
+            "runtime_ratio": 4.676245796392542,
+            "short_run_warning": false
+          },
+          "tsp": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 0.6306,
+                "n": 5,
+                "sample_sd_seconds": 0.0018124568960392006
+              },
+              "baseline": {
+                "mean_seconds": 0.36452,
+                "n": 5,
+                "sample_sd_seconds": 0.0036547229717175606
+              }
+            },
+            "runtime_ratio": 1.7299462306594975,
+            "short_run_warning": false
+          }
+        },
+        "geometric_mean_runtime_ratio": 2.058533573230165
+      },
+      "batch_slot": 1,
+      "counts": {
+        "measured_pairs": 30,
+        "measurements": 60,
+        "warmups": 12
+      },
+      "included": true,
+      "outer_seal_sha256": "e28552bd440e332ba68954bed0ca2da0784a4ff928fa11ecec33b2c4b09264df",
+      "records_sha256": "86e274a32e2a05c01025ee91810fdc1385bc6d4af7f0cac922075b535a8efdb9",
+      "run_id": "run-20261124t181552z-exp-001-a02",
+      "status": "passed_batch",
+      "vm_id": "run-20261124t181552z-exp-001-a02"
+    },
+    {
+      "batch": {
+        "arithmetic_mean_runtime_ratio": 2.280018869283658,
+        "arithmetic_mean_runtime_ratio_without_mst": 2.364813203612366,
+        "benchmarks": {
+          "bisort": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 0.617,
+                "n": 5,
+                "sample_sd_seconds": 0.0076131465242697096
+              },
+              "baseline": {
+                "mean_seconds": 0.3999,
+                "n": 5,
+                "sample_sd_seconds": 0.008666025617317313
+              }
+            },
+            "runtime_ratio": 1.5428857214303577,
+            "short_run_warning": false
+          },
+          "em3d": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 3.04322,
+                "n": 5,
+                "sample_sd_seconds": 0.00738085360917011
+              },
+              "baseline": {
+                "mean_seconds": 2.3016,
+                "n": 5,
+                "sample_sd_seconds": 0.022605640888946392
+              }
+            },
+            "runtime_ratio": 1.322219325686479,
+            "short_run_warning": false
+          },
+          "mst": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 0.06292,
+                "n": 5,
+                "sample_sd_seconds": 0.002202725584361341
+              },
+              "baseline": {
+                "mean_seconds": 0.0339,
+                "n": 5,
+                "sample_sd_seconds": 0.000651920240520266
+              }
+            },
+            "runtime_ratio": 1.856047197640118,
+            "short_run_warning": true
+          },
+          "perimeter": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 0.30338,
+                "n": 5,
+                "sample_sd_seconds": 0.003057286378473569
+              },
+              "baseline": {
+                "mean_seconds": 0.11744,
+                "n": 5,
+                "sample_sd_seconds": 0.0005029910535983708
+              }
+            },
+            "runtime_ratio": 2.583276566757493,
+            "short_run_warning": false
+          },
+          "treeadd": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 0.6164,
+                "n": 5,
+                "sample_sd_seconds": 0.005607584150059624
+              },
+              "baseline": {
+                "mean_seconds": 0.13246,
+                "n": 5,
+                "sample_sd_seconds": 0.0013030732903409523
+              }
+            },
+            "runtime_ratio": 4.6534802959383965,
+            "short_run_warning": false
+          },
+          "tsp": {
+            "arms": {
+              "asan": {
+                "mean_seconds": 0.63384,
+                "n": 5,
+                "sample_sd_seconds": 0.003420233910129549
+              },
+              "baseline": {
+                "mean_seconds": 0.36804,
+                "n": 5,
+                "sample_sd_seconds": 0.002192715211786504
+              }
+            },
+            "runtime_ratio": 1.7222041082491033,
+            "short_run_warning": false
+          }
+        },
+        "geometric_mean_runtime_ratio": 2.0687592206281495
+      },
+      "batch_slot": 2,
+      "counts": {
+        "measured_pairs": 30,
+        "measurements": 60,
+        "warmups": 12
+      },
+      "included": true,
+      "outer_seal_sha256": "0e02729ca2a90011d3e56d85c05343a0324fc497464b8bec3697110464dda988",
+      "records_sha256": "a8923bfe53e3a3d21c057880134191e92f7cdecae2780ea29dceebbc8de2b1be",
+      "run_id": "run-20261124t181731z-exp-001-a03",
+      "status": "passed_batch",
+      "vm_id": "run-20261124t181731z-exp-001-a03"
+    }
+  ],
+  "campaign_id": "clean-main-20261125-a02",
+  "config_payload_sha256": "3fc39c24922bf425399fca7b8de2da5cd87a134cf89bddc8a95e3e58f8dad94c",
+  "experiment_id": "exp-001",
+  "included_batch_slots": [
+    0,
+    1,
+    2
+  ],
+  "included_counts": {
+    "measured_pairs": 90,
+    "measurements": 180,
+    "warmups": 36
+  },
+  "missing_valid_batch_slots": [],
+  "paper_figure_2_descriptive": {
+    "overhead_difference_percentage_points": 54.313083966394785,
+    "paper_runtime_ratio": 1.73,
+    "ratio_difference": 0.5431308396639478,
+    "relative_difference_percent": 31.39484622334959
+  },
+  "plan_sha256": "e5bcecd56d64ef756b5c47b7d348dcc8a9bdcf134c32f4dff2ddfa6190c03626",
+  "unresolved_deviations": [],
+  "verdict": "supported"
+}

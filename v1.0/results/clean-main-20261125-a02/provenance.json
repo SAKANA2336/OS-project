@@ -1,0 +1,34 @@
+{
+  "collection_role": "independent_clean_reproduction_validation",
+  "raw_archive_logical_path": ".local/reproduction-validation-20261125-a03/OS-project-local",
+  "campaign_id": "clean-main-20261125-a02",
+  "csv_copies": [
+    {
+      "run_id": "run-20261124t181411z-exp-001-a01",
+      "path": "evidence/run-20261124t181411z-exp-001-a01.csv",
+      "sha256": "e5195cdd1692e3cfcf2a2e48a466386bfc62c10675c3b7454c731620688656a1",
+      "source_path": "runs/run-20261124t181411z-exp-001-a01/guest-evidence/data/run-20261124t181411z-exp-001-a01/metrics/samples.csv",
+      "host_seal_sha256": "e5c141685f290a580443502844cd6cf885a3f6a1734cbf414e67adf9d289aec7"
+    },
+    {
+      "run_id": "run-20261124t181552z-exp-001-a02",
+      "path": "evidence/run-20261124t181552z-exp-001-a02.csv",
+      "sha256": "4c69eb7a382df7cd292a3fee62c4d89db33e704258735b57198f70f707ef095a",
+      "source_path": "runs/run-20261124t181552z-exp-001-a02/guest-evidence/data/run-20261124t181552z-exp-001-a02/metrics/samples.csv",
+      "host_seal_sha256": "e28552bd440e332ba68954bed0ca2da0784a4ff928fa11ecec33b2c4b09264df"
+    },
+    {
+      "run_id": "run-20261124t181731z-exp-001-a03",
+      "path": "evidence/run-20261124t181731z-exp-001-a03.csv",
+      "sha256": "227b827978075ec25923c3707b15b75b050b89a7cbee8b49a5a6ae94dad80aa9",
+      "source_path": "runs/run-20261124t181731z-exp-001-a03/guest-evidence/data/run-20261124t181731z-exp-001-a03/metrics/samples.csv",
+      "host_seal_sha256": "0e02729ca2a90011d3e56d85c05343a0324fc497464b8bec3697110464dda988"
+    }
+  ],
+  "source_revision": "a04-results-parent-initialization-repair",
+  "scientific_method_changed": false,
+  "original_paper_numeric_replication_claimed": false,
+  "total_budget_seconds": 7200,
+  "fetch_budget_seconds": 1800,
+  "artifact_scope": "Public measurements and recomputable summaries; complete sealed raw evidence remains in the controlled local archive."
+}

@@ -1,0 +1,26 @@
+test_retained_real_ninja_link_and_fixed_postbuild (test_run_treeadd_diagnostic.ActualNinjaFixtureTests.test_retained_real_ninja_link_and_fixed_postbuild) ... ok
+test_authoritative_budget_cannot_be_reset (test_run_treeadd_diagnostic.AuthorizationTests.test_authoritative_budget_cannot_be_reset) ... ok
+test_missing_collect_review_rejected (test_run_treeadd_diagnostic.AuthorizationTests.test_missing_collect_review_rejected) ... ok
+test_old_budget_or_authorization_cannot_be_inherited (test_run_treeadd_diagnostic.AuthorizationTests.test_old_budget_or_authorization_cannot_be_inherited) ... ok
+test_payload_change_rejected (test_run_treeadd_diagnostic.AuthorizationTests.test_payload_change_rejected) ... ok
+test_remaining_reserve_checked (test_run_treeadd_diagnostic.AuthorizationTests.test_remaining_reserve_checked) ... ok
+test_short_natural_user_answer_valid (test_run_treeadd_diagnostic.AuthorizationTests.test_short_natural_user_answer_valid) ... ok
+test_complete_reference (test_run_treeadd_diagnostic.HelperTests.test_complete_reference) ... ok
+test_helper_namespace_missing_rejected_before_vm (test_run_treeadd_diagnostic.HelperTests.test_helper_namespace_missing_rejected_before_vm) ... ok
+test_real_helper_namespaces_and_signature_call (test_run_treeadd_diagnostic.HelperTests.test_real_helper_namespaces_and_signature_call) ... ok
+test_shell_isolation_and_new_cli (test_run_treeadd_diagnostic.HelperTests.test_shell_isolation_and_new_cli) ... ok
+test_duplicate_fields_rejected (test_run_treeadd_diagnostic.PhaseTests.test_duplicate_fields_rejected) ... ok
+test_missing_prefix_or_extra_stderr_rejected (test_run_treeadd_diagnostic.PhaseTests.test_missing_prefix_or_extra_stderr_rejected) ... ok
+test_phase_sum_boundary_rejected (test_run_treeadd_diagnostic.PhaseTests.test_phase_sum_boundary_rejected) ... ok
+test_raw_integer_phases (test_run_treeadd_diagnostic.PhaseTests.test_raw_integer_phases) ... ok
+test_wrong_bool_nonpositive_and_extra_field_rejected (test_run_treeadd_diagnostic.PhaseTests.test_wrong_bool_nonpositive_and_extra_field_rejected) ... ok
+test_closed_gate_and_external_path_fail (test_run_treeadd_diagnostic.SafetyTests.test_closed_gate_and_external_path_fail) ... ok
+test_command_true_exit_and_exact_argv (test_run_treeadd_diagnostic.SafetyTests.test_command_true_exit_and_exact_argv) ... ok
+test_memory_limit_and_events (test_run_treeadd_diagnostic.SafetyTests.test_memory_limit_and_events) ... ok
+test_collect_exact_round_rotations (test_run_treeadd_diagnostic.ScheduleTests.test_collect_exact_round_rotations) ... ok
+test_inspect_only_six_small_preflights (test_run_treeadd_diagnostic.ScheduleTests.test_inspect_only_six_small_preflights) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.025s
+
+OK

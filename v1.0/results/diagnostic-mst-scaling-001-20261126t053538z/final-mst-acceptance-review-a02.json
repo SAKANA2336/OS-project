@@ -1,0 +1,74 @@
+{
+  "status": "pass",
+  "review_kind": "final_mst_acceptance_after_append_only_erratum",
+  "started_at": "2026-11-26T06:27:21.701534+00:00",
+  "finished_at": "2026-11-26T06:27:21.704553+00:00",
+  "elapsed_seconds": 0.003027167000254849,
+  "prior_review": {
+    "path": "results/diagnostic-mst-scaling-001-20261126t053538z/acceptance-review-a01.json",
+    "sha256": "b05e06d03037e5c6bfbe7f131b10f3df4e6e0b08f1ea2776472893d33b8f65bd",
+    "original_status_preserved": "failed_final_acceptance_review",
+    "resolved_error": "execution config snapshot mismatch: v0.3"
+  },
+  "erratum": {
+    "id": "erratum-001",
+    "target_exact_version": "v0.3",
+    "target_field": "restoration_snapshot",
+    "original_entries_preserved": true,
+    "previous_recorded_value": "versions/execution-config-v0.2.json",
+    "effective_value": "versions/execution-config-v0.3.json",
+    "effective_snapshot_sha256": "1adc4bfb906d8156bb9b4f82c9eca60c327033eb6d4b579af2e0a295cb095a12",
+    "archive_sha256": "aa2fb3f64d2abedd90eb9b8841e3ccc7852a390f890f3794e02e2ad5e0124f23",
+    "before_snapshot": "experiments/diagnostic-mst-scaling-001/versions/execution-config-archive-erratum-001-before.json",
+    "before_snapshot_sha256": "52ee0f135cca687ad593d71d107a86e8738d828aed9f7385447083f26318e4b2"
+  },
+  "checks_carried_forward": {
+    "analysis_seal": {
+      "files_checked": 17,
+      "sha256": "69c1c5469aba9dc0dffd50750d5bb623d679f49e6664fc6404b32c7464a82132",
+      "result_files_checked": 11
+    },
+    "protected_files_unchanged": 81,
+    "plan_and_config_archives": {
+      "current_lifecycle_version": "v0.4",
+      "frozen_execution_version": "v0.3",
+      "plan_snapshots": 5,
+      "config_snapshots": 4,
+      "current_plan_sha256": "4796e3937f3b3f3c9880cee3e08811f00d50c9c198f4f360428cb50642d8349d"
+    },
+    "protocol_archive": {
+      "current_version": "v0.14",
+      "sha256": "0de3ea85afe6a2ebf98fa1589b9df8ef8017dc77ca29ce2ed0a24df039ad301b",
+      "snapshot": "docs/governance/snapshots/project-protocol-index-v0.14.md.snapshot"
+    },
+    "new_file_scan": {
+      "files_checked": 29,
+      "largest_bytes": 23921,
+      "personal_paths": "none",
+      "symlinks": "none",
+      "files_above_50MiB": false
+    },
+    "interpretation_and_budget": {
+      "observations_checked": 5,
+      "no_causal_or_significance_claim": true,
+      "recorded_budget_close": "2026-11-26T06:21:18.682173+00:00",
+      "recorded_elapsed_seconds": 2740.682173,
+      "later_final_QA": "must be recorded in a new acceptance receipt; analysis run seal stays unchanged"
+    }
+  },
+  "revalidated": {
+    "sealed_analysis_files": 17,
+    "original_sealed_result_files": 11,
+    "analysis_run_seal_unchanged": true,
+    "original_result_hashes_unchanged": true,
+    "current_plan_v0_4_unchanged": true,
+    "protocol_v0_14_unchanged": true,
+    "erratum_and_new_QA_personal_paths": "none",
+    "erratum_and_new_QA_symlinks": "none",
+    "erratum_and_new_QA_large_files": "none"
+  },
+  "errors": [],
+  "source_mutations": false,
+  "new_experiments_or_VM_run_scans": false,
+  "scope": "Prior complete final-review checks retained; only append-only archive correction and new QA metadata revalidated. Subsequent QA files are additional artifacts, not retroactive changes to the sealed analysis run."
+}

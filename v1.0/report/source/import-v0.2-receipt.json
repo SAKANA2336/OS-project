@@ -1,0 +1,43 @@
+{
+  "source_commit": "36eb42b0c58726b7fdc313d8f557785f6d909ab7",
+  "reviewed_allowlist": [
+    {
+      "logical_path": "report/report.md",
+      "source_commit": "36eb42b0c58726b7fdc313d8f557785f6d909ab7",
+      "bytes": 19979,
+      "sha256": "bcfd699be129bff2eb645fa17914db49d3a8c4c79ee90a25af81327d8f536e47"
+    },
+    {
+      "logical_path": "report/build-report.py",
+      "source_commit": "36eb42b0c58726b7fdc313d8f557785f6d909ab7",
+      "bytes": 10045,
+      "sha256": "885c08e6cb25d596ce81ffac1e0ce868d8a0b88e405ff7545e7e0701688d1587"
+    },
+    {
+      "logical_path": "report/validate-report.py",
+      "source_commit": "36eb42b0c58726b7fdc313d8f557785f6d909ab7",
+      "bytes": 4973,
+      "sha256": "ac74b22a70b53dc93285698dfd1d82f648126c69836e7069013a4fd62a131cd5"
+    },
+    {
+      "logical_path": "report/VERSION_ARCHIVE.md",
+      "source_commit": "36eb42b0c58726b7fdc313d8f557785f6d909ab7",
+      "bytes": 4208,
+      "sha256": "c93447005a4bae52d7d55b373af38f50f3007fb91bf70522f887bc9054d0c3b3"
+    },
+    {
+      "logical_path": "report/source/evidence-index-v0.2.json",
+      "source_commit": "36eb42b0c58726b7fdc313d8f557785f6d909ab7",
+      "bytes": 29332,
+      "sha256": "cbef543bfe521735444da52385d0909d65d18078a9d8ad4220b9290cd9c9ef9a"
+    },
+    {
+      "logical_path": "report/source/fonts-v0.2.json",
+      "source_commit": "36eb42b0c58726b7fdc313d8f557785f6d909ab7",
+      "bytes": 20041,
+      "sha256": "53a8e581c35707078e5852a69e06c5ded668780a59cfd06e4abe5e9c0e10b95c"
+    }
+  ],
+  "release_modified": false,
+  "local_v0_0_preserved_sha256": "d476226ab0ff3d09c1a1037a57af32aad3860b7715ff2ac8a0baee4337bf4c87"
+}

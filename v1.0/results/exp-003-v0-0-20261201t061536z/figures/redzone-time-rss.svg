@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1120" height="610" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1120 610" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1120" height="610"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-610)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1120" height="610" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="42" y="566" style="font-family: Helvetica-Bold; font-size: 22px;fill: rgb(9%,17%,26%); stroke:none;" transform="translate(0,1132) scale(1,-1)">Heap redzone size: runtime and resident-memory cost</text>
+			<text x="42" y="541" style="font-family: Helvetica; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1082) scale(1,-1)">ARM64 Olden | same ASan binary per program/batch | fixed inputs and other runtime options</text>
+			<text x="65" y="474" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(9%,17%,26%); stroke:none;" transform="translate(0,948) scale(1,-1)">Wall-clock time</text>
+			<text x="65" y="452" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,904) scale(1,-1)">Ratio to the freshly measured 32 B ASan arm</text>
+			<path d="M 86,155 L 506,155 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="56.54" y="151.0" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,302) scale(1,-1)">0.00</text>
+			<path d="M 86,246.333333 L 506,246.333333 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="56.54" y="242.33333333333331" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,484) scale(1,-1)">0.50</text>
+			<path d="M 86,337.666667 L 506,337.666667 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="56.54" y="333.66666666666663" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,667) scale(1,-1)">1.00</text>
+			<path d="M 86,429 L 506,429 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="56.54" y="425.0" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,850) scale(1,-1)">1.50</text>
+			<path d="M 86,155 L 86,429 Z" style="stroke: rgb(9%,17%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 86,155 L 506,155 Z" style="stroke: rgb(9%,17%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 86,337.666667 L 506,337.666667 Z" style="stroke: rgb(32%,40%,47%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<path d="M 121,337.666667 L 121,337.666667 Z" style="stroke: rgb(15%,43%,69%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 116,337.666667 L 126,337.666667 Z" style="stroke: rgb(15%,43%,69%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 116,337.666667 L 126,337.666667 Z" style="stroke: rgb(15%,43%,69%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="121.0" cy="337.66666666666663" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(15%,43%,69%); fill-rule: evenodd;"/>
+			<path d="M 121,155 L 121,150 Z" style="stroke: rgb(9%,17%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="114.884" y="133" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,17%,26%); stroke:none;" transform="translate(0,266) scale(1,-1)">32</text>
+			<text x="83.983" y="350.66666666666663" style="font-family: Helvetica; font-size: 9px;fill: rgb(15%,43%,69%); stroke:none;" transform="translate(0,701) scale(1,-1)">1.0000 (reference)</text>
+			<path d="M 121,337.666667 L 237.666667,352.845133 Z" style="stroke: rgb(15%,43%,69%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 237.666667,351.603432 L 237.666667,354.086833 Z" style="stroke: rgb(15%,43%,69%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 232.666667,351.603432 L 242.666667,351.603432 Z" style="stroke: rgb(15%,43%,69%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 232.666667,354.086833 L 242.666667,354.086833 Z" style="stroke: rgb(15%,43%,69%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="237.66666666666666" cy="352.8451325493854" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(15%,43%,69%); fill-rule: evenodd;"/>
+			<path d="M 237.666667,155 L 237.666667,150 Z" style="stroke: rgb(9%,17%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="231.55066666666664" y="133" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,17%,26%); stroke:none;" transform="translate(0,266) scale(1,-1)">64</text>
+			<text x="202.26516666666666" y="367.0868326426604" style="font-family: Helvetica; font-size: 9px;fill: rgb(15%,43%,69%); stroke:none;" transform="translate(0,734) scale(1,-1)">1.0831 +/- 0.0068</text>
+			<path d="M 237.666667,352.845133 L 471,382.937474 Z" style="stroke: rgb(15%,43%,69%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 471,379.39191 L 471,386.483038 Z" style="stroke: rgb(15%,43%,69%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 466,379.39191 L 476,379.39191 Z" style="stroke: rgb(15%,43%,69%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 466,386.483038 L 476,386.483038 Z" style="stroke: rgb(15%,43%,69%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="471.0" cy="382.9374741231335" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(15%,43%,69%); fill-rule: evenodd;"/>
+			<path d="M 471,155 L 471,150 Z" style="stroke: rgb(9%,17%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="461.826" y="133" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,17%,26%); stroke:none;" transform="translate(0,266) scale(1,-1)">128</text>
+			<text x="435.5985" y="399.48303794136916" style="font-family: Helvetica; font-size: 9px;fill: rgb(15%,43%,69%); stroke:none;" transform="translate(0,798) scale(1,-1)">1.2478 +/- 0.0194</text>
+			<text x="225.0775" y="106" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,17%,26%); stroke:none;" transform="translate(0,212) scale(1,-1)">Configured heap redzone (B)</text>
+			<text x="86" y="82" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,164) scale(1,-1)">Equal-weight arithmetic mean of six program ratios</text>
+			<text x="615" y="474" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(9%,17%,26%); stroke:none;" transform="translate(0,948) scale(1,-1)">Peak RSS (KiB-based ratio)</text>
+			<text x="615" y="452" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,904) scale(1,-1)">Ratio to the freshly measured 32 B ASan arm</text>
+			<path d="M 636,155 L 1056,155 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="606.54" y="151.0" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,302) scale(1,-1)">0.00</text>
+			<path d="M 636,209.8 L 1056,209.8 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="606.54" y="205.8" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,411) scale(1,-1)">0.50</text>
+			<path d="M 636,264.6 L 1056,264.6 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="606.54" y="260.6" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,521) scale(1,-1)">1.00</text>
+			<path d="M 636,319.4 L 1056,319.4 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="606.54" y="315.4" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,630) scale(1,-1)">1.50</text>
+			<path d="M 636,374.2 L 1056,374.2 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="606.54" y="370.20000000000005" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,740) scale(1,-1)">2.00</text>
+			<path d="M 636,429 L 1056,429 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 0.7;"/>
+			<text x="606.54" y="425.0" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,850) scale(1,-1)">2.50</text>
+			<path d="M 636,155 L 636,429 Z" style="stroke: rgb(9%,17%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 636,155 L 1056,155 Z" style="stroke: rgb(9%,17%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 636,264.6 L 1056,264.6 Z" style="stroke: rgb(32%,40%,47%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<path d="M 671,264.6 L 671,264.6 Z" style="stroke: rgb(3%,52%,47%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 666,264.6 L 676,264.6 Z" style="stroke: rgb(3%,52%,47%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 666,264.6 L 676,264.6 Z" style="stroke: rgb(3%,52%,47%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="671.0" cy="264.6" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,52%,47%); fill-rule: evenodd;"/>
+			<path d="M 671,155 L 671,150 Z" style="stroke: rgb(9%,17%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="664.884" y="133" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,17%,26%); stroke:none;" transform="translate(0,266) scale(1,-1)">32</text>
+			<text x="633.983" y="277.6" style="font-family: Helvetica; font-size: 9px;fill: rgb(3%,52%,47%); stroke:none;" transform="translate(0,555) scale(1,-1)">1.0000 (reference)</text>
+			<path d="M 671,264.6 L 787.666667,294.603027 Z" style="stroke: rgb(3%,52%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 787.666667,294.603027 L 787.666667,294.603027 Z" style="stroke: rgb(3%,52%,47%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 782.666667,294.603027 L 792.666667,294.603027 Z" style="stroke: rgb(3%,52%,47%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 782.666667,294.603027 L 792.666667,294.603027 Z" style="stroke: rgb(3%,52%,47%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="787.6666666666666" cy="294.60302670448925" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,52%,47%); fill-rule: evenodd;"/>
+			<path d="M 787.666667,155 L 787.666667,150 Z" style="stroke: rgb(9%,17%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="781.5506666666666" y="133" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,17%,26%); stroke:none;" transform="translate(0,266) scale(1,-1)">64</text>
+			<text x="752.2651666666666" y="307.60302670448925" style="font-family: Helvetica; font-size: 9px;fill: rgb(3%,52%,47%); stroke:none;" transform="translate(0,615) scale(1,-1)">1.2738 +/- 0.0000</text>
+			<path d="M 787.666667,294.603027 L 1021,354.776809 Z" style="stroke: rgb(3%,52%,47%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 1021,354.776809 L 1021,354.776809 Z" style="stroke: rgb(3%,52%,47%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 1016,354.776809 L 1026,354.776809 Z" style="stroke: rgb(3%,52%,47%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 1016,354.776809 L 1026,354.776809 Z" style="stroke: rgb(3%,52%,47%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<circle cx="1021.0" cy="354.77680874172245" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,52%,47%); fill-rule: evenodd;"/>
+			<path d="M 1021,155 L 1021,150 Z" style="stroke: rgb(9%,17%,26%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="1011.826" y="133" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,17%,26%); stroke:none;" transform="translate(0,266) scale(1,-1)">128</text>
+			<text x="985.5985000000001" y="367.77680874172245" style="font-family: Helvetica; font-size: 9px;fill: rgb(3%,52%,47%); stroke:none;" transform="translate(0,735) scale(1,-1)">1.8228 +/- 0.0000</text>
+			<text x="775.0775" y="106" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,17%,26%); stroke:none;" transform="translate(0,212) scale(1,-1)">Configured heap redzone (B)</text>
+			<text x="636" y="82" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,164) scale(1,-1)">Equal-weight arithmetic mean of six program ratios</text>
+			<text x="42" y="48" style="font-family: Helvetica; font-size: 10px;fill: rgb(9%,17%,26%); stroke:none;" transform="translate(0,96) scale(1,-1)">Points: means of three independent VM-batch ratios. Error bars: sample SD across batches (n = 3).</text>
+			<text x="42" y="31" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,62) scale(1,-1)">32 B self-ratios equal 1 by definition. Lines connect tested settings; they do not establish a linear model.</text>
+			<text x="42" y="15" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,30) scale(1,-1)">Source campaign: exp-003-v0-0-20261201t061536z</text>
+		</g>
+	</g>
+</svg>

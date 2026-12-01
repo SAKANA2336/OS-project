@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "...............\n----------------------------------------------------------------------\nRan 15 tests in 0.016s\n\nOK\n",
+  "files": {
+    "scripts/analyze-treeadd-diagnostic.py": "b2ff6d35e74f5cbb470f50c82cdb4d8604848964f70f9029d2ba89ab46a90cea",
+    "tests/test_treeadd_diagnostic.py": "95eb6d0ec74e01cd426459bffa6d6f6f9cd461afd63cc8612a3420d59b310a33"
+  },
+  "verified_at": "2026-11-26T13:45:07.387880+00:00"
+}

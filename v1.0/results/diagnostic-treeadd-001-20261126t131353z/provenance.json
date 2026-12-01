@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "experiment_id": "diagnostic-treeadd-001",
+  "campaign_id": "treeadd-diagnostic-20261126t131353z",
+  "analyzer_path": "scripts/analyze-treeadd-diagnostic.py",
+  "analyzer_sha256": "b2ff6d35e74f5cbb470f50c82cdb4d8604848964f70f9029d2ba89ab46a90cea",
+  "created_at": "2026-11-26T13:57:25.132657+00:00",
+  "scope": "New sealed phase-timed collection batches only; inspection and historical samples excluded",
+  "source_runs": [
+    {
+      "run_id": "run-20261126t135040z-diagnostic-treeadd-001-a02",
+      "batch_slot": 0,
+      "logical_path": "runs/run-20261126t135040z-diagnostic-treeadd-001-a02",
+      "outer_seal": {
+        "sha256": "9c9f951c89e884e2151136092623f82233dea9a6b5a8facf22bcbab393efeb84",
+        "files_checked": 462
+      },
+      "inner_seal": {
+        "sha256": "475ee3ad2ab6a5a049b5a40e84055e8f6e1ba3b26f3e86d6184184707a086a38",
+        "files_checked": 432
+      },
+      "run_manifest_sha256": "e90e79a0fee3934f5d9fd8d69b03128c78e641c6b9dcfe855c46d572878fbb42",
+      "effective_host_config_sha256": "cec5bd4583255380a859b4dd7bcc561d292936db71ad565c91272456ccead4fb",
+      "host_files_checked": 432,
+      "plan_sha256": "111af9c89528b5a6219df783a485a3908bf733e1d5d4e0eea40d7ef9df00e27d",
+      "decision_sha256": "a188e6abb182314dd59ed4bdbc10d85afae1c3a7c29f4aa2a9d12aa64891bd5a",
+      "runtime_hashes": {
+        "scripts/run-treeadd-diagnostic.py": "c8f5722e9fd27d3dcab9ff4d8ce5f9cb8e71e2b75ed53b78d5d4d438e9bcda22",
+        "scripts/llvm-asan-treeadd.py": "0311590e7a7b9d93de402acc2e7d2c4e717a49ad959891388efa35fded7fee9d",
+        "scripts/run-arm64-pilot.py": "e5a32412faab685ec031bfa214eea59145fc9359d2ed9ad0e65ccb04135ec1b4",
+        "scripts/run-arm64-formal.py": "18405952d71f842320d09111d95a6ab086cf071a44cab37b044053bf51816106",
+        "scripts/llvm-asan.py": "203f54943b80568eaa6aa136d22fd62b11a0f57c7b5d72b1bce09df8d6cc28d6",
+        "scripts/llvm-asan-formal.py": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a"
+      },
+      "inspect_run_id": "run-20261126t133927z-diagnostic-treeadd-001-a01",
+      "inspect_manifest_sha256": "b82cddbee0c0c7b7feba3ccdb50396f70ca2b466dcb925db5825b0a48c118241",
+      "inspect_build_contract_sha256": "9872e9fedf7f8c30e189b487a20be7f6fbc2bf2d4846a9e1fe304929dc528c0f",
+      "inspect_review_path": "experiments/diagnostic-treeadd-001/work-equivalence-review-v0.0.json",
+      "inspect_review_sha256": "65b7b60fa581342296fa8c776aa1c515c41ba4c7a704949dbd55198f54c4d7e4",
+      "inspection_outer_seal": {
+        "sha256": "b5bf4adcd4e4db6fd2a19dc0f72c0f2e602e8d1d449816ead597cf2d9b4d1e25",
+        "files_checked": 330
+      },
+      "inspection_inner_seal": {
+        "sha256": "21b5629c1798e41d9c424a6b2d50c4ca8c228e888d84d4c5b1720efb8ef54040",
+        "files_checked": 301
+      },
+      "work_equivalence_passed": true,
+      "raw_measurements_checked": 15,
+      "raw_warmups_checked_excluded": 3
+    },
+    {
+      "run_id": "run-20261126t135248z-diagnostic-treeadd-001-a03",
+      "batch_slot": 1,
+      "logical_path": "runs/run-20261126t135248z-diagnostic-treeadd-001-a03",
+      "outer_seal": {
+        "sha256": "4a344ee5c2ff28a92e59b05131533b2d67919bb6af9c602637cea8d1384482f8",
+        "files_checked": 462
+      },
+      "inner_seal": {
+        "sha256": "12f5589c30f4ccd433476ee9add37e7f0cdea299d5c338efac15cf73312bfaa2",
+        "files_checked": 432
+      },
+      "run_manifest_sha256": "216d0a71016ee21c6bd8daa3ac1f8a4970eb0403b3f170f6fb6db0fbd7327cae",
+      "effective_host_config_sha256": "cec5bd4583255380a859b4dd7bcc561d292936db71ad565c91272456ccead4fb",
+      "host_files_checked": 432,
+      "plan_sha256": "111af9c89528b5a6219df783a485a3908bf733e1d5d4e0eea40d7ef9df00e27d",
+      "decision_sha256": "a188e6abb182314dd59ed4bdbc10d85afae1c3a7c29f4aa2a9d12aa64891bd5a",
+      "runtime_hashes": {
+        "scripts/run-treeadd-diagnostic.py": "c8f5722e9fd27d3dcab9ff4d8ce5f9cb8e71e2b75ed53b78d5d4d438e9bcda22",
+        "scripts/llvm-asan-treeadd.py": "0311590e7a7b9d93de402acc2e7d2c4e717a49ad959891388efa35fded7fee9d",
+        "scripts/run-arm64-pilot.py": "e5a32412faab685ec031bfa214eea59145fc9359d2ed9ad0e65ccb04135ec1b4",
+        "scripts/run-arm64-formal.py": "18405952d71f842320d09111d95a6ab086cf071a44cab37b044053bf51816106",
+        "scripts/llvm-asan.py": "203f54943b80568eaa6aa136d22fd62b11a0f57c7b5d72b1bce09df8d6cc28d6",
+        "scripts/llvm-asan-formal.py": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a"
+      },
+      "inspect_run_id": "run-20261126t133927z-diagnostic-treeadd-001-a01",
+      "inspect_manifest_sha256": "b82cddbee0c0c7b7feba3ccdb50396f70ca2b466dcb925db5825b0a48c118241",
+      "inspect_build_contract_sha256": "9872e9fedf7f8c30e189b487a20be7f6fbc2bf2d4846a9e1fe304929dc528c0f",
+      "inspect_review_path": "experiments/diagnostic-treeadd-001/work-equivalence-review-v0.0.json",
+      "inspect_review_sha256": "65b7b60fa581342296fa8c776aa1c515c41ba4c7a704949dbd55198f54c4d7e4",
+      "inspection_outer_seal": {
+        "sha256": "b5bf4adcd4e4db6fd2a19dc0f72c0f2e602e8d1d449816ead597cf2d9b4d1e25",
+        "files_checked": 330
+      },
+      "inspection_inner_seal": {
+        "sha256": "21b5629c1798e41d9c424a6b2d50c4ca8c228e888d84d4c5b1720efb8ef54040",
+        "files_checked": 301
+      },
+      "work_equivalence_passed": true,
+      "raw_measurements_checked": 15,
+      "raw_warmups_checked_excluded": 3
+    },
+    {
+      "run_id": "run-20261126t135448z-diagnostic-treeadd-001-a04",
+      "batch_slot": 2,
+      "logical_path": "runs/run-20261126t135448z-diagnostic-treeadd-001-a04",
+      "outer_seal": {
+        "sha256": "65f847696e251c5956e02c5d18017d3cfed29296de01409948972f0cc7ace40a",
+        "files_checked": 462
+      },
+      "inner_seal": {
+        "sha256": "4c06589b29f191ffef722fbf0f36fb8e5873ef5dab343c3e87c2d28dc9754602",
+        "files_checked": 432
+      },
+      "run_manifest_sha256": "7b5b95666ec16bdc909cccf89832e40cf6c9221ede77afc02ca4fc0176fc130c",
+      "effective_host_config_sha256": "cec5bd4583255380a859b4dd7bcc561d292936db71ad565c91272456ccead4fb",
+      "host_files_checked": 432,
+      "plan_sha256": "111af9c89528b5a6219df783a485a3908bf733e1d5d4e0eea40d7ef9df00e27d",
+      "decision_sha256": "a188e6abb182314dd59ed4bdbc10d85afae1c3a7c29f4aa2a9d12aa64891bd5a",
+      "runtime_hashes": {
+        "scripts/run-treeadd-diagnostic.py": "c8f5722e9fd27d3dcab9ff4d8ce5f9cb8e71e2b75ed53b78d5d4d438e9bcda22",
+        "scripts/llvm-asan-treeadd.py": "0311590e7a7b9d93de402acc2e7d2c4e717a49ad959891388efa35fded7fee9d",
+        "scripts/run-arm64-pilot.py": "e5a32412faab685ec031bfa214eea59145fc9359d2ed9ad0e65ccb04135ec1b4",
+        "scripts/run-arm64-formal.py": "18405952d71f842320d09111d95a6ab086cf071a44cab37b044053bf51816106",
+        "scripts/llvm-asan.py": "203f54943b80568eaa6aa136d22fd62b11a0f57c7b5d72b1bce09df8d6cc28d6",
+        "scripts/llvm-asan-formal.py": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a"
+      },
+      "inspect_run_id": "run-20261126t133927z-diagnostic-treeadd-001-a01",
+      "inspect_manifest_sha256": "b82cddbee0c0c7b7feba3ccdb50396f70ca2b466dcb925db5825b0a48c118241",
+      "inspect_build_contract_sha256": "9872e9fedf7f8c30e189b487a20be7f6fbc2bf2d4846a9e1fe304929dc528c0f",
+      "inspect_review_path": "experiments/diagnostic-treeadd-001/work-equivalence-review-v0.0.json",
+      "inspect_review_sha256": "65b7b60fa581342296fa8c776aa1c515c41ba4c7a704949dbd55198f54c4d7e4",
+      "inspection_outer_seal": {
+        "sha256": "b5bf4adcd4e4db6fd2a19dc0f72c0f2e602e8d1d449816ead597cf2d9b4d1e25",
+        "files_checked": 330
+      },
+      "inspection_inner_seal": {
+        "sha256": "21b5629c1798e41d9c424a6b2d50c4ca8c228e888d84d4c5b1720efb8ef54040",
+        "files_checked": 301
+      },
+      "work_equivalence_passed": true,
+      "raw_measurements_checked": 15,
+      "raw_warmups_checked_excluded": 3
+    }
+  ],
+  "shared_frozen_bindings": {
+    "plan_sha256": "111af9c89528b5a6219df783a485a3908bf733e1d5d4e0eea40d7ef9df00e27d",
+    "decision_sha256": "a188e6abb182314dd59ed4bdbc10d85afae1c3a7c29f4aa2a9d12aa64891bd5a",
+    "runtime_hashes": {
+      "scripts/run-treeadd-diagnostic.py": "c8f5722e9fd27d3dcab9ff4d8ce5f9cb8e71e2b75ed53b78d5d4d438e9bcda22",
+      "scripts/llvm-asan-treeadd.py": "0311590e7a7b9d93de402acc2e7d2c4e717a49ad959891388efa35fded7fee9d",
+      "scripts/run-arm64-pilot.py": "e5a32412faab685ec031bfa214eea59145fc9359d2ed9ad0e65ccb04135ec1b4",
+      "scripts/run-arm64-formal.py": "18405952d71f842320d09111d95a6ab086cf071a44cab37b044053bf51816106",
+      "scripts/llvm-asan.py": "203f54943b80568eaa6aa136d22fd62b11a0f57c7b5d72b1bce09df8d6cc28d6",
+      "scripts/llvm-asan-formal.py": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a"
+    },
+    "inspect_run_id": "run-20261126t133927z-diagnostic-treeadd-001-a01",
+    "inspect_manifest_sha256": "b82cddbee0c0c7b7feba3ccdb50396f70ca2b466dcb925db5825b0a48c118241",
+    "inspect_build_contract_sha256": "9872e9fedf7f8c30e189b487a20be7f6fbc2bf2d4846a9e1fe304929dc528c0f",
+    "inspect_review_path": "experiments/diagnostic-treeadd-001/work-equivalence-review-v0.0.json",
+    "inspect_review_sha256": "65b7b60fa581342296fa8c776aa1c515c41ba4c7a704949dbd55198f54c4d7e4"
+  },
+  "counts": {
+    "n_vm_batches": 3,
+    "measured_new_processes": 45,
+    "excluded_warmups": 9
+  },
+  "csv_data_rows": {
+    "batches.csv": 3,
+    "batch-arm-stages.csv": 27,
+    "batch-contrasts.csv": 27,
+    "arm-stage-summary.csv": 9,
+    "contrast-stage-summary.csv": 9
+  },
+  "audit": "Two seals and exact executed source bindings; pinned read-only host validation; independent raw timeit/stage/stdout/CSV/record reparse and arithmetic",
+  "numeric_comparison": {
+    "relative_tolerance": 1e-12,
+    "absolute_tolerance": 1e-15,
+    "identity_counts_structures": "exact"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "campaign_id": "exp-003-v0-0-20261201t061536z",
+  "input_summary_sha256": "9d266cbfc983e9fb100434110bf404bbfad3fe239fd3df1b3a85a3c4d025e1d2",
+  "outputs": {
+    "redzone-time-rss-render.pdf": "6dc0873eecad0026eee7001e51fa3d5a0b1fad2e587089e0a4622e3c77d23f5c",
+    "redzone-time-rss.png": "0754769fcb3627eaf407fe48343ec8eef64eb6a2f33a0391dcf0c02bea0c9f1b",
+    "render.log": "a43f588f5e1fdb32a9520bd4c89f205f172d3a02ebdf21c0dd96f583399c389d"
+  },
+  "renderer": "ReportLab figure at 2x coordinates, PDF rasterized with macOS sips; original SVG retained",
+  "renderer_sha256": "318d12d746257de1b7581acdad750255219dd270b57c4c2b476bdad6adbf971e",
+  "svg_generator_sha256": "e55efcd1f681b604b5a6ac1d5cb9ddda9dbc30a353bbc6ddb8980b02ce21510e"
+}

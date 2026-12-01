@@ -1,0 +1,14 @@
+{
+  "campaign_id": "exp-003-v0-0-20261201t061536z",
+  "error_bars": "sample standard deviation of three independent VM-batch statistics",
+  "experiment_id": "exp-003",
+  "generator_sha256": "e55efcd1f681b604b5a6ac1d5cb9ddda9dbc30a353bbc6ddb8980b02ce21510e",
+  "input_summary_sha256": "9d266cbfc983e9fb100434110bf404bbfad3fe239fd3df1b3a85a3c4d025e1d2",
+  "outputs": {
+    "program-resources.csv": "8adc24949dd6c8ed95d011af5c3e089b3121c0dd8045df31cc8847d0b14a3363",
+    "redzone-time-rss.svg": "43c2c5aa7b532a78635769db6c8c6e47c406443fe9df09e998193dedbd28a5f2",
+    "suite-ratios.csv": "942b10f509dbd89a28102dd27dd3621822cd3d130a74f5629e4721bd72808ad4"
+  },
+  "reference": "fresh rz32 observations in this campaign; self-ratio = 1",
+  "rss_metric": "peak resident set size in KiB; not VmPeak"
+}

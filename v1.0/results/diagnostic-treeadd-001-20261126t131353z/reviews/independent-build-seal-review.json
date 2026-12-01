@@ -1,0 +1,96 @@
+{
+  "status": "pass",
+  "started_at_utc": "2026-11-26T14:05:41.312113+00:00",
+  "elapsed_seconds": 0.7734937500026717,
+  "source_lock_current_files_verified": 222,
+  "inspection_work_gate_evidence_files_rehashed": 18,
+  "inspection_gate_sha256": "65b7b60fa581342296fa8c776aa1c515c41ba4c7a704949dbd55198f54c4d7e4",
+  "same_frozen_contract_and_six_build_identities_across_inspection_and_three_batches": true,
+  "same_frozen_host_config_across_three_batches": true,
+  "runtime_probe_source_same_across_batches": true,
+  "ancillary_runtime_probe_executable_hashes": [
+    "41644e6adc38452ff51901fbd9a012998899a237e733ea2d0d72b378b9ad7b2a",
+    "4715ed8c23620cee3248d0eb307a427b7b2e88d3d80a965bad783bd08672cd81",
+    "6a6be7c768344df66fa6f1c82ead4818ae78807cdbd0269310e4ad5292e87291"
+  ],
+  "per_run": [
+    {
+      "run_id": "run-20261126t135040z-diagnostic-treeadd-001-a02",
+      "batch_slot": 0,
+      "status": "passed",
+      "outer_seal": {
+        "listed_files": 462,
+        "inventory_sha256": "9c9f951c89e884e2151136092623f82233dea9a6b5a8facf22bcbab393efeb84",
+        "all_hashes_and_membership_passed": true
+      },
+      "inner_seal": {
+        "listed_files": 432,
+        "inventory_sha256": "475ee3ad2ab6a5a049b5a40e84055e8f6e1ba3b26f3e86d6184184707a086a38",
+        "all_hashes_and_membership_passed": true
+      },
+      "counts": {
+        "build_metadata": 6,
+        "object_metadata": 18,
+        "artifact_bytes_rehashed": 24,
+        "runtime_reuse_pairs": 2
+      },
+      "contract_sha256": "9872e9fedf7f8c30e189b487a20be7f6fbc2bf2d4846a9e1fe304929dc528c0f",
+      "runtime_interposition_and_options": "passed",
+      "retained_binary_bytes": 0,
+      "binary_digest_scope": "Sealed guest-computed binary/object hashes and measured-record bindings; raw executable/object files are not separately retained in the exported text-artifact evidence."
+    },
+    {
+      "run_id": "run-20261126t135248z-diagnostic-treeadd-001-a03",
+      "batch_slot": 1,
+      "status": "passed",
+      "outer_seal": {
+        "listed_files": 462,
+        "inventory_sha256": "4a344ee5c2ff28a92e59b05131533b2d67919bb6af9c602637cea8d1384482f8",
+        "all_hashes_and_membership_passed": true
+      },
+      "inner_seal": {
+        "listed_files": 432,
+        "inventory_sha256": "12f5589c30f4ccd433476ee9add37e7f0cdea299d5c338efac15cf73312bfaa2",
+        "all_hashes_and_membership_passed": true
+      },
+      "counts": {
+        "build_metadata": 6,
+        "object_metadata": 18,
+        "artifact_bytes_rehashed": 24,
+        "runtime_reuse_pairs": 2
+      },
+      "contract_sha256": "9872e9fedf7f8c30e189b487a20be7f6fbc2bf2d4846a9e1fe304929dc528c0f",
+      "runtime_interposition_and_options": "passed",
+      "retained_binary_bytes": 0,
+      "binary_digest_scope": "Sealed guest-computed binary/object hashes and measured-record bindings; raw executable/object files are not separately retained in the exported text-artifact evidence."
+    },
+    {
+      "run_id": "run-20261126t135448z-diagnostic-treeadd-001-a04",
+      "batch_slot": 2,
+      "status": "passed",
+      "outer_seal": {
+        "listed_files": 462,
+        "inventory_sha256": "65f847696e251c5956e02c5d18017d3cfed29296de01409948972f0cc7ace40a",
+        "all_hashes_and_membership_passed": true
+      },
+      "inner_seal": {
+        "listed_files": 432,
+        "inventory_sha256": "4c06589b29f191ffef722fbf0f36fb8e5873ef5dab343c3e87c2d28dc9754602",
+        "all_hashes_and_membership_passed": true
+      },
+      "counts": {
+        "build_metadata": 6,
+        "object_metadata": 18,
+        "artifact_bytes_rehashed": 24,
+        "runtime_reuse_pairs": 2
+      },
+      "contract_sha256": "9872e9fedf7f8c30e189b487a20be7f6fbc2bf2d4846a9e1fe304929dc528c0f",
+      "runtime_interposition_and_options": "passed",
+      "retained_binary_bytes": 0,
+      "binary_digest_scope": "Sealed guest-computed binary/object hashes and measured-record bindings; raw executable/object files are not separately retained in the exported text-artifact evidence."
+    }
+  ],
+  "auditor_correction": "a01 normalized a relative baseline -o incorrectly; a02 treated the runtime probe executable digest as a source digest. a03 additionally required ancillary help-probe executable identity across runs, which is outside the frozen benchmark contract and uses run-specific source paths. a04 checks that probe source is identical and each actual help output matches its requested/observed record, while all benchmark binary/object/IR identity checks remain enforced. Earlier reviewer scripts/logs retained; no experimental file changed.",
+  "scope": "Independent read-only seal/source/build/IR/object-reuse/config/runtime-binding audit. No sample statistics recomputed. No compiler, VM, benchmark or network run.",
+  "blockers": []
+}

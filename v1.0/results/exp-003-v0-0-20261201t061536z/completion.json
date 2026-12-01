@@ -1,0 +1,16 @@
+{
+  "audit_exit": 0,
+  "campaign_id": "exp-003-v0-0-20261201t061536z",
+  "cumulative_seconds": 655.7953935,
+  "experiment_id": "exp-003",
+  "finished_at": "2026-12-01T06:26:22.794299+00:00",
+  "prior_preflight_seconds": 120,
+  "run_ids": [
+    "run-20261201t061727z-exp-003-a01",
+    "run-20261201t062029z-exp-003-a02",
+    "run-20261201t062326z-exp-003-a03"
+  ],
+  "started_at": "2026-12-01T06:17:27.016584+00:00",
+  "status": "complete",
+  "summary_sha256": "9d266cbfc983e9fb100434110bf404bbfad3fe239fd3df1b3a85a3c4d025e1d2"
+}

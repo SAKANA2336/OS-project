@@ -1,0 +1,39 @@
+{
+  "kind": "mocked_host_initializer_unit_checks",
+  "actual_project_modified": false,
+  "vm_started": false,
+  "checks": [
+    {
+      "name": "remote_refusal",
+      "passed": true
+    },
+    {
+      "name": "create_only_initial_run",
+      "passed": true
+    },
+    {
+      "name": "nonterminal_active_refused_even_explicit_parent",
+      "passed": true
+    },
+    {
+      "name": "budget_origin_inherited",
+      "passed": true
+    },
+    {
+      "name": "source_change_refused",
+      "passed": true
+    },
+    {
+      "name": "expired_budget_refused",
+      "passed": true
+    },
+    {
+      "name": "failed_initialization_terminal_hash_inventory",
+      "passed": true
+    },
+    {
+      "name": "old_run_snapshot_preserved",
+      "passed": true
+    }
+  ]
+}

@@ -3,14 +3,14 @@
 | Field | Value |
 | --- | --- |
 | Controlled object | `report` |
-| Version | `v0.2` |
-| Status | Draft, pending member review |
+| Version | `v0.4` |
+| Status | Prepared for v1.0 integrated delivery |
 | Freeze state | `not_frozen` |
-| Updated | 2026-11-29 (Asia/Shanghai) |
+| Updated | 2026-12-02 (UTC+08:00) |
 | Course | CS340 Research Paper Replication, AY2026-2027 |
 | Version archive | [Report revision history](VERSION_ARCHIVE.md) |
 
-This updated English draft includes the completed supplementary diagnostics and the user-confirmed contribution allocation. It remains unfrozen and pending final group review. The [PDF edition](output/pdf/asan-replication-report-v0.2.pdf) and [rebuild instructions](README.md) use this same source.
+This English edition integrates the completed formal experiments, supplementary diagnostics, the three-redzone time/peak-RSS extension and the confirmed contribution allocation for the v1.0 delivery package. The [PDF edition](output/pdf/asan-replication-report-v0.4.pdf) and [rebuild instructions](README.md) use this same source. Report integration does not imply that course submission, an administrative receipt or cross-machine human replay has occurred.
 
 ## 1. Introduction and claim
 
@@ -114,7 +114,9 @@ Most of the observed increase was already present with the ASan runtime linked t
 
 The ARM64 environment separately passed seven functional checks. The two environment checks establish behavior on their tested inputs and platforms. The claim that false positives never occur remains beyond the scope of these checks. [ARM64 validation record](../docs/arm64-formal-results.md)
 
-## 5. Extension
+## 5. Extension experiments
+
+### Original two-size time extension (exp-002)
 
 The extension asked whether a 64 B heap redzone increases wall-clock time relative to a 32 B heap redzone. Each pair ran the same ASan-instrumented binary and changed the configured minimum and maximum redzone together as one factor. Input, compiler, remaining runtime options and VM settings were held fixed. The three extension batches used fresh VMs and new measurements for both sizes. The primary statistic used the same per-program and per-batch aggregation as the main experiment. [Extension setup and evidence](../docs/arm64-formal-results.md)
 
@@ -129,14 +131,52 @@ Three batches completed, with 180 valid measurements and 36 warm-ups. The mean 6
 | treeadd | 1.075118× | 0.031249× |
 | tsp | 1.241720× | 0.003330× |
 
-The change varied by workload. Tsp showed the highest mean ratio and two program means were below 1.0. The primary extension result applies to wall-clock time at the two tested settings. Memory consumption and detection behavior were outside the measurements.
+The change varied by workload. Tsp showed the highest mean ratio and two program means were below 1.0. The primary extension result applies to wall-clock time at the two tested settings. Memory consumption and detection behavior were outside this original exp-002 campaign. The later, independent exp-003 campaign below measures peak RSS as well as time; its observations are not pooled with exp-002.
+
+### Three-size time and peak-RSS extension (exp-003)
+
+The supplementary resource question asked how fixed heap-redzone policies of 32, 64 and 128 B change wall-clock time and Linux peak resident memory. The new plan was frozen before its own sampling on December 1, 2026, after the earlier main and exp-002 outcomes were known. Three fresh independent ARM64 VM batches used the same six fixed Olden inputs and the same ASan binary per workload within each batch. Only the requested minimum/maximum redzone policy changed among arms; compiler flags, other runtime options, affinity, output validation and isolation stayed fixed. Each workload/arm/batch had one excluded warmup and five measurements, yielding **270 valid measured processes and 54 excluded warmups**, with no failed collection batch. This is an additional resource experiment, not a replacement for the original formal observations. [Exp-003 results and source evidence](../results/exp-003-v0-0-20261201t061536z/README.md)
+
+Peak RSS is `getrusage(RUSAGE_CHILDREN).ru_maxrss` in KiB from one target process per fresh timer invocation. A three-line, Linux-only output patch to the pinned LLVM timeit appends this value after the original wait/getrusage path without changing the wall-time boundary. In every batch, 16/64 MiB touched-memory controls and an exit-7 control passed before collection. Full timer source/patch hashes, effective runtime options, output/reference checks and inner/outer evidence seals were independently checked. Requested allocation-stack depth zero still resolves to effective depth one in the pinned runtime. Peak RSS is distinct from the paper's peak virtual memory (VmPeak).
+
+For each contrast, ratios divide the five-measurement arm means within workload and batch, average the six ratios equally, then report mean and sample SD across three batch aggregates (n=3). The 128/64 row is a descriptive secondary contrast. Relative change is 100 times (mean ratio minus one).
+
+| Redzone contrast | Runtime ratio | Runtime change | Peak RSS ratio | RSS change |
+| --- | ---: | ---: | ---: | ---: |
+| 64 / 32 B | 1.083094 +/- 0.006798x | +8.31% | 1.273750 +/- 0.000000x | +27.38% |
+| 128 / 32 B | 1.247833 +/- 0.019410x | +24.78% | 1.822781 +/- 0.000000x | +82.28% |
+| 128 / 64 B | 1.147281 +/- 0.007647x | +14.73% | 1.387413 +/- 0.000000x | +38.74% |
+
+Both primary contrasts (64/32 and 128/32) received `supported` for increases in suite-average time and peak RSS under their frozen directional rules. This is a suite-level verdict for these fixed policies, not a claim that every workload increases. The per-program means are heterogeneous: em3d and mst do not show the same time trend as the more responsive programs. The following tables report mean +/- sample SD of the three batch means; time is milliseconds, and memory is MiB (1024 KiB). Memory entries average per-process high-watermarks, rather than taking the campaign maximum.
+
+| Program | 32 B time, ms | 64 B time, ms | 128 B time, ms |
+| --- | ---: | ---: | ---: |
+| bisort | 627.353 +/- 14.376 | 678.313 +/- 27.547 | 779.860 +/- 58.526 |
+| em3d | 3131.227 +/- 95.503 | 3093.287 +/- 120.825 | 3061.427 +/- 46.747 |
+| mst | 60.860 +/- 2.284 | 60.360 +/- 0.327 | 60.033 +/- 0.964 |
+| perimeter | 303.147 +/- 6.967 | 335.680 +/- 7.521 | 401.120 +/- 12.578 |
+| treeadd | 621.513 +/- 18.216 | 679.080 +/- 48.575 | 951.113 +/- 44.171 |
+| tsp | 638.107 +/- 2.004 | 789.913 +/- 4.547 | 910.407 +/- 38.853 |
+
+| Program | 32 B peak RSS, MiB | 64 B peak RSS, MiB | 128 B peak RSS, MiB |
+| --- | ---: | ---: | ---: |
+| bisort | 40.375 +/- 0.000 | 58.375 +/- 0.000 | 94.375 +/- 0.000 |
+| em3d | 58.875 +/- 0.000 | 58.875 +/- 0.000 | 59.375 +/- 0.000 |
+| mst | 36.250 +/- 0.000 | 36.200 +/- 0.000 | 36.125 +/- 0.000 |
+| perimeter | 124.500 +/- 0.000 | 172.500 +/- 0.000 | 268.500 +/- 0.000 |
+| treeadd | 292.375 +/- 0.000 | 436.375 +/- 0.000 | 724.375 +/- 0.000 |
+| tsp | 112.500 +/- 0.000 | 148.500 +/- 0.000 | 220.500 +/- 0.000 |
+
+The three batch RSS means are identical at the recorded precision, giving sample SD=0 for suite RSS ratios. Across 15 measured processes per workload/arm, 17 of 18 conditions have one recorded RSS value; mst/64 B has 36992 and 37120 KiB with equal counts in each batch, so its batch means are also equal. Distinct timestamps, raw time/CPU/RSS tuples, fresh VM/build paths and the touched-memory controls support independent execution. This observation does not establish zero uncertainty outside the fixed environment, or a universal measurement granularity. [RSS repeatability audit](../results/exp-003-v0-0-20261201t061536z/verification/rss-repeatability-audit.json)
+
+The curves describe these three requested fixed policies, which differ from adaptive modern defaults. They do not establish a linear cost law, an optimal redzone size, isolated allocator/cache mechanisms or detection benefits. No detection-distance experiment was run. The original exp-001/exp-002 statistics, verdicts and raw evidence remain unchanged. The [curve, per-program CSV and suite CSV](../results/exp-003-v0-0-20261201t061536z/README.md) and the independent analyzer preserve full-precision values.
 
 ## 6. Conclusion
 
 Sensitivity analysis shows that the direction of the six-program aggregate remains above one under every single-program omission, while its magnitude depends on suite composition. The separate mst diagnostic does not support a simple monotonic scale explanation. The treeadd diagnostic locates most extra time in construction and shows a large combined runtime-linked effect. These findings narrow the local explanation without attributing the gap from the paper to one cause.
 
 
-The formal runs reproduce the direction of Figure 2 on the specified Olden workloads with a newer compiler and an ARM64 VM. Enabling ASan increased the mean wall-clock ratio in every batch. The measured 2.270457× and the paper's 1.73× describe different experimental settings. In the extension, the equal-weight mean of the per-program 64 B/32 B runtime ratios was 1.079945, corresponding to about 7.99% above one. Both results can be recomputed from their individual timing records.
+The formal runs reproduce the direction of Figure 2 on the specified Olden workloads with a newer compiler and an ARM64 VM. Enabling ASan increased the mean wall-clock ratio in every batch. The measured 2.270457× and the paper's 1.73× describe different experimental settings. In the extension, the equal-weight mean of the per-program 64 B/32 B runtime ratios was 1.079945, corresponding to about 7.99% above one. Both results can be recomputed from their individual timing records. The independent three-policy resource extension found suite-average time/RSS ratios of 1.083094/1.273750 for 64/32 B and 1.247833/1.822781 for 128/32 B. The larger requested redzones increased aggregate resource cost in this environment, with workload-dependent responses. These findings do not measure detection improvements or reproduce the paper's VmPeak result.
 
 ## References
 
@@ -148,28 +188,36 @@ The formal runs reproduce the direction of Figure 2 on the specified Olden workl
 
 | Member | Student ID | Recorded contributions |
 | --- | --- | --- |
-| Zhang Hanyang | 1240036026 | Project governance and dual-workspace setup; ARM64 main replication experiment; discrepancy analysis and supplementary mst/treeadd diagnostics; heap-redzone extension experiment; presentation planning and materials. |
+| Zhang Hanyang | 1240036026 | Project governance and dual-workspace setup; ARM64 main replication experiment; discrepancy analysis and supplementary mst/treeadd diagnostics; original 32/64 B and later 32/64/128 B time/peak-RSS redzone experiments; presentation planning and materials; reproduction-package integration and maintenance; final report integration. |
 | Wang Bowen | 1240026080 | x86_64 LLVM Olden pilot, source and evidence handoff, and member records. |
 | Cheng Haoyang | 1240026250 | Independent environment rebuilding, earlier x86_64 runtime, memory and functional measurements, and claim registration. |
 | Chen Zhuokang | 1240026110 | Candidate claims, early experiment plans and the original report draft. |
 
-The user explicitly confirmed Zhang Hanyang's four experiment/presentation scopes on 2026-11-29. Names are transliterated here for the English report; the [contribution register](../docs/CONTRIBUTIONS.md) preserves official Chinese names, account mappings and historical corrections. Earlier members' distinct experiments, proposals and drafting remain separately credited. This statement records contribution allocation and does not rewrite Git authorship.
+The user confirmed Zhang Hanyang's experiment/presentation allocation on November 29 and additionally confirmed responsibility for exp-003, updated reproduction-package maintenance and final report integration on December 2, 2026. The [contribution register](../docs/CONTRIBUTIONS.md) records the account mappings and historical attribution corrections. Earlier members' distinct experiments, proposals and original drafting remain separately credited. The report uses English transliterations and student IDs. This statement records actual contribution allocation; it neither assigns percentages nor rewrites Git authorship.
 
 ## AI usage
 
-AI assistance was used for planning, implementation, debugging, statistical calculations, drafting, translation, report generation and presentation materials. Machine-readable outputs and recorded commands support the numerical results; human contribution ownership is recorded separately. Original formal statistics and the supplementary analyses were independently checked against their per-batch records. The updated report source, evidence bindings, PDF builder and validation receipt are versioned. Final group review of the report and AI-use wording remains pending.
+AI assistance was used for planning, implementation, debugging, statistical calculations, drafting, translation, report generation and presentation materials. Machine-readable outputs and recorded commands support the numerical results; human contribution ownership is recorded separately. Original formal statistics and the supplementary analyses were independently checked against their per-batch records. The updated report source, evidence bindings, PDF builder and validation receipt are versioned. Human review of the report and AI-use wording remains a group responsibility; no unrecorded review is asserted.
 
 ## Reproduction and evidence
 
-Run `python3 scripts/verify-arm64-formal-results.py` from the repository root to verify the published formal CSVs and recompute both headline results. The [standalone source package](../docs/reproduction-package.md) documents fresh-machine acquisition and main collection. It passed a separate same-host clean acceptance of three batches (2.273131x +/- 0.006420x); those observations are not pooled with the formal campaign. Another member's cross-machine replay remains pending.
+The current [English-derived reproduction package](../docs/reproduction-package.md), version v0.3, is provided with the [root-level v1.0 delivery entry](../v1.0/README.md). It includes executable sources, locked workload metadata, licenses, numeric observations, results and English descriptions of the evidence. Files that already meet the English requirement may retain their bytes; files requiring translation or language-field repair are explicitly marked derivatives. Original measurement values, units, sample IDs, run IDs and analysis distinctions must remain unchanged.
 
-The [supplementary guide](../docs/supplementary-diagnostics.md) provides the focused source/evidence package and its offline checks. Complete local raw archives and their public subsets have distinct scopes. The [report evidence index](source/evidence-index-v0.2.json) binds selected report values to original logical paths and SHA-256 digests; diagnostic source paths are internal paths of the supplementary archive, rather than files assumed to exist at the release root. Raw run outputs, frozen plans and original verdicts remain unchanged.
+From a fresh extraction, `python3 -B scripts/recompute-delivery.py --root . --check-only` verifies current package members. Its documented reanalysis command writes to a new directory under `/tmp` and covers seven analyses without a VM or network: original main, exp-002, exp-003, sensitivity, MST, treeadd and independent clean-main. Types, IDs, counts and structures are exact; finite floats use relative tolerance 1e-12 and absolute tolerance 1e-15. The final English-derived package records its own validation, numeric-equivalence checks and member hashes in a [versioned receipt](../packages/reproduction-v0.3/validation.json). These checks concern the transformed delivery bytes and their calculations, not a claim that every original seal is enclosed.
 
-The [seven-module presentation materials](../presentation/README.md) include a figures-only PDF and a PDF with paired English narration. Their 16-page compilations are unabridged material collections. The [presentation plan](../presentation/PLAN.md) still requires timed selection, rehearsal and final delivery review.
+Fresh collection uses the staged `check`, `fetch`, `prepare`, `freeze`, `run` and `verify` commands in `scripts/asan-reproduce.py`, with new operator-approved budgets, assets, campaign IDs and runs. The supported host is Apple Silicon/macOS with Apple Virtualization.framework, Python >=3.9 and Xcode Command Line Tools; new main, exp-002 and exp-003 batches use the documented pinned guest environment. Historical decisions/configs are evidence, never a fresh execution grant. VM disks, downloaded checkout metadata, executables and credentials remain outside the source package. Network availability and pinned package availability are practical dependencies.
 
-## Items for final review
+A separate clean-main engineering acceptance completed three new batches on one host: 2.273131x +/- 0.006420x, 180 timings and 36 warmups. Those observations are not pooled with the original formal campaign. Another member's cross-machine human replay remains pending. The portable exp-003 adaptation has offline checks only; the original exp-003 campaign is the evidence for the measured resource results. The package's MST/treeadd collection sources retain their distinct historical scope, while its English-derived evidence path supports offline reanalysis.
 
-- Complete group review of the English draft, contribution statement and AI-use statement before final course submission.
-- Rehearse the presentation under the verified course time limit and confirm all members' participation.
-- Obtain the actual course group/repository registration receipt and complete another member's cross-machine replay.
-- Final delivery approval and the final `v1.0` tag remain separate steps.
+The [report evidence index](source/evidence-index-v0.4.json) binds the displayed statistics to original logical source paths and SHA-256 digests. Those original bindings can be checked against a complete local original-evidence directory. The public all-English archive is an English-derived evidence edition: translated text, repaired language fields, regenerated derived manifests or changed paths have new hashes. A derived or regenerated checksum inventory is not the original run seal. The package lineage/handling records identify source-to-derivative mappings and exclusions, including omitted personal-path diagnostics. Original and derived records must not be mixed when checking seals. [Evidence-handling guide](../docs/reproduction-evidence.md)
+
+This reporting revision changes no original measurement, scientific method, raw archive or verdict. Complete original sealed records remain outside the English-only delivery where needed; the current report states their limits rather than claiming the public derivative provides byte-identical archival recovery. Numeric reanalysis establishes consistency of reported calculations within its declared scope, not independent experimental repetition or a universal integrity guarantee.
+
+The final presentation entry is [group6 v0.5](../v1.0/presentation/group6.pptx), an 18-slide deck including the new resource table and curve, with a [matching PDF](../v1.0/presentation/group6.pdf). The integrated delivery uses only the selected current deck and its matching export, rather than the earlier module compilations. Presentation content is distinct from evidence of live rehearsal or participation.
+
+## Remaining administration and independent validation
+
+- Course group/repository registration requires an actual receipt; this report does not assert one was obtained.
+- Another member's cross-machine replay and recorded final human review are not established by the local automated checks.
+- Rehearsal and course submission are group activities, separate from this integrated artifact.
+- The final Git release tag requires the explicit authorization and verified delivery conditions in the project rules.

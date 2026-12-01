@@ -1,0 +1,6 @@
+test_isolation_refusals_snapshots_budget_and_failure_inventory (test_init_arm64_vm.InitializationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.032s
+
+OK

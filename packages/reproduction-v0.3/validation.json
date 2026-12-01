@@ -1,0 +1,111 @@
+{
+  "archive_bytes": 13338270,
+  "archive_sha256": "06622ed89bdc28a0015cbbba4817679b9c38453e0f299aef6b5f283cf9754eb2",
+  "cross_machine_replay": "pending",
+  "date": "2026-12-02 (UTC+08:00)",
+  "evidence_model": "english_derived",
+  "members": 17189,
+  "new_measurements": 0,
+  "offline_tests": {
+    "errors": 0,
+    "failures": 0,
+    "fresh_extraction": true,
+    "tests": 250
+  },
+  "original_seals_asserted": false,
+  "package_version": "v0.3",
+  "reanalysis": {
+    "analyses": [
+      {
+        "analysis": "main",
+        "excluded_warmups": 36,
+        "n_vm_batches": 3,
+        "run_ids": [
+          "run-20261118t170939z-exp-001-a01",
+          "run-20261118t171144z-exp-001-a02",
+          "run-20261118t171349z-exp-001-a03"
+        ],
+        "status": "matched",
+        "valid_measured_processes": 180
+      },
+      {
+        "analysis": "redzone-time",
+        "excluded_warmups": 36,
+        "n_vm_batches": 3,
+        "run_ids": [
+          "run-20261118t171710z-exp-002-a01",
+          "run-20261118t171927z-exp-002-a02",
+          "run-20261118t172144z-exp-002-a03"
+        ],
+        "status": "matched",
+        "valid_measured_processes": 180
+      },
+      {
+        "analysis": "redzone-resources",
+        "excluded_warmups": 54,
+        "n_vm_batches": 3,
+        "run_ids": [
+          "run-20261201t061727z-exp-003-a01",
+          "run-20261201t062029z-exp-003-a02",
+          "run-20261201t062326z-exp-003-a03"
+        ],
+        "status": "matched",
+        "valid_measured_processes": 270
+      },
+      {
+        "analysis": "clean-main",
+        "excluded_warmups": 36,
+        "n_vm_batches": 3,
+        "run_ids": [
+          "run-20261124t181411z-exp-001-a01",
+          "run-20261124t181552z-exp-001-a02",
+          "run-20261124t181731z-exp-001-a03"
+        ],
+        "status": "matched",
+        "valid_measured_processes": 180
+      },
+      {
+        "analysis": "mst",
+        "excluded_warmups": 18,
+        "n_vm_batches": 3,
+        "run_ids": [
+          "run-20261126t060655z-diagnostic-mst-scaling-001-a04",
+          "run-20261126t060856z-diagnostic-mst-scaling-001-a05",
+          "run-20261126t061103z-diagnostic-mst-scaling-001-a06"
+        ],
+        "status": "matched",
+        "valid_measured_processes": 90
+      },
+      {
+        "analysis": "treeadd",
+        "excluded_warmups": 9,
+        "n_vm_batches": 3,
+        "run_ids": [
+          "run-20261126t135040z-diagnostic-treeadd-001-a02",
+          "run-20261126t135248z-diagnostic-treeadd-001-a03",
+          "run-20261126t135448z-diagnostic-treeadd-001-a04"
+        ],
+        "status": "matched",
+        "valid_measured_processes": 45
+      },
+      {
+        "analysis": "sensitivity",
+        "new_measurements": 0,
+        "status": "matched"
+      }
+    ],
+    "comparison": "Exact types, structures, IDs and counts; finite floats rel_tol=1e-12, abs_tol=1e-15.",
+    "evidence_model": "english_derived",
+    "limits": "Does not re-establish original archive seals, execution authorization or historical source/plan hash chains after translation.",
+    "new_measurements": 0,
+    "original_byte_measurement_files_checked": 9300,
+    "original_seals_asserted": false,
+    "package_manifest_sha256": "b7934388780ca77d808cafa858755fda0fba3e81f25c4d84d787329b6813ecc9",
+    "package_members_checked": 17188,
+    "scope": "Derived-file and unchanged measurement evidence validation; original full seals remain outside this English package.",
+    "status": "passed"
+  },
+  "semantic_language_scan": "All UTF-8,decoded JSON/Python literals and retained serial text are English;no embedded original-language archives.",
+  "status": "passed",
+  "translation_scope": "Original English measurement/command/output bytes retained;translated context and omitted nonessential narratives/encoded duplicates are mapped by source and derivative hashes."
+}

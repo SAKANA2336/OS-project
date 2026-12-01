@@ -1,0 +1,7 @@
+{
+  "command": "python3 -B -m unittest discover -s tests -p test_run_treeadd_diagnostic.py",
+  "exit_code": 0,
+  "elapsed_seconds": 0.2192981250009325,
+  "stdout": "",
+  "stderr": ".....................\n----------------------------------------------------------------------\nRan 21 tests in 0.024s\n\nOK\n"
+}

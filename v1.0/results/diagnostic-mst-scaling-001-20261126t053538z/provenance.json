@@ -1,0 +1,190 @@
+{
+  "analysis_script_sha256": "d88f23b6af233c7c4951392f5a008233664e3f1f3f93b968cf8ced7c6c7449f7",
+  "created_at_utc": "2026-11-26T06:14:07.913680+00:00",
+  "python_version": "3.12.14",
+  "campaign_id": "mst-scaling-20261126t053538z",
+  "source_runs": [
+    {
+      "run_id": "run-20261126t060655z-diagnostic-mst-scaling-001-a04",
+      "batch_slot": 0,
+      "outer_seal": {
+        "sha256": "492c938389873748ef642418cc85fc9bfd7b8b8bfcef12da0d19923bf908b070",
+        "files_checked": 472
+      },
+      "guest_seal": {
+        "sha256": "c29ce7e5205bdffee1a1bbf55ce64a294a8600b0cfbe8d6876fd349fe6a17350",
+        "files_checked": 443
+      },
+      "records_sha256": "5d40834ef8409cf63fc584c35143c73a2be4f807b2805be01b0e7720c5f1b97b",
+      "host_manifest_sha256": "e164335b19e1c575df522b5c297de91b306de93deaa0b5c152a8fa956e09fa1e",
+      "host_config_sha256": "1adc4bfb906d8156bb9b4f82c9eca60c327033eb6d4b579af2e0a295cb095a12",
+      "host_verifier_files_checked": 443,
+      "runtime_hashes": {
+        "scripts/run-mst-scaling.py": "1baa7a1f61b7f2440d13b5bf257aa9c5ab054d977ee18786c9c8be10c1956cad",
+        "scripts/llvm-asan-mst-scaling.py": "12bba72ad64be148e071dd5eedbf3d180c49a01119b0b16e100b38f348f55b78",
+        "scripts/run-arm64-pilot.py": "e5a32412faab685ec031bfa214eea59145fc9359d2ed9ad0e65ccb04135ec1b4",
+        "scripts/run-arm64-formal.py": "18405952d71f842320d09111d95a6ab086cf071a44cab37b044053bf51816106",
+        "scripts/llvm-asan.py": "203f54943b80568eaa6aa136d22fd62b11a0f57c7b5d72b1bce09df8d6cc28d6",
+        "scripts/llvm-asan-formal.py": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a",
+        "run-mst-scaling.py": "1baa7a1f61b7f2440d13b5bf257aa9c5ab054d977ee18786c9c8be10c1956cad",
+        "llvm-asan-mst-scaling.py": "12bba72ad64be148e071dd5eedbf3d180c49a01119b0b16e100b38f348f55b78",
+        "run-arm64-pilot.py": "e5a32412faab685ec031bfa214eea59145fc9359d2ed9ad0e65ccb04135ec1b4",
+        "run-arm64-formal.py": "18405952d71f842320d09111d95a6ab086cf071a44cab37b044053bf51816106",
+        "llvm-asan.py": "203f54943b80568eaa6aa136d22fd62b11a0f57c7b5d72b1bce09df8d6cc28d6",
+        "llvm-asan-formal.py": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a"
+      },
+      "oracle_manifest_sha256": "5f209ca39df34ef4ca6dcfa30bf36410501170ed0c9084966ea1fa817e7b11cd",
+      "source_commit": "72a946a42cbce06afef68b2326ff6c3869d09799",
+      "plan_sha256": "6cde0d75337b57b04c2ae0bbaf861db9b45ab3f2cd08f1b645a4c6043707fa01",
+      "decision_sha256": "6248ce21a5565da0664d1f9642a2bdc4096105d56d57f33eba5119069dcc396b",
+      "readiness_run_id": "run-20261126t060330z-diagnostic-mst-scaling-001-a03",
+      "readiness_manifest_sha256": "23bc2a189c49d5c48a66ad14f8fa86c5da99477ab1d9161e6efc1b71aa3f0121"
+    },
+    {
+      "run_id": "run-20261126t060856z-diagnostic-mst-scaling-001-a05",
+      "batch_slot": 1,
+      "outer_seal": {
+        "sha256": "c8f32e44b778c4764ae2fb030bd49f67ee486905f2d90aa43dab2c59eeabde7c",
+        "files_checked": 472
+      },
+      "guest_seal": {
+        "sha256": "73f80af24039a855bfcc7da44335d613981b1b27b8d08ff91b3e0e3a129994aa",
+        "files_checked": 443
+      },
+      "records_sha256": "634d78fef71e987e48cfbe8ba0020cbba216d2de8c42b101a3c0c77f9fdbdc4c",
+      "host_manifest_sha256": "37259f44502bc8651ce7949faaaa7cd120135be10812b4520ff06ede42b9ecca",
+      "host_config_sha256": "1adc4bfb906d8156bb9b4f82c9eca60c327033eb6d4b579af2e0a295cb095a12",
+      "host_verifier_files_checked": 443,
+      "runtime_hashes": {
+        "scripts/run-mst-scaling.py": "1baa7a1f61b7f2440d13b5bf257aa9c5ab054d977ee18786c9c8be10c1956cad",
+        "scripts/llvm-asan-mst-scaling.py": "12bba72ad64be148e071dd5eedbf3d180c49a01119b0b16e100b38f348f55b78",
+        "scripts/run-arm64-pilot.py": "e5a32412faab685ec031bfa214eea59145fc9359d2ed9ad0e65ccb04135ec1b4",
+        "scripts/run-arm64-formal.py": "18405952d71f842320d09111d95a6ab086cf071a44cab37b044053bf51816106",
+        "scripts/llvm-asan.py": "203f54943b80568eaa6aa136d22fd62b11a0f57c7b5d72b1bce09df8d6cc28d6",
+        "scripts/llvm-asan-formal.py": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a",
+        "run-mst-scaling.py": "1baa7a1f61b7f2440d13b5bf257aa9c5ab054d977ee18786c9c8be10c1956cad",
+        "llvm-asan-mst-scaling.py": "12bba72ad64be148e071dd5eedbf3d180c49a01119b0b16e100b38f348f55b78",
+        "run-arm64-pilot.py": "e5a32412faab685ec031bfa214eea59145fc9359d2ed9ad0e65ccb04135ec1b4",
+        "run-arm64-formal.py": "18405952d71f842320d09111d95a6ab086cf071a44cab37b044053bf51816106",
+        "llvm-asan.py": "203f54943b80568eaa6aa136d22fd62b11a0f57c7b5d72b1bce09df8d6cc28d6",
+        "llvm-asan-formal.py": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a"
+      },
+      "oracle_manifest_sha256": "5f209ca39df34ef4ca6dcfa30bf36410501170ed0c9084966ea1fa817e7b11cd",
+      "source_commit": "72a946a42cbce06afef68b2326ff6c3869d09799",
+      "plan_sha256": "6cde0d75337b57b04c2ae0bbaf861db9b45ab3f2cd08f1b645a4c6043707fa01",
+      "decision_sha256": "6248ce21a5565da0664d1f9642a2bdc4096105d56d57f33eba5119069dcc396b",
+      "readiness_run_id": "run-20261126t060330z-diagnostic-mst-scaling-001-a03",
+      "readiness_manifest_sha256": "23bc2a189c49d5c48a66ad14f8fa86c5da99477ab1d9161e6efc1b71aa3f0121"
+    },
+    {
+      "run_id": "run-20261126t061103z-diagnostic-mst-scaling-001-a06",
+      "batch_slot": 2,
+      "outer_seal": {
+        "sha256": "72fea2b340030da51f9b76babf0f7e1a7e8bd900872d77c166fb943c629c7400",
+        "files_checked": 472
+      },
+      "guest_seal": {
+        "sha256": "72e00066935b63629699e82a388c180aac2a06e19bcb7f4f9111bf26e1508402",
+        "files_checked": 443
+      },
+      "records_sha256": "6ef1169160fdc9acc0dd3acf90a2019ef0c363d97f604f07732609b937c35d1b",
+      "host_manifest_sha256": "52f0b54d192e7b1056053e10840d8e2771c1f3c9837354dee23347ea9ffe3689",
+      "host_config_sha256": "1adc4bfb906d8156bb9b4f82c9eca60c327033eb6d4b579af2e0a295cb095a12",
+      "host_verifier_files_checked": 443,
+      "runtime_hashes": {
+        "scripts/run-mst-scaling.py": "1baa7a1f61b7f2440d13b5bf257aa9c5ab054d977ee18786c9c8be10c1956cad",
+        "scripts/llvm-asan-mst-scaling.py": "12bba72ad64be148e071dd5eedbf3d180c49a01119b0b16e100b38f348f55b78",
+        "scripts/run-arm64-pilot.py": "e5a32412faab685ec031bfa214eea59145fc9359d2ed9ad0e65ccb04135ec1b4",
+        "scripts/run-arm64-formal.py": "18405952d71f842320d09111d95a6ab086cf071a44cab37b044053bf51816106",
+        "scripts/llvm-asan.py": "203f54943b80568eaa6aa136d22fd62b11a0f57c7b5d72b1bce09df8d6cc28d6",
+        "scripts/llvm-asan-formal.py": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a",
+        "run-mst-scaling.py": "1baa7a1f61b7f2440d13b5bf257aa9c5ab054d977ee18786c9c8be10c1956cad",
+        "llvm-asan-mst-scaling.py": "12bba72ad64be148e071dd5eedbf3d180c49a01119b0b16e100b38f348f55b78",
+        "run-arm64-pilot.py": "e5a32412faab685ec031bfa214eea59145fc9359d2ed9ad0e65ccb04135ec1b4",
+        "run-arm64-formal.py": "18405952d71f842320d09111d95a6ab086cf071a44cab37b044053bf51816106",
+        "llvm-asan.py": "203f54943b80568eaa6aa136d22fd62b11a0f57c7b5d72b1bce09df8d6cc28d6",
+        "llvm-asan-formal.py": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a"
+      },
+      "oracle_manifest_sha256": "5f209ca39df34ef4ca6dcfa30bf36410501170ed0c9084966ea1fa817e7b11cd",
+      "source_commit": "72a946a42cbce06afef68b2326ff6c3869d09799",
+      "plan_sha256": "6cde0d75337b57b04c2ae0bbaf861db9b45ab3f2cd08f1b645a4c6043707fa01",
+      "decision_sha256": "6248ce21a5565da0664d1f9642a2bdc4096105d56d57f33eba5119069dcc396b",
+      "readiness_run_id": "run-20261126t060330z-diagnostic-mst-scaling-001-a03",
+      "readiness_manifest_sha256": "23bc2a189c49d5c48a66ad14f8fa86c5da99477ab1d9161e6efc1b71aa3f0121"
+    }
+  ],
+  "fixed_condition_bindings": {
+    "source": {
+      "commit": "72a946a42cbce06afef68b2326ff6c3869d09799",
+      "sparse_directories": [
+        "cmake",
+        "tools",
+        "litsupport",
+        "MultiSource/Benchmarks/Olden"
+      ],
+      "tag": "llvmorg-18.1.3",
+      "url": "https://github.com/llvm/llvm-test-suite.git"
+    },
+    "sizes": [
+      1000,
+      1500,
+      2000
+    ],
+    "cc": "clang-18",
+    "cxx": "clang++-18",
+    "c_flags": "-O2 -g -fno-omit-frame-pointer -std=gnu89",
+    "cxx_flags": "-O2 -g -fno-omit-frame-pointer",
+    "asan_flags": "-fsanitize=address",
+    "asan_options": "detect_leaks=0:redzone=32:max_redzone=32:quarantine_size_mb=0:thread_local_quarantine_size_kb=0:malloc_context_size=0:detect_stack_use_after_return=0:halt_on_error=1:exitcode=86",
+    "expected_guest": {
+      "cmake_version": "3.28.3",
+      "compiler_version": "18.1.3",
+      "kernel_release": "6.8.0-147-generic",
+      "ninja_version": "1.11.1",
+      "packages_sha256": "f15305a128a316e4f4e428c42a7fce024818129af61bdcd7c912887defd51c89"
+    },
+    "limits": {
+      "build_jobs": 2,
+      "cpus": 2,
+      "memory": "2g",
+      "pids": 128,
+      "tmpfs": "768m"
+    },
+    "base_sha256": "9ee3ec2b474e96ab46a12eb6c70478f513ced8901132ebb91ba9db6cee024cbc",
+    "kernel_sha256": "ce78832564a2705c98d474fe487f11dbd6823eb0c5f5c162ebf1e760089b504f",
+    "initrd_sha256": "86e1b682fc0655e7b6d455c44f8ea2d7f0d35a8ff097e292da6ee46a206041fd",
+    "oracle_manifest_sha256": "5f209ca39df34ef4ca6dcfa30bf36410501170ed0c9084966ea1fa817e7b11cd",
+    "runtime_hashes": {
+      "scripts/run-mst-scaling.py": "1baa7a1f61b7f2440d13b5bf257aa9c5ab054d977ee18786c9c8be10c1956cad",
+      "scripts/llvm-asan-mst-scaling.py": "12bba72ad64be148e071dd5eedbf3d180c49a01119b0b16e100b38f348f55b78",
+      "scripts/run-arm64-pilot.py": "e5a32412faab685ec031bfa214eea59145fc9359d2ed9ad0e65ccb04135ec1b4",
+      "scripts/run-arm64-formal.py": "18405952d71f842320d09111d95a6ab086cf071a44cab37b044053bf51816106",
+      "scripts/llvm-asan.py": "203f54943b80568eaa6aa136d22fd62b11a0f57c7b5d72b1bce09df8d6cc28d6",
+      "scripts/llvm-asan-formal.py": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a",
+      "run-mst-scaling.py": "1baa7a1f61b7f2440d13b5bf257aa9c5ab054d977ee18786c9c8be10c1956cad",
+      "llvm-asan-mst-scaling.py": "12bba72ad64be148e071dd5eedbf3d180c49a01119b0b16e100b38f348f55b78",
+      "run-arm64-pilot.py": "e5a32412faab685ec031bfa214eea59145fc9359d2ed9ad0e65ccb04135ec1b4",
+      "run-arm64-formal.py": "18405952d71f842320d09111d95a6ab086cf071a44cab37b044053bf51816106",
+      "llvm-asan.py": "203f54943b80568eaa6aa136d22fd62b11a0f57c7b5d72b1bce09df8d6cc28d6",
+      "llvm-asan-formal.py": "220d0243ccc690b56233b9b407eae1e2de8d898e3f769c6d323731e28371177a"
+    },
+    "plan_sha256": "6cde0d75337b57b04c2ae0bbaf861db9b45ab3f2cd08f1b645a4c6043707fa01",
+    "decision_sha256": "6248ce21a5565da0664d1f9642a2bdc4096105d56d57f33eba5119069dcc396b",
+    "readiness_run_id": "run-20261126t060330z-diagnostic-mst-scaling-001-a03",
+    "readiness_manifest_sha256": "23bc2a189c49d5c48a66ad14f8fa86c5da99477ab1d9161e6efc1b71aa3f0121"
+  },
+  "readiness_used_only_as_bound_precondition": true,
+  "new_collection_by_this_script": false,
+  "source_mutations": false,
+  "numerical_comparison": {
+    "relative_tolerance": 1e-12,
+    "absolute_tolerance": 1e-15
+  },
+  "rebuild_command": "python3 -B scripts/analyze-mst-scaling.py --root <work-repository> --campaign-id <campaign> --output <new-result-directory> <three-sealed-new-run-paths>",
+  "output_hashes": {
+    "per-batch-size.csv": "f19e171370f82e06a879990bc69c845c67b3e9d25bf0029a7bf25537f169479f",
+    "per-size.csv": "cb9f851baf952b650486ff59b2be15b2cd51bd0cf47cb014b58b00bcb67625b4",
+    "summary.json": "c2ec4711311333e0b5de6cfbf2209e6be3be004841884432ac9b82fd020d4d9f",
+    "within-batch-arms.csv": "f836d97a40e5d57b221fbc41db9132acd84e93c731cd7b2eb034a3d3e61e2297"
+  }
+}

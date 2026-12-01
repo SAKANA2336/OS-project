@@ -1,0 +1,14 @@
+{
+  "completed_before_failure": [
+    "independent recomputation equal",
+    "figures and CSV",
+    "README result table",
+    "plan lifecycle closure",
+    "protocol index and D-038"
+  ],
+  "error": "KeyError: 'README.md' in preparation baseline",
+  "new_measurements": 0,
+  "raw_evidence_changed": false,
+  "recovery": "separate append-only record and current-README snapshot; no experiment rerun",
+  "status": "failed_documentation_finalization"
+}

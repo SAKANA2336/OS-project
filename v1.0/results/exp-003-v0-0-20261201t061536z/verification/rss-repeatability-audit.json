@@ -1,0 +1,259 @@
+{
+  "distinct_raw_time_cpu_rss_tuples": 324,
+  "distinct_start_timestamps": 324,
+  "interpretation": "RSS batch means are equal at recorded precision, giving SD=0. This does not establish zero uncertainty beyond the fixed workloads/environment. No universal 128-KiB resolution or cause is inferred.",
+  "measured_values_by_condition": {
+    "bisort/rz128": {
+      "n": 15,
+      "unique_kib": [
+        96640
+      ]
+    },
+    "bisort/rz32": {
+      "n": 15,
+      "unique_kib": [
+        41344
+      ]
+    },
+    "bisort/rz64": {
+      "n": 15,
+      "unique_kib": [
+        59776
+      ]
+    },
+    "em3d/rz128": {
+      "n": 15,
+      "unique_kib": [
+        60800
+      ]
+    },
+    "em3d/rz32": {
+      "n": 15,
+      "unique_kib": [
+        60288
+      ]
+    },
+    "em3d/rz64": {
+      "n": 15,
+      "unique_kib": [
+        60288
+      ]
+    },
+    "mst/rz128": {
+      "n": 15,
+      "unique_kib": [
+        36992
+      ]
+    },
+    "mst/rz32": {
+      "n": 15,
+      "unique_kib": [
+        37120
+      ]
+    },
+    "mst/rz64": {
+      "n": 15,
+      "unique_kib": [
+        36992,
+        37120
+      ]
+    },
+    "perimeter/rz128": {
+      "n": 15,
+      "unique_kib": [
+        274944
+      ]
+    },
+    "perimeter/rz32": {
+      "n": 15,
+      "unique_kib": [
+        127488
+      ]
+    },
+    "perimeter/rz64": {
+      "n": 15,
+      "unique_kib": [
+        176640
+      ]
+    },
+    "treeadd/rz128": {
+      "n": 15,
+      "unique_kib": [
+        741760
+      ]
+    },
+    "treeadd/rz32": {
+      "n": 15,
+      "unique_kib": [
+        299392
+      ]
+    },
+    "treeadd/rz64": {
+      "n": 15,
+      "unique_kib": [
+        446848
+      ]
+    },
+    "tsp/rz128": {
+      "n": 15,
+      "unique_kib": [
+        225792
+      ]
+    },
+    "tsp/rz32": {
+      "n": 15,
+      "unique_kib": [
+        115200
+      ]
+    },
+    "tsp/rz64": {
+      "n": 15,
+      "unique_kib": [
+        152064
+      ]
+    }
+  },
+  "sources": [
+    {
+      "readiness": {
+        "large_minus_small_minimum_kib": 32768,
+        "observations": {
+          "large": {
+            "exit": 0,
+            "maxrss_kib": 66688,
+            "real": 0.0235,
+            "sys": 0.0223,
+            "user": 0.001
+          },
+          "nonzero": {
+            "exit": 7,
+            "maxrss_kib": 17536,
+            "real": 0.0041,
+            "sys": 0.004,
+            "user": 0.0
+          },
+          "small": {
+            "exit": 0,
+            "maxrss_kib": 17536,
+            "real": 0.0038,
+            "sys": 0.0028,
+            "user": 0.0009
+          }
+        },
+        "passed": true,
+        "probe_sha256": "57e55a825439447794cedc9053b8447f974c27e21b54cf7a632dbd9b6fa9f67b",
+        "rss_lower_bound_tolerance_kib": 2048
+      },
+      "run_id": "run-20261201t061727z-exp-003-a01",
+      "timer_provenance": {
+        "binary_sha256": "1bf255fed692708c0f70f0dadb40c49c035e426caf6ded324e82f248db2d2514",
+        "collection": "getrusage(RUSAGE_CHILDREN)",
+        "derived_source_path": "provenance/timeit-rss.c",
+        "derived_source_sha256": "f28cc24bc7af611e47dc83d1a14387a91ee02eb717b9261677687b039bcb5042",
+        "metric": "ru_maxrss",
+        "original_source_path": "provenance/timeit-original.c",
+        "original_source_sha256": "377118d44722735cf4aa258bbd040e9f0984f7cf980a8cf20484733b76901d25",
+        "patch_line_endings": "LF normalized for review; source copies retain exact bytes",
+        "patch_path": "provenance/timeit-rss.patch",
+        "patch_sha256": "955096a8a1254f41c5470586b98adbdd69581f426884f9da27247a1c1a6b9d1f",
+        "scope": "one target process per fresh timer invocation",
+        "timing_boundary": "unchanged upstream fork/waitpid and sample_wall_time",
+        "unit": "KiB"
+      }
+    },
+    {
+      "readiness": {
+        "large_minus_small_minimum_kib": 32768,
+        "observations": {
+          "large": {
+            "exit": 0,
+            "maxrss_kib": 66688,
+            "real": 0.0187,
+            "sys": 0.0175,
+            "user": 0.001
+          },
+          "nonzero": {
+            "exit": 7,
+            "maxrss_kib": 17536,
+            "real": 0.0048,
+            "sys": 0.0038,
+            "user": 0.0009
+          },
+          "small": {
+            "exit": 0,
+            "maxrss_kib": 17536,
+            "real": 0.0037,
+            "sys": 0.0024,
+            "user": 0.0012
+          }
+        },
+        "passed": true,
+        "probe_sha256": "57e55a825439447794cedc9053b8447f974c27e21b54cf7a632dbd9b6fa9f67b",
+        "rss_lower_bound_tolerance_kib": 2048
+      },
+      "run_id": "run-20261201t062029z-exp-003-a02",
+      "timer_provenance": {
+        "binary_sha256": "1bf255fed692708c0f70f0dadb40c49c035e426caf6ded324e82f248db2d2514",
+        "collection": "getrusage(RUSAGE_CHILDREN)",
+        "derived_source_path": "provenance/timeit-rss.c",
+        "derived_source_sha256": "f28cc24bc7af611e47dc83d1a14387a91ee02eb717b9261677687b039bcb5042",
+        "metric": "ru_maxrss",
+        "original_source_path": "provenance/timeit-original.c",
+        "original_source_sha256": "377118d44722735cf4aa258bbd040e9f0984f7cf980a8cf20484733b76901d25",
+        "patch_line_endings": "LF normalized for review; source copies retain exact bytes",
+        "patch_path": "provenance/timeit-rss.patch",
+        "patch_sha256": "955096a8a1254f41c5470586b98adbdd69581f426884f9da27247a1c1a6b9d1f",
+        "scope": "one target process per fresh timer invocation",
+        "timing_boundary": "unchanged upstream fork/waitpid and sample_wall_time",
+        "unit": "KiB"
+      }
+    },
+    {
+      "readiness": {
+        "large_minus_small_minimum_kib": 32768,
+        "observations": {
+          "large": {
+            "exit": 0,
+            "maxrss_kib": 66688,
+            "real": 0.0222,
+            "sys": 0.021,
+            "user": 0.001
+          },
+          "nonzero": {
+            "exit": 7,
+            "maxrss_kib": 17536,
+            "real": 0.0043,
+            "sys": 0.0021,
+            "user": 0.0021
+          },
+          "small": {
+            "exit": 0,
+            "maxrss_kib": 17536,
+            "real": 0.0037,
+            "sys": 0.0024,
+            "user": 0.0012
+          }
+        },
+        "passed": true,
+        "probe_sha256": "57e55a825439447794cedc9053b8447f974c27e21b54cf7a632dbd9b6fa9f67b",
+        "rss_lower_bound_tolerance_kib": 2048
+      },
+      "run_id": "run-20261201t062326z-exp-003-a03",
+      "timer_provenance": {
+        "binary_sha256": "1bf255fed692708c0f70f0dadb40c49c035e426caf6ded324e82f248db2d2514",
+        "collection": "getrusage(RUSAGE_CHILDREN)",
+        "derived_source_path": "provenance/timeit-rss.c",
+        "derived_source_sha256": "f28cc24bc7af611e47dc83d1a14387a91ee02eb717b9261677687b039bcb5042",
+        "metric": "ru_maxrss",
+        "original_source_path": "provenance/timeit-original.c",
+        "original_source_sha256": "377118d44722735cf4aa258bbd040e9f0984f7cf980a8cf20484733b76901d25",
+        "patch_line_endings": "LF normalized for review; source copies retain exact bytes",
+        "patch_path": "provenance/timeit-rss.patch",
+        "patch_sha256": "955096a8a1254f41c5470586b98adbdd69581f426884f9da27247a1c1a6b9d1f",
+        "scope": "one target process per fresh timer invocation",
+        "timing_boundary": "unchanged upstream fork/waitpid and sample_wall_time",
+        "unit": "KiB"
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "analysis_id": "analysis-001",
+  "specification_sha256": "7182a85235eb82804a526cad465ae020d595d15e326b6496c2cef7b054f97821",
+  "builder_sha256": "3834bdcb544ee91a31daacdc26c93ad83161725cfcef3f9ad2cef1fdcb196586",
+  "inputs": [
+    {
+      "path": "experiments/exp-001/PLAN.md",
+      "sha256": "b8849f4fde807a86ad8933ef5dcf3bcda0ce7b1e5598681a3215cdebb26a7a0b",
+      "bytes": 11371
+    },
+    {
+      "path": "config/asan-exp-001-v0.2.json",
+      "sha256": "c472b1b02ebff48f076a9ce0896261aac69d52910bd6ef0e3fc9cff06e6e4fff",
+      "bytes": 6459
+    },
+    {
+      "path": "scripts/analyze-asan-formal.py",
+      "sha256": "f4121244ed7173c4e7a81949e0b94c12af177e686dbf5b277d2e755037729be8",
+      "bytes": 19714
+    },
+    {
+      "path": "results/exp-001-v0-2-20261118t170938z/summary.json",
+      "sha256": "eb28447ba05382968cf948c86ba1b2bd1127a56b548b880de5904c1624c8a353",
+      "bytes": 14091
+    },
+    {
+      "path": "results/exp-001-v0-2-20261118t170938z/completion.json",
+      "sha256": "830fb938f3af95dc442fd42dbee43257f0ff87f1dbc9a2c0ce8f33ed7da14893",
+      "bytes": 546
+    },
+    {
+      "path": "runs/run-20261118t170939z-exp-001-a01/SHA256SUMS.txt",
+      "sha256": "0272bdcb790d1408b34a15e750536b822666e67c4276ef7d21db02159b4babf3",
+      "bytes": 143516
+    },
+    {
+      "path": "runs/run-20261118t170939z-exp-001-a01/run-manifest.json",
+      "sha256": "3a221a187be7e44da1758ce86e90007b8a176d33b874bce991cb5361cb437787",
+      "bytes": 1152
+    },
+    {
+      "path": "runs/run-20261118t170939z-exp-001-a01/guest-evidence/data/run-20261118t170939z-exp-001-a01/SHA256SUMS.txt",
+      "sha256": "84c4d84aa2e79f076b6f2ca0538fc7d3d3dcb1ca1471c57bfd48e747e146ff9b",
+      "bytes": 96306
+    },
+    {
+      "path": "runs/run-20261118t170939z-exp-001-a01/guest-evidence/data/run-20261118t170939z-exp-001-a01/run-manifest.json",
+      "sha256": "1b44b6a7beed45ac850790b6e0fafa8a407ac4dc6fbcb6eb9882bbb45db2a314",
+      "bytes": 105272
+    },
+    {
+      "path": "runs/run-20261118t170939z-exp-001-a01/guest-evidence/data/run-20261118t170939z-exp-001-a01/metrics/records.json",
+      "sha256": "db41e66d70a33926d4735cb848849cacd763eab626eeb6328bc9f25727989787",
+      "bytes": 82672
+    },
+    {
+      "path": "runs/run-20261118t171144z-exp-001-a02/SHA256SUMS.txt",
+      "sha256": "49611133168ec0005a20b07604fe9429e426afb6a7df1e3fb77be615aff1409f",
+      "bytes": 143516
+    },
+    {
+      "path": "runs/run-20261118t171144z-exp-001-a02/run-manifest.json",
+      "sha256": "30813e5f876811ebc0c7c0e4d3b8de0f8f0ddea9c8cfd9dde09c0468218fbb58",
+      "bytes": 1152
+    },
+    {
+      "path": "runs/run-20261118t171144z-exp-001-a02/guest-evidence/data/run-20261118t171144z-exp-001-a02/SHA256SUMS.txt",
+      "sha256": "4300d37a3dc0f559283ab3325da44027e85b6e7124c3324e90c1e0e3a8452421",
+      "bytes": 96306
+    },
+    {
+      "path": "runs/run-20261118t171144z-exp-001-a02/guest-evidence/data/run-20261118t171144z-exp-001-a02/run-manifest.json",
+      "sha256": "a4cbcb399cc2e3cad661df0b19c94565f4c85cf35a6e613255227550313f13fe",
+      "bytes": 105278
+    },
+    {
+      "path": "runs/run-20261118t171144z-exp-001-a02/guest-evidence/data/run-20261118t171144z-exp-001-a02/metrics/records.json",
+      "sha256": "080dc404696f86905e63ce059a7a4c1de2558ba9a1f94d247dfd7f4707e27bac",
+      "bytes": 82679
+    },
+    {
+      "path": "runs/run-20261118t171349z-exp-001-a03/SHA256SUMS.txt",
+      "sha256": "adfb05529e03ead8d807c024be917259be73672858dbc1f96b1e01e02b595112",
+      "bytes": 143516
+    },
+    {
+      "path": "runs/run-20261118t171349z-exp-001-a03/run-manifest.json",
+      "sha256": "54d0dcf53f9763f9162b281c934f26a3ad69d4233a594a398ecc86ea0acdc575",
+      "bytes": 1152
+    },
+    {
+      "path": "runs/run-20261118t171349z-exp-001-a03/guest-evidence/data/run-20261118t171349z-exp-001-a03/SHA256SUMS.txt",
+      "sha256": "778c7dfe61179fac6a8cb5d2b7327ee2a2a7db1268be0e594f46ed4c13874be7",
+      "bytes": 96306
+    },
+    {
+      "path": "runs/run-20261118t171349z-exp-001-a03/guest-evidence/data/run-20261118t171349z-exp-001-a03/run-manifest.json",
+      "sha256": "e568a9d0f41f10a4a11f33cf1a25b63ea522c5d595892aab89de3ce359551a23",
+      "bytes": 105279
+    },
+    {
+      "path": "runs/run-20261118t171349z-exp-001-a03/guest-evidence/data/run-20261118t171349z-exp-001-a03/metrics/records.json",
+      "sha256": "7e3089557e991ba9d2b20970ff99befcceb5c7cce9495f8c3b1c620c2ca198f2",
+      "bytes": 82672
+    }
+  ],
+  "source_checks": "Original host and guest seals, timing/raw outputs, reference matches, execution order and frozen plan/config bindings revalidated by the unchanged formal auditor.",
+  "source_counts": {
+    "warmups": 36,
+    "measurements": 180,
+    "measured_pairs": 90
+  },
+  "python_version": "3.12.14",
+  "rebuild_command": "python3 -B scripts/analyze-main-sensitivity.py --output /tmp/main-sensitivity-recomputed",
+  "new_collection": false,
+  "source_mutations": false,
+  "outputs": [
+    "summary.json",
+    "prespecified.csv",
+    "leave-one-out.csv",
+    "program-batch-ratios.csv",
+    "source-audit.json"
+  ],
+  "output_hashes": {
+    "leave-one-out.csv": "4fbaf6eaa6f0e08b72f757e3a88d640c6e2a8c6feb717f448b6c581eae88cda8",
+    "prespecified.csv": "23e25dd23b36d10b4f3949ca34f1ce8a889be43d84d7fae42e5b6bda6a8ab5e4",
+    "program-batch-ratios.csv": "ed9c50ed26f1f82ecb7350d626ccc6d285e93eb4a1c07df00f210f3960a95787",
+    "source-audit.json": "5647f406fc9a905603f0ac842566fbca81a9025d06c2265ecddc42e7c24862f4",
+    "summary.json": "dc452f1b9cb10cfda202c05ffbdde38bb7672487e8ecf1050fb1b46fa09b427a"
+  }
+}

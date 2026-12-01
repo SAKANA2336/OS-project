@@ -1,0 +1,50 @@
+{
+  "kind": "post-run-resource-accounting",
+  "recorded_at": "2026-11-14T19:24:53.308011+00:00",
+  "accounting_method": "reconstructed from immutable acquisition receipts, guest RX counters, manifests and local file metadata; not a continuous utilisation trace",
+  "activity_budget_started_at": "2026-11-14T18:24:00Z",
+  "successful_guest_finished_at": "2026-11-14T18:57:53.636886+00:00",
+  "activity_budget_minutes": 90,
+  "host_asset_download_bytes": 580880364,
+  "a02_guest_nonloopback_rx_bytes": 27391439,
+  "a03_guest_nonloopback_rx_bytes": 104540657,
+  "known_host_download_plus_guest_rx_bytes": 712812460,
+  "download_budget_bytes": 6442450944,
+  "guest_rx_is_not_exact_package_payload": true,
+  "host_pressure_after_shutdown": {
+    "kern.memorystatus_vm_pressure_level": 1,
+    "normal": true
+  },
+  "task_vm_process_after_shutdown": "none observed by ps -axo pid=,comm= filter",
+  "per_attempt_disks": [
+    {
+      "run_id": "run-20261114t183201z-env-arm64-001-a01",
+      "status": "stopped",
+      "logical_bytes": 32212254720,
+      "filesystem_allocated_bytes": 2076180480,
+      "note": "APFS cloned blocks can be shared; allocation numbers must not be summed as unique physical storage."
+    },
+    {
+      "run_id": "run-20261114t185107z-env-arm64-001-a02",
+      "status": "failed",
+      "logical_bytes": 32212254720,
+      "filesystem_allocated_bytes": 2168389632,
+      "note": "APFS cloned blocks can be shared; allocation numbers must not be summed as unique physical storage."
+    },
+    {
+      "run_id": "run-20261114t185606z-env-arm64-001-a03",
+      "status": "passed",
+      "logical_bytes": 32212254720,
+      "filesystem_allocated_bytes": 2589708288,
+      "note": "APFS cloned blocks can be shared; allocation numbers must not be summed as unique physical storage."
+    }
+  ],
+  "limitations": [
+    "No continuous host CPU/memory peak trace was collected.",
+    "Final documentation and validation time also counts against the same activity budget.",
+    "No memory pressure wait interval was subtracted; wall-clock accounting is conservative."
+  ],
+  "record_verification_finished_at": "2026-11-14T19:35:52.256418+00:00",
+  "cumulative_conservative_wall_elapsed_seconds": 4312.256418,
+  "activity_budget_within_limit": true
+}

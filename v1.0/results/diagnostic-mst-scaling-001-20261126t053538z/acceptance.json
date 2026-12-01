@@ -1,0 +1,101 @@
+{
+  "kind": "terminal_data_acceptance",
+  "exact_version": "v0.0",
+  "status": "pass",
+  "campaign_id": "mst-scaling-20261126t053538z",
+  "accepted_at_utc": "2026-11-26T06:28:00.608311+00:00",
+  "analysis_run_id": "run-20261126t062117z-mst-scaling-analysis-001-a01",
+  "budget_accounting": {
+    "authoritative_terminal_receipt": true,
+    "earlier_budget_json": "Earlier checkpoint at analysis sealing; this receipt includes all subsequent lifecycle review and command-recalculation QA. Earlier sealed artifacts are not modified.",
+    "started_at": "2026-11-26T05:35:38+00:00",
+    "closed_at": "2026-11-26T06:28:00.608311+00:00",
+    "deadline_at": "2026-11-26T06:35:38+00:00",
+    "limit_seconds": 3600,
+    "conservative_total_wall_seconds": 3142.608311,
+    "remaining_seconds": 457.391689,
+    "all_waits_thinking_failures_and_QA_charged": true,
+    "reset_or_excluded_wait": false
+  },
+  "source_measurements": {
+    "independent_vm_batches": 3,
+    "valid_timings": 90,
+    "warmups_excluded": 18,
+    "failed_collection_attempts": 0,
+    "failed_readiness_attempts_retained": 2
+  },
+  "validation": {
+    "independent_source_seal_output_math_review": "pass",
+    "independent_decimal_statistical_review": "pass",
+    "engineering_review_and_30_tests": "pass",
+    "post_lifecycle_review": "pass",
+    "post_lifecycle_documented_recompute": "pass",
+    "byte_identical_core_data_outputs": 4,
+    "analysis_seal_files_checked": 17,
+    "protected_original_files_checked": 81,
+    "protected_original_files_changed": 0,
+    "git_diff_check_exit": 0,
+    "work_role_check_exit": 0
+  },
+  "current_plan": {
+    "version": "v0.4",
+    "sha256": "4796e3937f3b3f3c9880cee3e08811f00d50c9c198f4f360428cb50642d8349d"
+  },
+  "execution_plan": {
+    "version": "v0.3",
+    "sha256": "6cde0d75337b57b04c2ae0bbaf861db9b45ab3f2cd08f1b645a4c6043707fa01"
+  },
+  "protocol_index": {
+    "version": "v0.14",
+    "sha256": "0de3ea85afe6a2ebf98fa1589b9df8ef8017dc77ca29ce2ed0a24df039ad301b"
+  },
+  "configuration_archive": {
+    "sha256": "aa2fb3f64d2abedd90eb9b8841e3ccc7852a390f890f3794e02e2ad5e0124f23",
+    "effective_restoration_ref": "versions/execution-config-v0.3.json",
+    "applied_append_only_erratum": "erratum-001",
+    "original_entries_and_pre_erratum_snapshot_preserved": true,
+    "execution_config_bytes_unchanged": true
+  },
+  "sealed_analysis_bound_result_hashes": {
+    "summary.json": "c2ec4711311333e0b5de6cfbf2209e6be3be004841884432ac9b82fd020d4d9f",
+    "engineering-review.json": "1271a9ad30ecef3445ad1bac4add2bdd3cce04443a76fb57ecd49b645972e937",
+    "provenance.json": "13714c3e6625038053ab01fca861e470320e5f0281eb146cc60b2a79ca2991a6",
+    "within-batch-arms.csv": "f836d97a40e5d57b221fbc41db9132acd84e93c731cd7b2eb034a3d3e61e2297",
+    "interpretation.json": "52d64db11415890bf524fe0b69500ffd06568fa2b2758306ee1df5395ffab708",
+    "budget.json": "cc64383cee832cd8760bd731bcad56b9808d973efe9bd43a90d038a4780c153b",
+    "independent-analyzer-crosscheck.json": "5cca8d592e1f9003fdc61db5ca6b94b98cfce19cd166aebeae6ed539721e0188",
+    "per-size.csv": "cb9f851baf952b650486ff59b2be15b2cd51bd0cf47cb014b58b00bcb67625b4",
+    "statistical-review.json": "2fb0d81a456c1507dcb50d7fe88f7c4064a154bc602970f22567fbbb11ed1a66",
+    "per-batch-size.csv": "f19e171370f82e06a879990bc69c845c67b3e9d25bf0029a7bf25537f169479f",
+    "independent-source-review.json": "35f95c2866aa6a50b57c5aa29b0f294dc52ea17385ea679b2f0937c60f1ccbf2"
+  },
+  "subsequent_QA_file_hashes": {
+    "acceptance-review-a01.json": "b05e06d03037e5c6bfbe7f131b10f3df4e6e0b08f1ea2776472893d33b8f65bd",
+    "final-mst-acceptance-review-a02.json": "088ee902cacde082cec373bf1c650c5a40f6d64dd18eaaddb6e54205274e0c9d",
+    "post-lifecycle-recompute-review.json": "80453caa88ea34dc86cfcca51e0d06666cff1a6f201deae40cf03595f0acc231"
+  },
+  "accepted_file_hashes": {
+    "acceptance-review-a01.json": "b05e06d03037e5c6bfbe7f131b10f3df4e6e0b08f1ea2776472893d33b8f65bd",
+    "budget.json": "cc64383cee832cd8760bd731bcad56b9808d973efe9bd43a90d038a4780c153b",
+    "engineering-review.json": "1271a9ad30ecef3445ad1bac4add2bdd3cce04443a76fb57ecd49b645972e937",
+    "final-mst-acceptance-review-a02.json": "088ee902cacde082cec373bf1c650c5a40f6d64dd18eaaddb6e54205274e0c9d",
+    "independent-analyzer-crosscheck.json": "5cca8d592e1f9003fdc61db5ca6b94b98cfce19cd166aebeae6ed539721e0188",
+    "independent-source-review.json": "35f95c2866aa6a50b57c5aa29b0f294dc52ea17385ea679b2f0937c60f1ccbf2",
+    "interpretation.json": "52d64db11415890bf524fe0b69500ffd06568fa2b2758306ee1df5395ffab708",
+    "per-batch-size.csv": "f19e171370f82e06a879990bc69c845c67b3e9d25bf0029a7bf25537f169479f",
+    "per-size.csv": "cb9f851baf952b650486ff59b2be15b2cd51bd0cf47cb014b58b00bcb67625b4",
+    "post-lifecycle-recompute-review.json": "80453caa88ea34dc86cfcca51e0d06666cff1a6f201deae40cf03595f0acc231",
+    "provenance.json": "13714c3e6625038053ab01fca861e470320e5f0281eb146cc60b2a79ca2991a6",
+    "statistical-review.json": "2fb0d81a456c1507dcb50d7fe88f7c4064a154bc602970f22567fbbb11ed1a66",
+    "summary.json": "c2ec4711311333e0b5de6cfbf2209e6be3be004841884432ac9b82fd020d4d9f",
+    "within-batch-arms.csv": "f836d97a40e5d57b221fbc41db9132acd84e93c731cd7b2eb034a3d3e61e2297"
+  },
+  "scope": {
+    "data_and_analysis_only": true,
+    "new_figures_or_narration": false,
+    "module_3_4_changes": false,
+    "new_claim_verdict": null,
+    "new_git_commit_push_tag": false,
+    "further_sampling_authorized": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "within_adopted_budget",
+  "campaign_id": "mst-scaling-20261126t053538z",
+  "started_at": "2026-11-26T05:35:38+00:00",
+  "closed_at": "2026-11-26T06:21:18.682173+00:00",
+  "deadline_at": "2026-11-26T06:35:38+00:00",
+  "adopted_activity_limit_seconds": 3600,
+  "conservative_wall_elapsed_seconds": 2740.682173,
+  "remaining_seconds_at_close": 859.317827,
+  "accounting": "Entire wall interval conservatively charged, including all engineering, source/oracle checks, thinking, failed readiness attempts, retries, collection, shutdown and analysis/audit; no reset or excluded wait.",
+  "successful_collection_batches": 3,
+  "failed_collection_attempts": 0,
+  "readiness_attempts": 3,
+  "failed_readiness_host_validation": 2,
+  "no_new_download": true,
+  "no_further_sampling": true
+}

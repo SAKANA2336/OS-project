@@ -1,0 +1,104 @@
+{
+  "controlled_object_id": "treeadd-host-engineering-history",
+  "exact_version": "v0.0",
+  "recorded_at": "2026-11-26T14:04:21.628339+00:00",
+  "experiment_id": "diagnostic-treeadd-001",
+  "campaign_id": "treeadd-diagnostic-20261126t131353z",
+  "scope": "Host Python preparation before the first inspection VM; no benchmark, compiler or VM failure is attributed to these events. This record was assembled without rerunning tests or commands.",
+  "timestamp_policy": "Exact UTC timestamps for individual pre-VM engineering calls were not written to files. Event order below follows observed tool outputs; all precede run-20261126t133927z-diagnostic-treeadd-001-a01.",
+  "events": [
+    {
+      "order": 1,
+      "category": "verification_tool_failure",
+      "operation": "System python3 -m py_compile of staged host/run-treeadd-diagnostic.py",
+      "status": "failed",
+      "exit_code": 1,
+      "cause": "System Python3.9 attempted to create its default bytecode-cache directory outside the allowed writable roots. The failure occurred in py_compile cache-directory creation, not while parsing benchmark code.",
+      "observed_error_excerpt": "PermissionError: [Errno 1] Operation not permitted: <host-python-cache>/private",
+      "raw_log_file": null,
+      "evidence_source": "Observed tool-call traceback; its original stderr was not separately saved to a filesystem raw-log file. This sanitized structured account is retrospective, not a fabricated raw log.",
+      "correction": "Used the bundled Python runtime to compile the source bytes in memory with compile(..., mode=exec), avoiding cache writes.",
+      "resolution": "Syntax check printed syntax ok."
+    },
+    {
+      "order": 2,
+      "category": "synthetic_verification",
+      "operation": "Initial offline host unittest suite",
+      "status": "passed",
+      "tests": 20,
+      "reported_test_seconds": 0.027,
+      "raw_log_file": null,
+      "evidence_source": "Observed unittest tool output; no separate raw-log file was saved for this first pass."
+    },
+    {
+      "order": 3,
+      "category": "synthetic_fixture_failure",
+      "operation": "ActualNinjaFixtureTests.test_retained_real_ninja_link_and_fixed_postbuild added to the21-test suite",
+      "status": "failed",
+      "tests": 21,
+      "errors": 1,
+      "reported_test_seconds": 0.026,
+      "cause": "The test fixture derived the retained original build directory using parents[4] instead of parents[3]. That supplied the wrong binary parent to the strict fixed CMake post-build reference-copy guard.",
+      "observed_error_excerpt": "treeadd_host.DiagnosticError: Actual post-link reference-copy command differs",
+      "raw_log_file": null,
+      "evidence_source": "Observed full unittest traceback; the initial failing stderr was not redirected into a filesystem raw-log file. The recorded cause and excerpt preserve the observed failure without claiming an original file exists.",
+      "correction": "Changed only the fixture build-root ancestry index from parents[4] to parents[3]. The host link validator was not relaxed to make this fixture pass.",
+      "resolution": "All21 tests then passed in0.027s."
+    },
+    {
+      "order": 4,
+      "category": "test_harness_portability_and_privacy",
+      "operation": "Project-root and staged/installed host import resolution",
+      "status": "corrected_before_freeze",
+      "cause": "The draft test had a machine-specific default project root; installation also needed both a staged sibling host script and tests-to-scripts layout.",
+      "correction": "Use TREEADD_PROJECT_ROOT or discover the project root from cwd/file ancestors; choose staged sibling or installed ../scripts host path based on existence.",
+      "separate_observed_import_failure": false,
+      "evidence_source": "This was a proactive portability/privacy change. The visible tool history does not establish a separate Python import-path exception; the evidenced root-related test failure is the fixture ancestry error in event3."
+    },
+    {
+      "order": 5,
+      "category": "final_pre_vm_verification",
+      "operation": "Final offline21-test suite and in-memory Python syntax checks after final-ELF verifier integration",
+      "status": "passed",
+      "tests": 21,
+      "reported_test_seconds": 0.025,
+      "raw_log_file": "review-staging/host/tests-final.log",
+      "raw_log_sha256": "93ff3915b0957038d0a7b7988976009dc0c20b2fe1614632fb2384d0bf09283e",
+      "host_sha256": "c8f5722e9fd27d3dcab9ff4d8ce5f9cb8e71e2b75ed53b78d5d4d438e9bcda22",
+      "test_sha256": "77f20b1d8d27a3d39b6d3a994ac9f5d3606cecf2511decb9e08c37a12088f8a5"
+    }
+  ],
+  "durable_success_receipts": [
+    {
+      "logical_path": ".local/arm64-treeadd-diagnostic/treeadd-diagnostic-20261126t131353z/installed-test_run_treeadd_diagnostic.py.receipt.json",
+      "sha256": "7a4e63f96b564fb14783b1643fd2be4d8ec808991deaa420b79981a0eb223473",
+      "tests": 21,
+      "status": "pass"
+    },
+    {
+      "logical_path": ".local/arm64-treeadd-diagnostic/treeadd-diagnostic-20261126t131353z/installed-test_llvm_asan_treeadd.py.receipt.json",
+      "sha256": "772658597498d6734a25e4a82d76accb364310876e04100269a476e1a7bad69b",
+      "tests": 29,
+      "status": "pass"
+    },
+    {
+      "logical_path": ".local/arm64-treeadd-diagnostic/treeadd-diagnostic-20261126t131353z/installed-analysis-tests.receipt.json",
+      "sha256": "5c0b7c6b45650b905677d145eddaa2d15a8a7f9336568658cc751143d86044fe",
+      "tests": 15,
+      "status": "pass"
+    }
+  ],
+  "failure_accounting": {
+    "pre_vm_engineering_failures_evidenced": 2,
+    "failed_vm_runs": 0,
+    "separate_import_failure_not_evidenced": true,
+    "initial_failure_raw_file_gap": "The two pre-VM failing commands retained stderr in the tool conversation but were not initially redirected to raw files. This record states that limitation explicitly; tests-final.log contains only the final successful run.",
+    "no_reruns_for_this_record": true,
+    "shared_budget_reset": false
+  },
+  "post_collection_review_failure_reference": {
+    "logical_path": "review-staging/independent-engineering-review-a01.json",
+    "reason": "Separate later engineering-review attempt failed solely because sandbox denied ps. Its original structured failed receipt exists and was preserved; the subsequent final review passed after authorized read-only process inspection.",
+    "sha256": "5d9c5d0b982a493acf4e539ba85a4cf8453f2ba5c9dc4af9f5a204dcd51f003a"
+  }
+}

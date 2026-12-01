@@ -1,0 +1,4 @@
+analysis_id,analysis_status,excluded_program,mean_runtime_ratio,between_batch_sample_sd,n_vm_batches,absolute_shift_from_primary,relative_shift_from_primary_percent,all_batches_above_one,batch_0_runtime_ratio,batch_1_runtime_ratio,batch_2_runtime_ratio
+six-program-arithmetic,prespecified_primary,,2.2704567209159014,0.015097758809435247,3,0.0,0.0,True,2.27929042864134,2.2790558774609084,2.2530238566454566
+without-mst-arithmetic,prespecified_sensitivity,mst,2.363721932883452,0.015429853516632397,3,0.09326521196755033,4.1077731677671965,True,2.3655150065162047,2.3781769121080196,2.3474738800261306
+six-program-geometric,prespecified_sensitivity,,2.061309064883674,0.011018055689349018,3,-0.2091476560322274,-9.211699747699102,True,2.069515941395188,2.0656248269828894,2.0487864262729447

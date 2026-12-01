@@ -1,0 +1,339 @@
+{
+  "status": "passed_independent_source_and_math_audit",
+  "started_at": "2026-11-26T06:18:31.884379+00:00",
+  "finished_at": "2026-11-26T06:18:33.003897+00:00",
+  "elapsed_seconds": 1.1195540000007895,
+  "independent_method": "No project imports or new analyzer used. Direct raw timeit/JSON/CSV/complete-output/seal/CDB checks; arithmetic uses math.fsum and square-root of squared deviations divided by n-1.",
+  "counts": {
+    "source_files_verified": 222,
+    "independent_new_VM_batches": 3,
+    "measured_executions": 90,
+    "warmups_excluded": 18
+  },
+  "campaign_id": "mst-scaling-20261126t053538z",
+  "source_runs": [
+    {
+      "run_id": "run-20261126t060655z-diagnostic-mst-scaling-001-a04",
+      "batch_slot": 0,
+      "outer_seal": {
+        "files_checked": 472,
+        "seal_sha256": "492c938389873748ef642418cc85fc9bfd7b8b8bfcef12da0d19923bf908b070"
+      },
+      "inner_seal": {
+        "files_checked": 443,
+        "seal_sha256": "c29ce7e5205bdffee1a1bbf55ce64a294a8600b0cfbe8d6876fd349fe6a17350"
+      },
+      "manifest_sha256": "e164335b19e1c575df522b5c297de91b306de93deaa0b5c152a8fa956e09fa1e",
+      "config_sha256": "1adc4bfb906d8156bb9b4f82c9eca60c327033eb6d4b579af2e0a295cb095a12",
+      "CDB_translation_units": {
+        "baseline": 7,
+        "asan": 7
+      },
+      "CDB_common_signature_sha256": "f80b551eefb9b890c1193ee1232b8ea8e40636b6c6c5d609923051efc9c8efea",
+      "samples": 36,
+      "measured": 30,
+      "warmups": 6,
+      "normal_vm_poweroff": true,
+      "per_size": {
+        "1000": {
+          "baseline": 0.03336,
+          "asan": 0.0591,
+          "ratio": 1.7715827338129495,
+          "additional_seconds": 0.02574,
+          "paired_ratio_change_from_n1000": 0.0
+        },
+        "1500": {
+          "baseline": 0.21070000000000003,
+          "asan": 0.40920000000000006,
+          "ratio": 1.9420977693402943,
+          "additional_seconds": 0.19850000000000004,
+          "paired_ratio_change_from_n1000": 0.17051503552734482
+        },
+        "2000": {
+          "baseline": 0.18912,
+          "asan": 0.3352,
+          "ratio": 1.772419627749577,
+          "additional_seconds": 0.14608,
+          "paired_ratio_change_from_n1000": 0.0008368939366274475
+        }
+      }
+    },
+    {
+      "run_id": "run-20261126t060856z-diagnostic-mst-scaling-001-a05",
+      "batch_slot": 1,
+      "outer_seal": {
+        "files_checked": 472,
+        "seal_sha256": "c8f32e44b778c4764ae2fb030bd49f67ee486905f2d90aa43dab2c59eeabde7c"
+      },
+      "inner_seal": {
+        "files_checked": 443,
+        "seal_sha256": "73f80af24039a855bfcc7da44335d613981b1b27b8d08ff91b3e0e3a129994aa"
+      },
+      "manifest_sha256": "37259f44502bc8651ce7949faaaa7cd120135be10812b4520ff06ede42b9ecca",
+      "config_sha256": "1adc4bfb906d8156bb9b4f82c9eca60c327033eb6d4b579af2e0a295cb095a12",
+      "CDB_translation_units": {
+        "baseline": 7,
+        "asan": 7
+      },
+      "CDB_common_signature_sha256": "f80b551eefb9b890c1193ee1232b8ea8e40636b6c6c5d609923051efc9c8efea",
+      "samples": 36,
+      "measured": 30,
+      "warmups": 6,
+      "normal_vm_poweroff": true,
+      "per_size": {
+        "1000": {
+          "baseline": 0.03236,
+          "asan": 0.058120000000000005,
+          "ratio": 1.796044499381953,
+          "additional_seconds": 0.025760000000000005,
+          "paired_ratio_change_from_n1000": 0.0
+        },
+        "1500": {
+          "baseline": 0.20747999999999997,
+          "asan": 0.40448000000000006,
+          "ratio": 1.9494891073838447,
+          "additional_seconds": 0.1970000000000001,
+          "paired_ratio_change_from_n1000": 0.15344460800189164
+        },
+        "2000": {
+          "baseline": 0.18778,
+          "asan": 0.33304,
+          "ratio": 1.7735648098839067,
+          "additional_seconds": 0.14526,
+          "paired_ratio_change_from_n1000": -0.02247968949804635
+        }
+      }
+    },
+    {
+      "run_id": "run-20261126t061103z-diagnostic-mst-scaling-001-a06",
+      "batch_slot": 2,
+      "outer_seal": {
+        "files_checked": 472,
+        "seal_sha256": "72fea2b340030da51f9b76babf0f7e1a7e8bd900872d77c166fb943c629c7400"
+      },
+      "inner_seal": {
+        "files_checked": 443,
+        "seal_sha256": "72e00066935b63629699e82a388c180aac2a06e19bcb7f4f9111bf26e1508402"
+      },
+      "manifest_sha256": "52f0b54d192e7b1056053e10840d8e2771c1f3c9837354dee23347ea9ffe3689",
+      "config_sha256": "1adc4bfb906d8156bb9b4f82c9eca60c327033eb6d4b579af2e0a295cb095a12",
+      "CDB_translation_units": {
+        "baseline": 7,
+        "asan": 7
+      },
+      "CDB_common_signature_sha256": "f80b551eefb9b890c1193ee1232b8ea8e40636b6c6c5d609923051efc9c8efea",
+      "samples": 36,
+      "measured": 30,
+      "warmups": 6,
+      "normal_vm_poweroff": true,
+      "per_size": {
+        "1000": {
+          "baseline": 0.03236,
+          "asan": 0.059160000000000004,
+          "ratio": 1.8281829419035849,
+          "additional_seconds": 0.026800000000000004,
+          "paired_ratio_change_from_n1000": 0.0
+        },
+        "1500": {
+          "baseline": 0.21054,
+          "asan": 0.40940000000000004,
+          "ratio": 1.9445236059656124,
+          "additional_seconds": 0.19886000000000004,
+          "paired_ratio_change_from_n1000": 0.11634066406202748
+        },
+        "2000": {
+          "baseline": 0.19108,
+          "asan": 0.33327999999999997,
+          "ratio": 1.7441909148000836,
+          "additional_seconds": 0.14219999999999997,
+          "paired_ratio_change_from_n1000": -0.08399202710350129
+        }
+      }
+    }
+  ],
+  "per_size": [
+    {
+      "n": 1000,
+      "baseline_mean_seconds": {
+        "batch_values": [
+          0.03336,
+          0.03236,
+          0.03236
+        ],
+        "mean": 0.03269333333333333,
+        "sample_sd": 0.0005773502691896263,
+        "n_vm_batches": 3
+      },
+      "asan_mean_seconds": {
+        "batch_values": [
+          0.0591,
+          0.058120000000000005,
+          0.059160000000000004
+        ],
+        "mean": 0.058793333333333336,
+        "sample_sd": 0.0005838949677239319,
+        "n_vm_batches": 3
+      },
+      "runtime_ratio": {
+        "batch_values": [
+          1.7715827338129495,
+          1.796044499381953,
+          1.8281829419035849
+        ],
+        "mean": 1.798603391699496,
+        "sample_sd": 0.0283867369804173,
+        "n_vm_batches": 3
+      },
+      "additional_seconds": {
+        "batch_values": [
+          0.02574,
+          0.025760000000000005,
+          0.026800000000000004
+        ],
+        "mean": 0.0261,
+        "sample_sd": 0.0006063002556489661,
+        "n_vm_batches": 3
+      },
+      "paired_ratio_change_from_n1000": {
+        "batch_values": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "n_vm_batches": 3
+      },
+      "baseline_short_time_flags": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "n": 1500,
+      "baseline_mean_seconds": {
+        "batch_values": [
+          0.21070000000000003,
+          0.20747999999999997,
+          0.21054
+        ],
+        "mean": 0.2095733333333333,
+        "sample_sd": 0.0018146441340751718,
+        "n_vm_batches": 3
+      },
+      "asan_mean_seconds": {
+        "batch_values": [
+          0.40920000000000006,
+          0.40448000000000006,
+          0.40940000000000004
+        ],
+        "mean": 0.4076933333333334,
+        "sample_sd": 0.002784624451040625,
+        "n_vm_batches": 3
+      },
+      "runtime_ratio": {
+        "batch_values": [
+          1.9420977693402943,
+          1.9494891073838447,
+          1.9445236059656124
+        ],
+        "mean": 1.9453701608965837,
+        "sample_sd": 0.0037676864196576863,
+        "n_vm_batches": 3
+      },
+      "additional_seconds": {
+        "batch_values": [
+          0.19850000000000004,
+          0.1970000000000001,
+          0.19886000000000004
+        ],
+        "mean": 0.19812000000000007,
+        "sample_sd": 0.000986508996411051,
+        "n_vm_batches": 3
+      },
+      "paired_ratio_change_from_n1000": {
+        "batch_values": [
+          0.17051503552734482,
+          0.15344460800189164,
+          0.11634066406202748
+        ],
+        "mean": 0.14676676919708798,
+        "sample_sd": 0.027697667397142915,
+        "n_vm_batches": 3
+      },
+      "baseline_short_time_flags": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "n": 2000,
+      "baseline_mean_seconds": {
+        "batch_values": [
+          0.18912,
+          0.18778,
+          0.19108
+        ],
+        "mean": 0.18932666666666667,
+        "sample_sd": 0.001659678683761808,
+        "n_vm_batches": 3
+      },
+      "asan_mean_seconds": {
+        "batch_values": [
+          0.3352,
+          0.33304,
+          0.33327999999999997
+        ],
+        "mean": 0.33383999999999997,
+        "sample_sd": 0.0011838918869559055,
+        "n_vm_batches": 3
+      },
+      "runtime_ratio": {
+        "batch_values": [
+          1.772419627749577,
+          1.7735648098839067,
+          1.7441909148000836
+        ],
+        "mean": 1.7633917841445224,
+        "sample_sd": 0.01663829613322396,
+        "n_vm_batches": 3
+      },
+      "additional_seconds": {
+        "batch_values": [
+          0.14608,
+          0.14526,
+          0.14219999999999997
+        ],
+        "mean": 0.1445133333333333,
+        "sample_sd": 0.0020449286866131527,
+        "n_vm_batches": 3
+      },
+      "paired_ratio_change_from_n1000": {
+        "batch_values": [
+          0.0008368939366274475,
+          -0.02247968949804635,
+          -0.08399202710350129
+        ],
+        "mean": -0.0352116075549734,
+        "sample_sd": 0.043824225769137415,
+        "n_vm_batches": 3
+      },
+      "baseline_short_time_flags": [
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "fixed_configuration_consistency": "passed",
+  "readiness_binding": {
+    "run_id": "run-20261126t060330z-diagnostic-mst-scaling-001-a03",
+    "manifest_sha256": "23bc2a189c49d5c48a66ad14f8fa86c5da99477ab1d9161e6efc1b71aa3f0121",
+    "used_as_sample": false
+  },
+  "source_mutations": false,
+  "old_main_pilot_clean_extension_samples_used": false,
+  "code_sha256": "e731c4002758bf1df05cb8c7cf4cd6c7eeaf5717b958f25d617fb81ea131b6ed"
+}

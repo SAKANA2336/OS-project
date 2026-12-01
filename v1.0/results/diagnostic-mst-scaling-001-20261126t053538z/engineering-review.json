@@ -1,0 +1,121 @@
+{
+  "review_id": "mst-scaling-final-engineering-review",
+  "status": "pass",
+  "recorded_at_utc": "2026-11-26T06:19:37.018492+00:00",
+  "elapsed_seconds": 1.3744272090007144,
+  "scope": "Read-only preservation, artifact hygiene, launcher process and selected-test acceptance. Does not repeat the independent raw scientific audit or rewrite run status/seals.",
+  "preservation": {
+    "baseline_ref": ".local/arm64-mst-scaling/mst-scaling-20261126t053538z/preservation-before.json",
+    "files_checked": 81,
+    "changed": []
+  },
+  "artifact_scan": {
+    "files_checked": 2049,
+    "scripts": 4,
+    "test_modules": 4,
+    "configs": 4,
+    "runs": 6,
+    "maximum_file_bytes": 285035,
+    "files_over_50_mib": [],
+    "binary_or_build_products": [],
+    "symlinks": [],
+    "personal_absolute_paths": [],
+    "host_transient_paths": [],
+    "credential_pattern_matches": [],
+    "case_collisions": [],
+    "expected_guest_paths": "/inputs, /evidence, /tmp and other VM-internal paths are not classified as personal host paths."
+  },
+  "selected_tests": {
+    "total_passed": 30,
+    "commands": [
+      {
+        "logical_command": "python3 -B -m unittest discover -s tests -p test_mst_scaling_*.py",
+        "exit_code": 0,
+        "tests_run": 23,
+        "elapsed_seconds": 0.13084058300046308,
+        "stderr": ".......................\n----------------------------------------------------------------------\nRan 23 tests in 0.039s\n\nOK"
+      },
+      {
+        "logical_command": "python3 -B -m unittest discover -s tests -p test_analyze_mst_scaling.py",
+        "exit_code": 0,
+        "tests_run": 7,
+        "elapsed_seconds": 0.0681026659985946,
+        "stderr": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.006s\n\nOK"
+      }
+    ]
+  },
+  "process_check": {
+    "method": "Full ps inventory filtered by exact command basename; read-only elevated check",
+    "exit_code": 0,
+    "remaining_launchers": []
+  },
+  "asset_precheck": {
+    "receipt_ref": ".local/arm64-mst-scaling/mst-scaling-20261126t053538z/asset-precheck-a02.json",
+    "receipt_sha256": "7aa6553c875bb6eab9fe71b1e1869880515b86a89ece25a2b2c054e357326f5c",
+    "status": "pass",
+    "elapsed_seconds": 31.146516832999623,
+    "boot_sha256": {
+      "base_disk_path": "9ee3ec2b474e96ab46a12eb6c70478f513ced8901132ebb91ba9db6cee024cbc",
+      "kernel_path": "ce78832564a2705c98d474fe487f11dbd6823eb0c5f5c162ebf1e760089b504f",
+      "initrd_path": "86e1b682fc0655e7b6d455c44f8ea2d7f0d35a8ff097e292da6ee46a206041fd"
+    },
+    "base_observed_mode": "0o444",
+    "launcher_sha256": "ac2bedc208267b51d0b47d385ebc9f1c44bd726b70de31bf20eeb1d5093c3376",
+    "codesign_verified": true,
+    "memory_pressure_raw": "1",
+    "free_disk_bytes": 141626138624,
+    "scope": "Reads the already completed full-asset check receipt; no repeated large disk hash performed."
+  },
+  "activity": {
+    "ledger_ref": ".local/arm64-mst-scaling/mst-scaling-20261126t053538z/activity.jsonl",
+    "receipt_count": 7,
+    "readiness_attempts": [
+      {
+        "run_id": "run-20261126t055223z-diagnostic-mst-scaling-001-a01",
+        "exit_code": 1,
+        "elapsed_seconds": 94.89780124999925
+      },
+      {
+        "run_id": "run-20261126t055724z-diagnostic-mst-scaling-001-a02",
+        "exit_code": 1,
+        "elapsed_seconds": 94.28557225000077
+      },
+      {
+        "run_id": "run-20261126t060330z-diagnostic-mst-scaling-001-a03",
+        "exit_code": 0,
+        "elapsed_seconds": 95.07747358300003
+      }
+    ],
+    "collection_attempts": [
+      {
+        "run_id": "run-20261126t060655z-diagnostic-mst-scaling-001-a04",
+        "slot": 0,
+        "exit_code": 0,
+        "elapsed_seconds": 95.00409887500064
+      },
+      {
+        "run_id": "run-20261126t060856z-diagnostic-mst-scaling-001-a05",
+        "slot": 1,
+        "exit_code": 0,
+        "elapsed_seconds": 94.7450937499998
+      },
+      {
+        "run_id": "run-20261126t061103z-diagnostic-mst-scaling-001-a06",
+        "slot": 2,
+        "exit_code": 0,
+        "elapsed_seconds": 95.24274470800083
+      }
+    ],
+    "vm_stages_total_seconds": 569.2527844160013,
+    "conservative_wall_elapsed_seconds_at_review": 2639.018492,
+    "adopted_activity_seconds": 3600,
+    "deadline_at": "2026-11-26T06:35:38+00:00",
+    "budget_still_available": true
+  },
+  "blocking_findings": [],
+  "notes": [
+    "The first two host readiness failures remain separate sealed attempts; later readiness and three collection stages passed.",
+    "The host_transient_paths list is reported separately for classification; guest /tmp build paths are expected.",
+    "Review writes only this temporary report, no repository data or experiment evidence."
+  ]
+}

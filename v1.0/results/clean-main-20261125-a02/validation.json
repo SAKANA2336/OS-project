@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "independent_csv_recalculation": true,
+  "batches": 3,
+  "timings": 180,
+  "warmups": 36,
+  "mean_runtime_ratio": 2.273130839663948,
+  "sample_sd": 0.006420217102247743,
+  "n": 3,
+  "original_archive_audit": {
+    "status": "passed",
+    "outer_sha_entries_per_batch": 878,
+    "guest_sha_entries_per_batch": 840,
+    "source_files_verified": 222,
+    "code_bindings_verified": 13,
+    "normal_shutdowns": 3,
+    "isolation_checks": 12,
+    "audit_compute_seconds_reported": 2.69
+  },
+  "public_csv_recalculation_seconds": 0.00414925,
+  "ledger_activity_seconds": 671.707312582,
+  "ledger_download_seconds": 135.228418666,
+  "total_budget_seconds": 7200,
+  "download_budget_seconds": 1800,
+  "fresh_acquisition_validated": true,
+  "fresh_dependency_base_validated": true,
+  "cross_machine_human_validation": "pending",
+  "extension_collected": false
+}

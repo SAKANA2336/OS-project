@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the English updated-draft PDF from report.md using ReportLab.
+"""Build the English integrated-delivery PDF from report.md using ReportLab.
 
 Requires Python 3.10+, ReportLab 4.4.9 and the DejaVu Sans TTF family.
 No benchmark execution, network access or project-record mutation is performed.
@@ -66,7 +66,7 @@ class ReportDocument(BaseDocTemplate):
     def __init__(self, filename: str):
         super().__init__(filename, pagesize=A4, leftMargin=19*mm,
                          rightMargin=19*mm, topMargin=20*mm, bottomMargin=20*mm,
-                         title="Replicating AddressSanitizer - updated English draft v0.2",
+                         title="Replicating AddressSanitizer - integrated English report v0.4",
                          author="CS340 OS-project group", pageCompression=1,
                          allowSplitting=1)
         frame = Frame(self.leftMargin, self.bottomMargin, self.width, self.height,
@@ -83,7 +83,7 @@ class ReportDocument(BaseDocTemplate):
         canvas.setFillColor(BLUE)
         canvas.setFont("ReportSans", 7.3)
         canvas.drawString(doc.leftMargin, A4[1]-11*mm, "ADDRESSSANITIZER REPLICATION  |  CS340")
-        canvas.drawRightString(A4[0]-doc.rightMargin, 12*mm, f"Updated draft v0.2  |  {doc.page}")
+        canvas.drawRightString(A4[0]-doc.rightMargin, 12*mm, f"Integrated report v0.4  |  {doc.page}")
         canvas.restoreState()
 
     def afterFlowable(self, flowable):
@@ -97,8 +97,8 @@ class ReportDocument(BaseDocTemplate):
 
 
 def styles():
-    base = {"fontName":"ReportSans", "fontSize":9.7, "leading":13.5,
-            "textColor":INK, "spaceAfter":7.5, "splitLongWords":True}
+    base = {"fontName":"ReportSans", "fontSize":9.5, "leading":13.0,
+            "textColor":INK, "spaceAfter":7.0, "splitLongWords":True}
     return {
         "body": ParagraphStyle("Body", **base),
         "title": ParagraphStyle("Title", fontName="ReportSansBold", fontSize=21,
@@ -135,6 +135,10 @@ def build_table(raw: list[str], width: float, sty: dict):
         factors = [.19,.17,.64] if n == 3 else [.18,.16,.20,.46]
     elif n == 4 and header[0] == "N":
         factors = [.14,.28,.28,.30]
+    elif n == 4 and header[0] == "Program":
+        factors = [.16,.28,.28,.28]
+    elif n == 5:
+        factors = [.14,.27,.13,.29,.17]
     elif n == 4 and header[0] == "Arm":
         factors = [.19,.27,.27,.27]
     elif n == 4:
@@ -168,7 +172,7 @@ def main():
     ap.add_argument("--font-dir", type=Path, required=True,
                     help="Directory containing DejaVuSans.ttf, DejaVuSans-Bold.ttf, DejaVuSans-Oblique.ttf and DejaVuSansMono.ttf")
     ap.add_argument("--source", type=Path, default=Path(__file__).with_name("report.md"))
-    ap.add_argument("--output", type=Path, default=Path(__file__).parent/"output/pdf/asan-replication-report-v0.2.pdf")
+    ap.add_argument("--output", type=Path, default=Path(__file__).parent/"output/pdf/asan-replication-report-v0.4.pdf")
     args=ap.parse_args()
     for name, filename in [("ReportSans","DejaVuSans.ttf"),
                            ("ReportSansBold","DejaVuSans-Bold.ttf"),

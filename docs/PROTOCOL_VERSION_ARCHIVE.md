@@ -108,3 +108,16 @@ Versions retain their original dates, snapshots, authorizations, affected-run an
 - Current body SHA-256: `b154bf349cf77e86da6d3e6f8e66924b62d67153e253a0b36dec10a108db61b7`.
 - Exact restoration copy: `governance/snapshots/project-protocol-index-v0.18.md.snapshot`.
 - Git recovery: `docs/PROTOCOL.md` in the commit that publishes this entry.
+
+
+## v0.19
+
+Historical local index amendment for exp-003 authorization. Its original snapshot remains local;the English delivery omits original-language historical bytes under the user's2026-12-02instruction. Scientific execution and original provenance hashes remain represented in the package derivation map.
+
+## v0.20
+
+Historical local index amendment closing exp-003. Original current index SHA-256 `ba98571d57f58e66e45833c300b34ee472a41a3b76a0997cc238ee2796f5dd21`;original local snapshot/history preserved. This is an English history synopsis,not a claim of supplying the old frozen bytes.
+
+## v0.21
+
+2026-12-02;current active_index,nextv0.22. D-041 authorizes English integration publication and derived evidence. Index methods/observations/verdicts unchanged;navigation and evidence representation updated. No scientific rerun or new execution allowance. Current index SHA-256 `b683b615bff37fd2f48c2898ed70718875fa88c4de17434db97639a3e1b92c1d`;recovery:governance/snapshots/project-protocol-index-v0.21.md.snapshot. No major version change or Git tag.

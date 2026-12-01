@@ -1,0 +1,13 @@
+{
+  "campaign_id": "clean-main-20261125-a02",
+  "collection_role": "independent_reproduction",
+  "config_path": "results/clean-main-20261125-a02/effective.json",
+  "config_sha256": "3fc39c24922bf425399fca7b8de2da5cd87a134cf89bddc8a95e3e58f8dad94c",
+  "run_ids": [
+    "run-20261124t181411z-exp-001-a01",
+    "run-20261124t181552z-exp-001-a02",
+    "run-20261124t181731z-exp-001-a03"
+  ],
+  "status": "complete",
+  "summary_sha256": "1d78b11e4a9ad26ce6707f5bb173c55363d7c3030b06c8979a4d740a22b9a731"
+}

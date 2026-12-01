@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "validated_at_utc": "2026-11-26T06:22:21.844864+00:00",
+  "elapsed_seconds": 1.4325762079988635,
+  "command": "python3 -B scripts/analyze-mst-scaling.py --root . --campaign-id mst-scaling-20261126t053538z --output <fresh-temporary-output> runs/run-20261126t060655z-diagnostic-mst-scaling-001-a04 runs/run-20261126t060856z-diagnostic-mst-scaling-001-a05 runs/run-20261126t061103z-diagnostic-mst-scaling-001-a06",
+  "exit_code": 0,
+  "stdout": "{\"status\": \"complete_descriptive_analysis\", \"n_vm_batches\": 3, \"timed_executions\": 90, \"sizes\": [1000, 1500, 2000]}\n",
+  "stderr": "",
+  "byte_identical_outputs": [
+    "summary.json",
+    "per-size.csv",
+    "per-batch-size.csv",
+    "within-batch-arms.csv"
+  ],
+  "new_measurements": 0,
+  "post_lifecycle_versions": {
+    "plan": "v0.4",
+    "protocol_index": "v0.14"
+  },
+  "frozen_source_plan": "v0.3 from sealed source snapshots; current lifecycle document not substituted"
+}

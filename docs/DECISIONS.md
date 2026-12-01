@@ -32,11 +32,11 @@ This record summarizes effective decisions and their historical context. Dates u
 
 ## D-008 Record the first governance release
 
-2026-11-07, recording the 2026-10-30 release. 张瀚洋, student ID `1240036026`, was the confirmed member for the first governance publication. Commit `74bf5eb7cade99437630753166c38f76735fad1e` used the verified repository-owner noreply address. Push and matching `ls-remote` were recorded.
+2026-11-07, recording the 2026-10-30 release. Zhang Hanyang, student ID `1240036026`, was the confirmed member for the first governance publication. Commit `74bf5eb7cade99437630753166c38f76735fad1e` used the verified repository-owner noreply address. Push and matching `ls-remote` were recorded.
 
 ## D-009 Publish the paper-selection correction
 
-2026-11-07. Publish the README, status, protocol v0.1, decisions, handoff, protocol archive and its snapshot under the confirmed 张瀚洋 identity. Git commits `fdedccb0e5df61109aa0e302f1567489dcc43997` and `97829cba8257e0a30bcdbb3ea3a890b38b94da05` retain the original change and its recovery supplement.
+2026-11-07. Publish the README, status, protocol v0.1, decisions, handoff, protocol archive and its snapshot under the confirmed Zhang Hanyang identity. Git commits `fdedccb0e5df61109aa0e302f1567489dcc43997` and `97829cba8257e0a30bcdbb3ea3a890b38b94da05` retain the original change and its recovery supplement.
 
 ## D-010 Adopt a modern environment
 
@@ -52,15 +52,15 @@ This record summarizes effective decisions and their historical context. Dates u
 
 ## D-013 Publish environment preparation progress
 
-2026-11-08. Publish the environment package, three attempts' allowed evidence, governance entries and PowerShell role check. Verify CRLF and raw log hashes without normalizing the sealed files. Commit `2c4a89badee35dd8ae50442894c7a296d2e7eacf` carried the previously used 张瀚洋 metadata. D-014 and D-015 record the later attribution correction.
+2026-11-08. Publish the environment package, three attempts' allowed evidence, governance entries and PowerShell role check. Verify CRLF and raw log hashes without normalizing the sealed files. Commit `2c4a89badee35dd8ae50442894c7a296d2e7eacf` carried the previously used Zhang Hanyang metadata. D-014 and D-015 record the later attribution correction.
 
 ## D-014 Record the reported environment attribution
 
-2026-11-08. Record the use of the authenticated GitHub account `wbw374` for the environment publication. The follow-up used the account's Git author metadata and incorrectly retained 张瀚洋's name and student ID in the summary. Preserve the evidence and original commit `7ddc1b083991f02a5bd2fd72de5d55c46e0a96fd`. Its identity mapping was corrected under D-015.
+2026-11-08. Record the use of the authenticated GitHub account `wbw374` for the environment publication. The follow-up used the account's Git author metadata and incorrectly retained Zhang Hanyang's name and student ID in the summary. Preserve the evidence and original commit `7ddc1b083991f02a5bd2fd72de5d55c46e0a96fd`. Its identity mapping was corrected under D-015.
 
 ## D-015 Correct the separate member identity
 
-2026-11-08. The user confirmed that `wbw374` belongs to 王博文, student ID `1240026080`. Keep 王博文 and 张瀚洋, student ID `1240036026`, as distinct members. The correction used ordinary commits and retained the original records. [Contribution register](CONTRIBUTIONS.md)
+2026-11-08. The user confirmed that `wbw374` belongs to Wang Bowen, student ID `1240026080`. Keep Wang Bowen and Zhang Hanyang, student ID `1240036026`, as distinct members. The correction used ordinary commits and retained the original records. [Contribution register](CONTRIBUTIONS.md)
 
 ## D-016 Authorize independent ARM64 environment acceptance
 
@@ -112,7 +112,7 @@ This record summarizes effective decisions and their historical context. Dates u
 
 ## D-028 English publication of formal results and project documents
 
-2026-11-22. The user authorized two sequential publications to GitHub main under 张瀚洋, student ID `1240036026`. First publish the English formal results, public per-batch evidence, offline verification and updated draft report. Then update the user's previously published project and governance prose to English. Use English prose in future publications and preserve members' official names as recorded. Retire the standalone Chinese governance and protocol snapshots from the current public tree using exact historical Git recovery references and registered hashes.
+2026-11-22. The user authorized two sequential publications to GitHub main under Zhang Hanyang, student ID `1240036026`. First publish the English formal results, public per-batch evidence, offline verification and updated draft report. Then update the user's previously published project and governance prose to English. Use English prose in future publications and preserve members' official names as recorded. Retire the standalone Chinese governance and protocol snapshots from the current public tree using exact historical Git recovery references and registered hashes.
 
 The initial review knew of the six completed batches and their local sealed evidence. This decision changes publication and documentation. Frozen methods, original run bytes, recorded verdicts and past attribution are preserved. Public copies carry their own provenance and expose the evidence scope. No new workload run or final release tag is part of this decision.
 
@@ -123,7 +123,7 @@ The initial review knew of the six completed batches and their local sealed evid
 
 ## D-030 Publish the standalone reproduction package
 
-2026-11-25. The user explicitly requested uploading the required reproduction integration package to GitHub. This authorizes the focused local commit, preserving commit transfer, release integration and ordinary push. Use the latest confirmed submitting member, 张瀚洋, student ID 1240036026, with the previously verified SAKANA2336 noreply identity and cached matching Git credential. Preserve existing members' history.
+2026-11-25. The user explicitly requested uploading the required reproduction integration package to GitHub. This authorizes the focused local commit, preserving commit transfer, release integration and ordinary push. Use the latest confirmed submitting member, Zhang Hanyang, student ID 1240036026, with the previously verified SAKANA2336 noreply identity and cached matching Git credential. Preserve existing members' history.
 
 The publication allowlist is three source-package artifacts under `packages/`, `docs/reproduction-package.md`, and targeted README/status/handoff/decision updates. The small `packages/` location is a scoped handoff-artifact exception to the default layout: source-only archives and integrity metadata, not compiled outputs, VM images or downloaded inputs. It applies to this package and later reviewed revisions; artifacts keep distinct versions and hashes. No whole-tree synchronization or unrelated uncommitted work is included. Complete local VM/raw archives, credentials and original course PDFs remain excluded.
 
@@ -132,7 +132,7 @@ The archive SHA-256 is 11e4321bf3dfc8996e2d2645eb63dcb7dd81436836c2f5532f9e4d72c
 
 ## D-034 Publish archived presentation images and documents
 
-2026-11-26 (Asia/Shanghai). The user explicitly requested uploading the already archived images and documents to GitHub. This authorizes a focused local publication commit, exact commit transfer and ordinary push under the latest confirmed submitting member, 张瀚洋 (1240036026), using the verified SAKANA2336 noreply identity. Preserve other members' contributions and all existing work.
+2026-11-26 (Asia/Shanghai). The user explicitly requested uploading the already archived images and documents to GitHub. This authorizes a focused local publication commit, exact commit transfer and ordinary push under the latest confirmed submitting member, Zhang Hanyang (1240036026), using the verified SAKANA2336 noreply identity. Preserve other members' contributions and all existing work.
 
 The allowlist is the 46 existing files under `presentation/modules/module-03/` and `presentation/modules/module-04/`, an English presentation README and SHA-256 publication manifest, a byte-preservation attribute, and targeted README/status/handoff/decision updates. Module 3 contains five current PNGs and five-page English notes; module 4 contains two current PNGs and two-page English notes, with already archived earlier table exports and supporting sources/data/reviews/version records retained. Original asset and document bytes are unchanged.
 
@@ -157,7 +157,7 @@ Adopted locally on 2026-11-26 under a 5,400-second cap. The optimized-work inspe
 
 ## D-036 Publish diagnostics presentation and English project records
 
-2026-11-29 (Asia/Shanghai). The user explicitly instructed publication in the reviewed order: supplementary diagnostic source/evidence, complete presentation materials and plan, then English project records/contributions and updated report. This authorizes focused local publication commits, exact commit transfer and ordinary pushes under 张瀚洋 (student ID 1240036026), using the previously verified SAKANA2336 noreply identity. The user explicitly attributes the ARM64 main experiment, discrepancy analyses/diagnostics, heap-redzone extension and presentation planning/materials to this member. Preserve earlier proposals, independent x86_64 experiments, report drafting and commit boundaries of the other members.
+2026-11-29 (Asia/Shanghai). The user explicitly instructed publication in the reviewed order: supplementary diagnostic source/evidence, complete presentation materials and plan, then English project records/contributions and updated report. This authorizes focused local publication commits, exact commit transfer and ordinary pushes under Zhang Hanyang (student ID 1240036026), using the previously verified SAKANA2336 noreply identity. The user explicitly attributes the ARM64 main experiment, discrepancy analyses/diagnostics, heap-redzone extension and presentation planning/materials to this member. Preserve earlier proposals, independent x86_64 experiments, report drafting and commit boundaries of the other members.
 
 Each batch has an explicit path/hash allowlist recorded in its local publication receipt. The first batch contains a focused source/evidence archive and integrity metadata, public recomputation/guide files, and targeted README/status/decision updates. The second contains newly archived Modules 1, 2, 5, 6 and 7, the two complete sixteen-page compilations, presentation plan/version records and targeted navigation/status updates. Existing Modules 3 and 4 remain byte-identical. The third contains English contribution/current-project records, reconciliation of protocol histories, and an updated English draft report with its generated PDF and source/version records. A publishable draft is distinct from final team acceptance, timed rehearsal or the final course submission.
 
@@ -169,3 +169,14 @@ Prepare all content in an ignored staging area in the independent remote-free wo
 2026-11-29. Apply the already authorized third batch to the current English release baseline, preserving the release's updated ARM64 report rather than replacing it with the stale earlier local report. Translate the complete contribution register and add the user's four confirmed Zhang Hanyang scopes; preserve other members' recorded work and historical author metadata. Incorporate completed supplementary evidence into an updated draft report/PDF with source, numerical and visual checks. Verified course-instruction requirements are indexed in the presentation plan; the original course PDF is excluded.
 
 Reconcile independent public English protocol v0.12 and local supplementary v0.12-v0.17 explicitly in the append-only archive and continue from the latest local version to v0.18. Preserve exact predecessor hashes and recovery locations without reusing any historical number. The new index records publication and actual lifecycle evidence; it changes no experimental conditions, metrics, source bytes, sample counts, validity rules or verdict. No affected run requires repetition. Team acceptance of final delivery, timed rehearsal, course receipt, cross-machine replay and final v1.0 tag remain pending separately.
+
+
+## D-041 Formal English integration publication
+
+2026-12-02(UTC+08:00). The user explicitly requested formally updating the completev1.0integration package,including reproduction materials,with immediately visible root-directory and README links. This authorizes focused local preparation,one attributed publication commit,exact commit transfer and ordinary Git push. It does not authorize a final tag,new sampling,host privilege,unrelated overwrites or history rewriting.
+
+The user additionally required all archive contents to be English. After being informed that156source members and11encoded transfer frames contain original-language context,the user accepted retaining English files and supplying only necessary English derivatives without embedding original-language originals. Original numeric observations remain unchanged. English translations/omissions are explicitly mapped by original/derived hashes;old seals are not relabeled as passing derivative seals. No scientific criterion,result or sample changed,and no scientific rerun is required. New packagev0.3passed250tests/seven reanalyses on fresh extraction,with9300unchanged measurement files. The local original archives remain untouched.
+
+Reportv0.4integrates exp-003 and confirmed contributions;current18-slide group6v0.5PPTX is unchanged and has a matching compact English PDF. Only the current deck appears in the final bundle. All member work and original report-draft attribution remain preserved. Zhang Hanyang(StudentID1240036026,SAKANA2336) is the confirmed responsible member for exp-003,reproduction maintenance and final report integration. Cross-machine human replay/course receipt/human submission review remain separate pending facts.
+
+Publication scope is an explicit file allowlist generated under the work-role private publication record,including root README/ZIP/SHA,v1.0directory,current report/presentation,new package and focused English navigation/status/contribution records. Baseline36eb42b0c58726b7fdc313d8f557785f6d909ab7was fetched and verified;work remains remote-free. Original author boundaries are preserved by using the actual baseline and transferring the new commit unchanged. The finalv1.0tag is deferred until explicit final-delivery authorization.

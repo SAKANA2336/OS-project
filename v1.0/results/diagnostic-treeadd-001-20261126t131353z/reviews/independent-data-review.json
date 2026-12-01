@@ -1,0 +1,678 @@
+{
+  "status": "pass",
+  "scope": "Independent raw/timeit/stage/full-output/statistical recomputation plus exact two-layer seals, frozen configuration, runtime-source snapshots and benchmark build-contract artifact identity; no project analyzer or runner import for math.",
+  "source_run_ids": [
+    "run-20261126t135040z-diagnostic-treeadd-001-a02",
+    "run-20261126t135248z-diagnostic-treeadd-001-a03",
+    "run-20261126t135448z-diagnostic-treeadd-001-a04"
+  ],
+  "statistical_unit": "Three independent VM batches; 5 process observations per arm/batch. No pooling as n=45.",
+  "counts": {
+    "total_records": 54,
+    "measured": 45,
+    "warmups_excluded": 9,
+    "n_vm_batches": 3
+  },
+  "batches": [
+    {
+      "run_id": "run-20261126t135040z-diagnostic-treeadd-001-a02",
+      "batch_slot": 0,
+      "raw_records_checked": 18,
+      "measured": 15,
+      "warmups_excluded": 3,
+      "outer_status": "passed_batch",
+      "guest_status": "passed_batch",
+      "means": {
+        "baseline": {
+          "real_seconds": 0.1306,
+          "build_seconds": 0.10811202499999999,
+          "traverse_seconds": 0.016864916400000002
+        },
+        "runtime": {
+          "real_seconds": 0.6191800000000001,
+          "build_seconds": 0.5878711172,
+          "traverse_seconds": 0.017895699600000002
+        },
+        "asan": {
+          "real_seconds": 0.63146,
+          "build_seconds": 0.5996044334,
+          "traverse_seconds": 0.0183945248
+        }
+      },
+      "within_sample_sd": {
+        "baseline": {
+          "real_seconds": 0.0005000000000000046,
+          "build_seconds": 0.0005075829673496743,
+          "traverse_seconds": 8.313543150967647e-05
+        },
+        "runtime": {
+          "real_seconds": 0.006172276727432122,
+          "build_seconds": 0.0061402318963501455,
+          "traverse_seconds": 0.00017720714798590982
+        },
+        "asan": {
+          "real_seconds": 0.043396693422425615,
+          "build_seconds": 0.043333010379580955,
+          "traverse_seconds": 4.4035406353296716e-05
+        }
+      }
+    },
+    {
+      "run_id": "run-20261126t135248z-diagnostic-treeadd-001-a03",
+      "batch_slot": 1,
+      "raw_records_checked": 18,
+      "measured": 15,
+      "warmups_excluded": 3,
+      "outer_status": "passed_batch",
+      "guest_status": "passed_batch",
+      "means": {
+        "baseline": {
+          "real_seconds": 0.13108,
+          "build_seconds": 0.1085569586,
+          "traverse_seconds": 0.016809808399999997
+        },
+        "runtime": {
+          "real_seconds": 0.6131800000000001,
+          "build_seconds": 0.5811454838,
+          "traverse_seconds": 0.018144492
+        },
+        "asan": {
+          "real_seconds": 0.62044,
+          "build_seconds": 0.5879179672,
+          "traverse_seconds": 0.018717383400000003
+        }
+      },
+      "within_sample_sd": {
+        "baseline": {
+          "real_seconds": 0.00042071367935925935,
+          "build_seconds": 0.0004063340625677385,
+          "traverse_seconds": 5.700453713784436e-05
+        },
+        "runtime": {
+          "real_seconds": 0.0036540388613149643,
+          "build_seconds": 0.0036829435133320532,
+          "traverse_seconds": 0.0005857482193861106
+        },
+        "asan": {
+          "real_seconds": 0.006185305166279174,
+          "build_seconds": 0.005447001290679385,
+          "traverse_seconds": 0.0002597868515568106
+        }
+      }
+    },
+    {
+      "run_id": "run-20261126t135448z-diagnostic-treeadd-001-a04",
+      "batch_slot": 2,
+      "raw_records_checked": 18,
+      "measured": 15,
+      "warmups_excluded": 3,
+      "outer_status": "passed_batch",
+      "guest_status": "passed_batch",
+      "means": {
+        "baseline": {
+          "real_seconds": 0.13078,
+          "build_seconds": 0.10823089160000002,
+          "traverse_seconds": 0.0168336166
+        },
+        "runtime": {
+          "real_seconds": 0.6140800000000001,
+          "build_seconds": 0.582628892,
+          "traverse_seconds": 0.0179064082
+        },
+        "asan": {
+          "real_seconds": 0.6238400000000001,
+          "build_seconds": 0.5919704504000001,
+          "traverse_seconds": 0.018458433000000003
+        }
+      },
+      "within_sample_sd": {
+        "baseline": {
+          "real_seconds": 0.0005019960159204481,
+          "build_seconds": 0.000496877511953198,
+          "traverse_seconds": 4.1099061884670776e-05
+        },
+        "runtime": {
+          "real_seconds": 0.004589880172727822,
+          "build_seconds": 0.0045964706194498335,
+          "traverse_seconds": 0.0001526518693390284
+        },
+        "asan": {
+          "real_seconds": 0.006551183099257706,
+          "build_seconds": 0.006782808759876465,
+          "traverse_seconds": 9.206230540508889e-05
+        }
+      }
+    }
+  ],
+  "arm_stages": [
+    {
+      "arm": "baseline",
+      "stage": "real_seconds",
+      "batch_values": [
+        0.1306,
+        0.13108,
+        0.13078
+      ],
+      "mean": 0.13082000000000002,
+      "sample_sd": 0.0002424871130596461,
+      "n_vm_batches": 3
+    },
+    {
+      "arm": "baseline",
+      "stage": "build_seconds",
+      "batch_values": [
+        0.10811202499999999,
+        0.1085569586,
+        0.10823089160000002
+      ],
+      "mean": 0.10829995840000001,
+      "sample_sd": 0.00023036741142992012,
+      "n_vm_batches": 3
+    },
+    {
+      "arm": "baseline",
+      "stage": "traverse_seconds",
+      "batch_values": [
+        0.016864916400000002,
+        0.016809808399999997,
+        0.0168336166
+      ],
+      "mean": 0.0168361138,
+      "sample_sd": 2.7638739513229247e-05,
+      "n_vm_batches": 3
+    },
+    {
+      "arm": "runtime",
+      "stage": "real_seconds",
+      "batch_values": [
+        0.6191800000000001,
+        0.6131800000000001,
+        0.6140800000000001
+      ],
+      "mean": 0.6154800000000001,
+      "sample_sd": 0.003235737937472688,
+      "n_vm_batches": 3
+    },
+    {
+      "arm": "runtime",
+      "stage": "build_seconds",
+      "batch_values": [
+        0.5878711172,
+        0.5811454838,
+        0.582628892
+      ],
+      "mean": 0.5838818309999999,
+      "sample_sd": 0.0035335433011482315,
+      "n_vm_batches": 3
+    },
+    {
+      "arm": "runtime",
+      "stage": "traverse_seconds",
+      "batch_values": [
+        0.017895699600000002,
+        0.018144492,
+        0.0179064082
+      ],
+      "mean": 0.017982199933333335,
+      "sample_sd": 0.0001406510032160927,
+      "n_vm_batches": 3
+    },
+    {
+      "arm": "asan",
+      "stage": "real_seconds",
+      "batch_values": [
+        0.63146,
+        0.62044,
+        0.6238400000000001
+      ],
+      "mean": 0.6252466666666666,
+      "sample_sd": 0.005643060635269962,
+      "n_vm_batches": 3
+    },
+    {
+      "arm": "asan",
+      "stage": "build_seconds",
+      "batch_values": [
+        0.5996044334,
+        0.5879179672,
+        0.5919704504000001
+      ],
+      "mean": 0.5931642836666667,
+      "sample_sd": 0.005933995404648177,
+      "n_vm_batches": 3
+    },
+    {
+      "arm": "asan",
+      "stage": "traverse_seconds",
+      "batch_values": [
+        0.0183945248,
+        0.018717383400000003,
+        0.018458433000000003
+      ],
+      "mean": 0.018523447066666667,
+      "sample_sd": 0.0001709664895436931,
+      "n_vm_batches": 3
+    }
+  ],
+  "contrast_stages": [
+    {
+      "contrast": "runtime_vs_baseline",
+      "stage": "real_seconds",
+      "ratio": {
+        "batch_values": [
+          4.741041347626341,
+          4.677906621910284,
+          4.695519192537086
+        ],
+        "mean": 4.704822387357904,
+        "sample_sd": 0.03257929516143653,
+        "n_vm_batches": 3
+      },
+      "additional_seconds": {
+        "batch_values": [
+          0.48858000000000007,
+          0.4821000000000001,
+          0.48330000000000006
+        ],
+        "mean": 0.4846600000000001,
+        "sample_sd": 0.003447433828226435,
+        "n_vm_batches": 3
+      },
+      "relative_increase_percent": {
+        "batch_values": [
+          374.1041347626341,
+          367.79066219102845,
+          369.5519192537086
+        ],
+        "mean": 370.48223873579036,
+        "sample_sd": 3.257929516143631,
+        "n_vm_batches": 3
+      }
+    },
+    {
+      "contrast": "runtime_vs_baseline",
+      "stage": "build_seconds",
+      "ratio": {
+        "batch_values": [
+          5.437610822662882,
+          5.353369247763726,
+          5.38320329239531
+        ],
+        "mean": 5.391394454273972,
+        "sample_sd": 0.042713956560641676,
+        "n_vm_batches": 3
+      },
+      "additional_seconds": {
+        "batch_values": [
+          0.47975909219999996,
+          0.47258852519999994,
+          0.4743980004
+        ],
+        "mean": 0.4755818726,
+        "sample_sd": 0.003728997561654051,
+        "n_vm_batches": 3
+      },
+      "relative_increase_percent": {
+        "batch_values": [
+          443.7610822662882,
+          435.3369247763726,
+          438.32032923953096
+        ],
+        "mean": 439.1394454273973,
+        "sample_sd": 4.271395656064162,
+        "n_vm_batches": 3
+      }
+    },
+    {
+      "contrast": "runtime_vs_baseline",
+      "stage": "traverse_seconds",
+      "ratio": {
+        "batch_values": [
+          1.061119970923781,
+          1.079399096541755,
+          1.0637291216434144
+        ],
+        "mean": 1.0680827297029836,
+        "sample_sd": 0.0098867100539905,
+        "n_vm_batches": 3
+      },
+      "additional_seconds": {
+        "batch_values": [
+          0.0010307831999999996,
+          0.0013346836000000042,
+          0.001072791600000001
+        ],
+        "mean": 0.001146086133333335,
+        "sample_sd": 0.00016467522504145577,
+        "n_vm_batches": 3
+      },
+      "relative_increase_percent": {
+        "batch_values": [
+          6.1119970923781075,
+          7.939909654175503,
+          6.372912164341438
+        ],
+        "mean": 6.80827297029835,
+        "sample_sd": 0.98867100539905,
+        "n_vm_batches": 3
+      }
+    },
+    {
+      "contrast": "asan_vs_baseline",
+      "stage": "real_seconds",
+      "ratio": {
+        "batch_values": [
+          4.835068912710567,
+          4.733292645712542,
+          4.770148340724882
+        ],
+        "mean": 4.779503299715997,
+        "sample_sd": 0.05152900711548234,
+        "n_vm_batches": 3
+      },
+      "additional_seconds": {
+        "batch_values": [
+          0.5008600000000001,
+          0.48936,
+          0.49306000000000005
+        ],
+        "mean": 0.49442666666666674,
+        "sample_sd": 0.00587054795852429,
+        "n_vm_batches": 3
+      },
+      "relative_increase_percent": {
+        "batch_values": [
+          383.5068912710567,
+          373.32926457125416,
+          377.0148340724882
+        ],
+        "mean": 377.95032997159973,
+        "sample_sd": 5.1529007115482255,
+        "n_vm_batches": 3
+      }
+    },
+    {
+      "contrast": "asan_vs_baseline",
+      "stage": "build_seconds",
+      "ratio": {
+        "batch_values": [
+          5.546140065362758,
+          5.415755698962627,
+          5.469514679670254
+        ],
+        "mean": 5.477136814665212,
+        "sample_sd": 0.06552551760041227,
+        "n_vm_batches": 3
+      },
+      "additional_seconds": {
+        "batch_values": [
+          0.4914924084,
+          0.47936100859999997,
+          0.4837395588000001
+        ],
+        "mean": 0.4848643252666667,
+        "sample_sd": 0.006143414358503226,
+        "n_vm_batches": 3
+      },
+      "relative_increase_percent": {
+        "batch_values": [
+          454.61400653627584,
+          441.5755698962627,
+          446.95146796702534
+        ],
+        "mean": 447.71368146652134,
+        "sample_sd": 6.55255176004124,
+        "n_vm_batches": 3
+      }
+    },
+    {
+      "contrast": "asan_vs_baseline",
+      "stage": "traverse_seconds",
+      "ratio": {
+        "batch_values": [
+          1.0906976568232498,
+          1.1134798776171657,
+          1.0965221222871384
+        ],
+        "mean": 1.1002332189091846,
+        "sample_sd": 0.011835817448714968,
+        "n_vm_batches": 3
+      },
+      "additional_seconds": {
+        "batch_values": [
+          0.0015296083999999967,
+          0.001907575000000005,
+          0.001624816400000003
+        ],
+        "mean": 0.0016873332666666682,
+        "sample_sd": 0.00019658574882797276,
+        "n_vm_batches": 3
+      },
+      "relative_increase_percent": {
+        "batch_values": [
+          9.06976568232498,
+          11.34798776171657,
+          9.652212228713841
+        ],
+        "mean": 10.023321890918465,
+        "sample_sd": 1.1835817448714967,
+        "n_vm_batches": 3
+      }
+    },
+    {
+      "contrast": "asan_vs_runtime",
+      "stage": "real_seconds",
+      "ratio": {
+        "batch_values": [
+          1.019832681934171,
+          1.0118399165008642,
+          1.0158936946326211
+        ],
+        "mean": 1.015855431022552,
+        "sample_sd": 0.003996520098267666,
+        "n_vm_batches": 3
+      },
+      "additional_seconds": {
+        "batch_values": [
+          0.012279999999999958,
+          0.007259999999999933,
+          0.009759999999999991
+        ],
+        "mean": 0.009766666666666627,
+        "sample_sd": 0.0025100066400974706,
+        "n_vm_batches": 3
+      },
+      "relative_increase_percent": {
+        "batch_values": [
+          1.9832681934170981,
+          1.1839916500864245,
+          1.5893694632621136
+        ],
+        "mean": 1.585543102255212,
+        "sample_sd": 0.3996520098267666,
+        "n_vm_batches": 3
+      }
+    },
+    {
+      "contrast": "asan_vs_runtime",
+      "stage": "build_seconds",
+      "ratio": {
+        "batch_values": [
+          1.0199589941684586,
+          1.0116536798250861,
+          1.0160334623432992
+        ],
+        "mean": 1.0158820454456146,
+        "sample_sd": 0.004154727053999497,
+        "n_vm_batches": 3
+      },
+      "additional_seconds": {
+        "batch_values": [
+          0.011733316200000066,
+          0.006772483400000029,
+          0.00934155840000006
+        ],
+        "mean": 0.009282452666666718,
+        "sample_sd": 0.0024809445042510937,
+        "n_vm_batches": 3
+      },
+      "relative_increase_percent": {
+        "batch_values": [
+          1.9958994168458588,
+          1.1653679825086138,
+          1.6033462343299165
+        ],
+        "mean": 1.588204544561463,
+        "sample_sd": 0.41547270539994974,
+        "n_vm_batches": 3
+      }
+    },
+    {
+      "contrast": "asan_vs_runtime",
+      "stage": "traverse_seconds",
+      "ratio": {
+        "batch_values": [
+          1.0278740262269488,
+          1.0315738462118422,
+          1.030828337756759
+        ],
+        "mean": 1.0300920700651834,
+        "sample_sd": 0.001956715248930691,
+        "n_vm_batches": 3
+      },
+      "additional_seconds": {
+        "batch_values": [
+          0.0004988251999999971,
+          0.0005728914000000009,
+          0.0005520248000000019
+        ],
+        "mean": 0.0005412471333333333,
+        "sample_sd": 3.819121718004684e-05,
+        "n_vm_batches": 3
+      },
+      "relative_increase_percent": {
+        "batch_values": [
+          2.787402622694879,
+          3.1573846211842227,
+          3.0828337756759083
+        ],
+        "mean": 3.0092070065183365,
+        "sample_sd": 0.19567152489306908,
+        "n_vm_batches": 3
+      }
+    }
+  ],
+  "unattributed_residual": [
+    {
+      "arm": "baseline",
+      "batch_values": [
+        0.005623058600000005,
+        0.005713233000000002,
+        0.0057154917999999895
+      ],
+      "mean": 0.005683927799999999,
+      "sample_sd": 5.27263707819856e-05,
+      "n_vm_batches": 3
+    },
+    {
+      "arm": "runtime",
+      "batch_values": [
+        0.013413183200000102,
+        0.013890024200000083,
+        0.01354469980000006
+      ],
+      "mean": 0.013615969066666747,
+      "sample_sd": 0.0002462799547235853,
+      "n_vm_batches": 3
+    },
+    {
+      "arm": "asan",
+      "batch_values": [
+        0.013461041799999997,
+        0.013804649399999987,
+        0.013411116599999988
+      ],
+      "mean": 0.013558935933333323,
+      "sample_sd": 0.00021425326642731066,
+      "n_vm_batches": 3
+    }
+  ],
+  "result_seal": {
+    "files_checked": 7,
+    "sha256": "dbed3dabf34430cb5fb53c9c3ae14179955e38213fe0b8255d4d44620a0e820e"
+  },
+  "result_files_sha256": {
+    "results/diagnostic-treeadd-001-20261126t131353z/SHA256SUMS.txt": "dbed3dabf34430cb5fb53c9c3ae14179955e38213fe0b8255d4d44620a0e820e",
+    "results/diagnostic-treeadd-001-20261126t131353z/arm-stage-summary.csv": "b1d6fe09486a3fed5988a3f355a36e59d33c16310751b5ac03c737d0d2ab039a",
+    "results/diagnostic-treeadd-001-20261126t131353z/batch-arm-stages.csv": "9470485ccfad109eee933f9bddb73eba51e3bc58be44a42e2a2be0355392f4c3",
+    "results/diagnostic-treeadd-001-20261126t131353z/batch-contrasts.csv": "c8f9ad112190d3849bf63c25c13552008595cd0d9203f2e53a0897ee18198870",
+    "results/diagnostic-treeadd-001-20261126t131353z/batches.csv": "80454dce5b29ca65afb1680414ab0b6b2cb3cede4b2ce9fcf9828985891a6273",
+    "results/diagnostic-treeadd-001-20261126t131353z/contrast-stage-summary.csv": "8b67e0e971975e7877803d538b161ea8c563d381712946d9cd90d141382d4d4b",
+    "results/diagnostic-treeadd-001-20261126t131353z/provenance.json": "88e673e91609775c0dd09c201a48260ad24fe96ce4334ee935a9f1d405542463",
+    "results/diagnostic-treeadd-001-20261126t131353z/summary.json": "3b946c43401f7243ed25e9870f2820028ba43eabe72b4b60e52185fdfb0a94f5"
+  },
+  "elapsed_seconds": 0.06465633300000001,
+  "limitations": [
+    "B-A combines runtime, allocation/interceptors and layout/cache effects; not allocator-only time.",
+    "C-B is conditional on runtime and includes compiler instrumentation/optimization/layout interaction; not isolated cost per check.",
+    "Phase timing preserves accepted work but may perturb timings; new results do not replace or pool with original treeadd.",
+    "Residual is not identified as startup. Source iterations=100 is not actual dynamic traversal count (gate found 1).",
+    "Traversal phases are below descriptive 50 ms threshold; small ratios/deltas warrant limited precision, n=3 and no significance claim."
+  ],
+  "review_revision": "v0.2",
+  "previous_review_ref": "independent-data-review-a02.json",
+  "source_contract_review": {
+    "status": "pass",
+    "scope": "Independent exact two-layer seal/runtime-source/frozen config/contract/artifact identity check",
+    "runs": [
+      {
+        "run_id": "run-20261126t135040z-diagnostic-treeadd-001-a02",
+        "outer_seal": {
+          "files_checked": 462,
+          "sha256": "9c9f951c89e884e2151136092623f82233dea9a6b5a8facf22bcbab393efeb84"
+        },
+        "inner_seal": {
+          "files_checked": 432,
+          "sha256": "475ee3ad2ab6a5a049b5a40e84055e8f6e1ba3b26f3e86d6184184707a086a38"
+        },
+        "build_contract_sha256": "9872e9fedf7f8c30e189b487a20be7f6fbc2bf2d4846a9e1fe304929dc528c0f",
+        "runtime_source_files_checked": 6,
+        "six_benchmark_build_receipts_verified": true,
+        "baseline_runtime_object_identity": true
+      },
+      {
+        "run_id": "run-20261126t135248z-diagnostic-treeadd-001-a03",
+        "outer_seal": {
+          "files_checked": 462,
+          "sha256": "4a344ee5c2ff28a92e59b05131533b2d67919bb6af9c602637cea8d1384482f8"
+        },
+        "inner_seal": {
+          "files_checked": 432,
+          "sha256": "12f5589c30f4ccd433476ee9add37e7f0cdea299d5c338efac15cf73312bfaa2"
+        },
+        "build_contract_sha256": "9872e9fedf7f8c30e189b487a20be7f6fbc2bf2d4846a9e1fe304929dc528c0f",
+        "runtime_source_files_checked": 6,
+        "six_benchmark_build_receipts_verified": true,
+        "baseline_runtime_object_identity": true
+      },
+      {
+        "run_id": "run-20261126t135448z-diagnostic-treeadd-001-a04",
+        "outer_seal": {
+          "files_checked": 462,
+          "sha256": "65f847696e251c5956e02c5d18017d3cfed29296de01409948972f0cc7ace40a"
+        },
+        "inner_seal": {
+          "files_checked": 432,
+          "sha256": "4c06589b29f191ffef722fbf0f36fb8e5873ef5dab343c3e87c2d28dc9754602"
+        },
+        "build_contract_sha256": "9872e9fedf7f8c30e189b487a20be7f6fbc2bf2d4846a9e1fe304929dc528c0f",
+        "runtime_source_files_checked": 6,
+        "six_benchmark_build_receipts_verified": true,
+        "baseline_runtime_object_identity": true
+      }
+    ],
+    "work_review_sha256": "65b7b60fa581342296fa8c776aa1c515c41ba4c7a704949dbd55198f54c4d7e4",
+    "elapsed_seconds": 0.263816583
+  },
+  "source_contract_review_sha256": "656dba5e273e065ad702071dfad7c5aefe0c0f58c743ef7389d48ff048e95081"
+}

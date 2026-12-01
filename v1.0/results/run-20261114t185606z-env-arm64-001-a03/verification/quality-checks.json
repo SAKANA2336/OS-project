@@ -1,0 +1,42 @@
+{
+  "kind": "post-run-quality-verification",
+  "verified_at": "2026-11-14T19:35:52.256418+00:00",
+  "actual_guest_rerun": false,
+  "host_python_tests": {
+    "arm64_validator": 14,
+    "receiver": 12,
+    "initializer_test_methods": 1,
+    "initializer_protected_behaviors": 8,
+    "total_test_methods": 27,
+    "status": "passed"
+  },
+  "host_cli_checks": {
+    "checks": 7,
+    "vm_started": false,
+    "status": "passed"
+  },
+  "candidate_scan": {
+    "files_at_scan": 279,
+    "json_parsed_at_scan": 95,
+    "oversized_files": [],
+    "credential_or_personal_path_patterns": [],
+    "case_collisions": [],
+    "checked_markdown_link_errors": []
+  },
+  "retained_ubuntu_assets_verified": 5,
+  "immutable_run_hashes_verified": {
+    "run-20261114t183201z-env-arm64-001-a01": 21,
+    "run-20261114t185107z-env-arm64-001-a02": 31,
+    "run-20261114t185606z-env-arm64-001-a03": 111
+  },
+  "protocol_v06_and_plan_v01_snapshots_match": true,
+  "historical_checklist_sha256": "6b920c0dfa343b52cf8c5bb3fc223eaeb69e5de71ff2712f0e0f42bdcc58dfed",
+  "git_diff_check": "passed",
+  "work_role_check": "passed; no remotes",
+  "release_role_check": "passed; legacy name exception retained",
+  "release_worktree": "unchanged",
+  "release_head": "97829cba8257e0a30bcdbb3ea3a890b38b94da05",
+  "commit_created": false,
+  "push_performed": false,
+  "tag_created": false
+}

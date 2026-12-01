@@ -1,0 +1,10 @@
+{
+  "status": "passed_visual_review",
+  "width_pixels": 2240,
+  "height_pixels": 1220,
+  "png_sha256": "0754769fcb3627eaf407fe48343ec8eef64eb6a2f33a0391dcf0c02bea0c9f1b",
+  "review": "Both complete panels, labels, units, three settings, n=3 batch-SD annotations and source-campaign footer visible; no clipping. Values checked against summary.json.",
+  "source_svg_retained": true,
+  "rendering_note": "Native Quick Look SVG thumbnail cropped its preview; final PNG uses the same drawing via ReportLab/PDF-to-sips.",
+  "scientific_data_changed": false
+}

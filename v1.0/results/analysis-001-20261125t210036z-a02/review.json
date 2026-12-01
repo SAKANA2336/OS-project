@@ -1,0 +1,195 @@
+{
+  "review_id": "analysis-001-independent-review-v0.1",
+  "status": "pass",
+  "reviewed_at_utc": "2026-11-25T21:08:10.356992+00:00",
+  "scope": "Independent scientific, source-boundary and installation review of analysis-001 v0.1, original source evidence and the new a02 derived output. The reviewer made no repository writes, benchmark/VM execution, new measurements or presentation changes.",
+  "reviewed_files": {
+    "analyze-main-sensitivity.py": {
+      "sha256": "3834bdcb544ee91a31daacdc26c93ad83161725cfcef3f9ad2cef1fdcb196586",
+      "bytes": 14445
+    },
+    "test_main_sensitivity.py": {
+      "sha256": "27efd377153def23b11962dd33e08d5e79e3698f7ff9e3fd110f83aa8d2ea2b0",
+      "bytes": 4558
+    },
+    "main-sensitivity-v0.1.json": {
+      "sha256": "7182a85235eb82804a526cad465ae020d595d15e326b6496c2cef7b054f97821",
+      "bytes": 6886
+    }
+  },
+  "reviewed_outputs": {
+    "leave-one-out.csv": {
+      "sha256": "4fbaf6eaa6f0e08b72f757e3a88d640c6e2a8c6feb717f448b6c581eae88cda8",
+      "bytes": 1285
+    },
+    "prespecified.csv": {
+      "sha256": "23e25dd23b36d10b4f3949ca34f1ce8a889be43d84d7fae42e5b6bda6a8ab5e4",
+      "bytes": 791
+    },
+    "program-batch-ratios.csv": {
+      "sha256": "ed9c50ed26f1f82ecb7350d626ccc6d285e93eb4a1c07df00f210f3960a95787",
+      "bytes": 2503
+    },
+    "provenance.json": {
+      "sha256": "b2c14bdffdf5b6033598422f2e2c13d8f20df242fa97fc7649936ff110a1eaf5",
+      "bytes": 5554
+    },
+    "source-audit.json": {
+      "sha256": "5647f406fc9a905603f0ac842566fbca81a9025d06c2265ecddc42e7c24862f4",
+      "bytes": 14092
+    },
+    "summary.json": {
+      "sha256": "dc452f1b9cb10cfda202c05ffbdde38bb7672487e8ecf1050fb1b46fa09b427a",
+      "bytes": 6070
+    }
+  },
+  "checks": {
+    "unit_tests": {
+      "passed": 6,
+      "failed": 0,
+      "independently_executed": true
+    },
+    "mandatory_hash_bindings": "passed; 20 actual pinned input hashes and sizes verified, including auditor, original summary/PLAN/config and both run seal layers/manifests/records",
+    "source_seals": {
+      "outer_sha_entries_per_run": [
+        866,
+        866,
+        866
+      ],
+      "guest_sha_entries_per_run": [
+        840,
+        840,
+        840
+      ],
+      "status": "passed in initial independent read-only audit; protected bytes rechecked"
+    },
+    "raw_records": 216,
+    "valid_timed_executions": 180,
+    "warmups_excluded": 36,
+    "program_batch_ratios": 18,
+    "csv_rows_checked": {
+      "prespecified.csv": 3,
+      "leave-one-out.csv": 6,
+      "program-batch-ratios.csv": 18
+    },
+    "statistics": "Independently recomputed from raw .time.txt with math.fsum and explicit sample-variance denominator n-1; all JSON/CSV statistics match within relative 1e-12.",
+    "statistical_unit": "original VM batch; n=3 for each summary, not six leave-one-out cases or 180 timings",
+    "complete_leave_one_out": "all six omissions included in fixed source order; all 18 batch-level leave-one-out means exceed one",
+    "classification": "original arithmetic primary preserved; geometric and without-mst sensitivities prespecified; complete six-case leave-one-out exercise is post hoc, with the mst omission already prespecified",
+    "source_audit_comparison": {
+      "status": "passed",
+      "nonfloating_structure_ids_counts": "exact",
+      "finite_float_relative_tolerance": 1e-12,
+      "last_bit_differences": [
+        {
+          "path": "source_audit/attempts/1/batch/benchmarks/treeadd/arms/asan/sample_sd_seconds",
+          "actual": 0.013469224179588075,
+          "expected": 0.013469224179588077,
+          "absolute_difference": 1.734723475976807e-18,
+          "relative_difference": 1.287916403237012e-16
+        },
+        {
+          "path": "source_audit/attempts/1/batch/benchmarks/tsp/arms/baseline/sample_sd_seconds",
+          "actual": 0.0035521824277477683,
+          "expected": 0.003552182427747768,
+          "absolute_difference": 4.336808689942018e-19,
+          "relative_difference": 1.220885688771265e-16
+        },
+        {
+          "path": "source_audit/attempts/2/batch/benchmarks/em3d/arms/baseline/sample_sd_seconds",
+          "actual": 0.03694716497919709,
+          "expected": 0.03694716497919708,
+          "absolute_difference": 6.938893903907228e-18,
+          "relative_difference": 1.8780585486908503e-16
+        },
+        {
+          "path": "source_audit/aggregate/benchmarks/tsp/sample_sd",
+          "actual": 0.007598465412198428,
+          "expected": 0.007598465412198427,
+          "absolute_difference": 8.673617379884035e-19,
+          "relative_difference": 1.1414959349501784e-16
+        }
+      ]
+    },
+    "input_and_output_boundaries": "passed; missing mandatory input rejected; original evidence/presentation and existing destinations rejected; no destination created during review",
+    "preservation_baseline": {
+      "entries_checked": 2683,
+      "protected_entries": 2662,
+      "protected_changes": [],
+      "other_baseline_changes": []
+    },
+    "failure_retention": "a01 source/specification/diagnostic retained; a02 has a distinct run ID and cites resumed_from; no scientific criteria changed"
+  },
+  "legacy_metadata_note": {
+    "original_config_plan_version": "v0.0",
+    "actual_frozen_plan": "exp-001 PLAN v0.2",
+    "plan_sha256": "b8849f4fde807a86ad8933ef5dcf3bcda0ce7b1e5598681a3215cdebb26a7a0b",
+    "action": "Preserve original config bytes; disclose the inherited display label and use precise plan SHA binding."
+  },
+  "boundary_notes": [
+    "Leave-one-out is a uniform six-program influence/sensitivity calculation, not grounds to remove a high-valued program from the formal result.",
+    "No new replication verdict, causal mechanism, SPEC representativeness, short-timing unbiasedness or cross-machine stability claim is established.",
+    "No large VM-disk rehash or transport-archive re-decoding was performed."
+  ],
+  "metadata_followup": {
+    "status": "resolved",
+    "original_observation": "Temporary operation records inherited the initial session start for a02.",
+    "resolution": "The installed a02 run now records its actual distinct execution interval and retains the inherited value only as session_started_at."
+  },
+  "blocking_findings": [],
+  "pre_installation_review_sha256": "cd0c9b28962d02e4425dce8ef2ad7feb97546410d0c9b290f157938fb4490ef0",
+  "formal_installation": {
+    "status": "passed",
+    "result_ref": "results/analysis-001-20261125t210036z-a02",
+    "run_ref": "runs/run-20261125t210036z-analysis-001-a02",
+    "all_six_output_files_byte_identical_to_reviewed_temporary_bundle": true,
+    "output_hashes": {
+      "leave-one-out.csv": {
+        "sha256": "4fbaf6eaa6f0e08b72f757e3a88d640c6e2a8c6feb717f448b6c581eae88cda8",
+        "bytes": 1285
+      },
+      "prespecified.csv": {
+        "sha256": "23e25dd23b36d10b4f3949ca34f1ce8a889be43d84d7fae42e5b6bda6a8ab5e4",
+        "bytes": 791
+      },
+      "program-batch-ratios.csv": {
+        "sha256": "ed9c50ed26f1f82ecb7350d626ccc6d285e93eb4a1c07df00f210f3960a95787",
+        "bytes": 2503
+      },
+      "provenance.json": {
+        "sha256": "b2c14bdffdf5b6033598422f2e2c13d8f20df242fa97fc7649936ff110a1eaf5",
+        "bytes": 5554
+      },
+      "source-audit.json": {
+        "sha256": "5647f406fc9a905603f0ac842566fbca81a9025d06c2265ecddc42e7c24862f4",
+        "bytes": 14092
+      },
+      "summary.json": {
+        "sha256": "dc452f1b9cb10cfda202c05ffbdde38bb7672487e8ecf1050fb1b46fa09b427a",
+        "bytes": 6070
+      }
+    },
+    "installed_source_specification_and_tests_byte_identical": {
+      "scripts/analyze-main-sensitivity.py": "3834bdcb544ee91a31daacdc26c93ad83161725cfcef3f9ad2cef1fdcb196586",
+      "config/main-sensitivity-v0.1.json": "7182a85235eb82804a526cad465ae020d595d15e326b6496c2cef7b054f97821",
+      "tests/test_main_sensitivity.py": "27efd377153def23b11962dd33e08d5e79e3698f7ff9e3fd110f83aa8d2ea2b0"
+    },
+    "execution_receipt": {
+      "run_id": "run-20261125t210036z-analysis-001-a02",
+      "session_started_at": "2026-11-25T21:00:37.030613+00:00",
+      "started_at": "2026-11-25T21:05:28.784256+00:00",
+      "finished_at": "2026-11-25T21:05:29.801599+00:00",
+      "analysis_exit": 0,
+      "tests_exit": 0,
+      "resumed_from": "run-20261125t210036z-analysis-001-a01",
+      "new_measurements": 0
+    },
+    "legacy_note_present_in_new_run_metadata": true,
+    "original_frozen_config_hash_unchanged": true,
+    "protected_baseline_after_installation": {
+      "entries_checked": 2683,
+      "changed_files": []
+    },
+    "reviewed_before_run_finalization": true
+  }
+}

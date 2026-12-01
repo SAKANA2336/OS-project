@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-02 (UTC+08:00)",
+  "deterministic_rebuild": {
+    "pypdf_version": "6.21.4",
+    "python_version": "3.12.14",
+    "reportlab_version": "4.4.9",
+    "same_bytes": true,
+    "status": "passed"
+  },
+  "earlier_layout_attempt": {
+    "initial_pdf_sha256": "f0b32a4a1d93378771548a07783438804c6aa64e38c7691ab0d8b892ad931463",
+    "issue": "Short final page",
+    "pages": 10,
+    "repair": "Spacing-only reduction; source text unchanged"
+  },
+  "embedded_dejavu_fonts": [
+    "/AAAAAA+DejaVuSans",
+    "/AAAAAA+DejaVuSans-Bold",
+    "/AAAAAA+DejaVuSans-Oblique",
+    "/AAAAAA+DejaVuSansMono"
+  ],
+  "english_current_deliverables": "passed",
+  "formatted_source_bound_numeric_values_checked": 144,
+  "new_experiment": false,
+  "observations_changed": false,
+  "original_hash_scope": "Original local sources only; not an assertion that English-derived package bytes retain original seals.",
+  "original_local_evidence_hashes_checked": 10,
+  "pages": 9,
+  "pdf_bytes": 127589,
+  "pdf_scope": "Prepared integrated English report; no unrecorded human review or course submission asserted.",
+  "pdf_sha256": "fbcf82ed5eff5fbed6a2e1d658c87a85938f0a590cb8ffda4c66e34a7624f2ec",
+  "release_repository_modified": false,
+  "report_version": "v0.4",
+  "snapshot_and_archive_digest": "passed",
+  "source_evidence_boundary": "The ten optional hashes validate original local sources. The English-derived archive has independent lineage and hash records; this receipt does not assert its original-seal completeness.",
+  "source_paragraph_heading_and_table_cell_segments_checked": 323,
+  "source_sha256": "470401a4f8b28668cf6ef67d6cdd8810cc5b22f1ef53acf35b2378b0c064b752",
+  "status": "passed",
+  "validation_implementation_update": {
+    "current_validator_sha256": "80a0971375aca8fdba50dcd3c7d42acf487872c38be564da0b95849b7d60ee58",
+    "date": "2026-12-02 (UTC+08:00)",
+    "decoded_source_literal_cjk_count": 0,
+    "previous_validator_sha256": "ab466eb97ca9edbce50d3d835f8ae59bf3070d5d23531ed15a16327155c25399",
+    "reason": "Represent CJK rejection ranges with numeric code points so every decoded source literal also satisfies the all-English scan.",
+    "scope": "Validator control code and acceptance metadata only; report prose, PDF and measurements unchanged."
+  },
+  "validator_sha256": "80a0971375aca8fdba50dcd3c7d42acf487872c38be564da0b95849b7d60ee58",
+  "visual_review": {
+    "checks": [
+      "Complete page review",
+      "Readable tables and numbers",
+      "No clipped or overlapping content",
+      "Consistent headings, margins and page footers",
+      "No short orphan final page",
+      "No unexpected missing glyphs"
+    ],
+    "pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "render_sha256": {
+      "page-1.png": "e922adab9c7da64b580b5c657c41d12c212a77dad965e16a094ca4809aeb8b0c",
+      "page-2.png": "5e1c63ed522bbc30330459150ca08dc584b576d3e3b9913bebe0ca2abd678d06",
+      "page-3.png": "6e3688444860d8a9aa7af912c2d72e253ba2f68390668deee0abe7c18711ec98",
+      "page-4.png": "9102ab5b6e68535fd54a9c8927383dd45a9668d31ba27d2e027c5fd59d79bc18",
+      "page-5.png": "15c2ec2189e6286c3b967f7a48f517802e87ef4992ff27a5673e351428e6e42f",
+      "page-6.png": "9f9ea09a383b34bc874cc8964e901f6ce4e19a0a8beec9eedd8c699be06c7875",
+      "page-7.png": "1f73a60802ba9be46b655a030025790148744abc546a0afe1d2f39e8189b5a86",
+      "page-8.png": "68ab7cb0de7f62f721f4f9948b7432bef9ee18a0584ba2968fc1661554ed0647",
+      "page-9.png": "74098c4e4419f034df8ade81d83f7bbe17a02c6f187811754c1a8ab1adb67b8b"
+    },
+    "renderer": "Bundled Poppler pdftoppm; scale-to1600 PNGs",
+    "status": "passed"
+  }
+}

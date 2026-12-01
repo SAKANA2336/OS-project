@@ -1,0 +1,178 @@
+{
+  "controlled_object_id": "treeadd-diagnostic-interpretation-review",
+  "exact_version": "v0.0",
+  "status": "pass",
+  "reviewed_at": "2026-11-26T14:00:12.467542+00:00",
+  "experiment_id": "diagnostic-treeadd-001",
+  "campaign_id": "treeadd-diagnostic-20261126t131353z",
+  "scope": "Conclusion wording and summary/CSV consistency only; independent raw-math and engineering reviews are separate.",
+  "source_hashes": {
+    "results/diagnostic-treeadd-001-20261126t131353z/summary.json": "3b946c43401f7243ed25e9870f2820028ba43eabe72b4b60e52185fdfb0a94f5",
+    "results/diagnostic-treeadd-001-20261126t131353z/arm-stage-summary.csv": "b1d6fe09486a3fed5988a3f355a36e59d33c16310751b5ac03c737d0d2ab039a",
+    "results/diagnostic-treeadd-001-20261126t131353z/contrast-stage-summary.csv": "8b67e0e971975e7877803d538b161ea8c563d381712946d9cd90d141382d4d4b"
+  },
+  "checked_counts": {
+    "vm_batches": 3,
+    "new_measured_processes": 45,
+    "excluded_warmups": 9,
+    "arm_stage_summary_rows": 9,
+    "contrast_stage_summary_rows": 9
+  },
+  "arm_stage_statistics_ms": {
+    "baseline": {
+      "real_seconds": {
+        "mean_ms": 130.82000000000002,
+        "sample_sd_ms": 0.2424871130596461,
+        "n_vm_batches": 3
+      },
+      "build_seconds": {
+        "mean_ms": 108.29995840000001,
+        "sample_sd_ms": 0.23036741142992012,
+        "n_vm_batches": 3
+      },
+      "traverse_seconds": {
+        "mean_ms": 16.8361138,
+        "sample_sd_ms": 0.027638739513229246,
+        "n_vm_batches": 3
+      }
+    },
+    "runtime": {
+      "real_seconds": {
+        "mean_ms": 615.4800000000001,
+        "sample_sd_ms": 3.235737937472688,
+        "n_vm_batches": 3
+      },
+      "build_seconds": {
+        "mean_ms": 583.8818309999999,
+        "sample_sd_ms": 3.5335433011482316,
+        "n_vm_batches": 3
+      },
+      "traverse_seconds": {
+        "mean_ms": 17.982199933333334,
+        "sample_sd_ms": 0.1406510032160927,
+        "n_vm_batches": 3
+      }
+    },
+    "asan": {
+      "real_seconds": {
+        "mean_ms": 625.2466666666667,
+        "sample_sd_ms": 5.643060635269962,
+        "n_vm_batches": 3
+      },
+      "build_seconds": {
+        "mean_ms": 593.1642836666667,
+        "sample_sd_ms": 5.933995404648177,
+        "n_vm_batches": 3
+      },
+      "traverse_seconds": {
+        "mean_ms": 18.523447066666666,
+        "sample_sd_ms": 0.1709664895436931,
+        "n_vm_batches": 3
+      }
+    }
+  },
+  "within_batch_contrast_statistics": {
+    "runtime_vs_baseline": {
+      "real_seconds": {
+        "additional_mean_ms": 484.6600000000001,
+        "additional_sample_sd_ms": 3.447433828226435,
+        "ratio_mean": 4.704822387357904,
+        "ratio_sample_sd": 0.03257929516143653,
+        "n_vm_batches": 3
+      },
+      "build_seconds": {
+        "additional_mean_ms": 475.5818726,
+        "additional_sample_sd_ms": 3.728997561654051,
+        "ratio_mean": 5.391394454273972,
+        "ratio_sample_sd": 0.042713956560641676,
+        "n_vm_batches": 3
+      },
+      "traverse_seconds": {
+        "additional_mean_ms": 1.146086133333335,
+        "additional_sample_sd_ms": 0.16467522504145576,
+        "ratio_mean": 1.0680827297029836,
+        "ratio_sample_sd": 0.0098867100539905,
+        "n_vm_batches": 3
+      }
+    },
+    "asan_vs_baseline": {
+      "real_seconds": {
+        "additional_mean_ms": 494.42666666666673,
+        "additional_sample_sd_ms": 5.8705479585242895,
+        "ratio_mean": 4.779503299715997,
+        "ratio_sample_sd": 0.05152900711548234,
+        "n_vm_batches": 3
+      },
+      "build_seconds": {
+        "additional_mean_ms": 484.8643252666667,
+        "additional_sample_sd_ms": 6.143414358503226,
+        "ratio_mean": 5.477136814665212,
+        "ratio_sample_sd": 0.06552551760041227,
+        "n_vm_batches": 3
+      },
+      "traverse_seconds": {
+        "additional_mean_ms": 1.6873332666666683,
+        "additional_sample_sd_ms": 0.19658574882797275,
+        "ratio_mean": 1.1002332189091846,
+        "ratio_sample_sd": 0.011835817448714968,
+        "n_vm_batches": 3
+      }
+    },
+    "asan_vs_runtime": {
+      "real_seconds": {
+        "additional_mean_ms": 9.766666666666627,
+        "additional_sample_sd_ms": 2.5100066400974708,
+        "ratio_mean": 1.015855431022552,
+        "ratio_sample_sd": 0.003996520098267666,
+        "n_vm_batches": 3
+      },
+      "build_seconds": {
+        "additional_mean_ms": 9.282452666666718,
+        "additional_sample_sd_ms": 2.480944504251094,
+        "ratio_mean": 1.0158820454456146,
+        "ratio_sample_sd": 0.004154727053999497,
+        "n_vm_batches": 3
+      },
+      "traverse_seconds": {
+        "additional_mean_ms": 0.5412471333333333,
+        "additional_sample_sd_ms": 0.038191217180046845,
+        "ratio_mean": 1.0300920700651834,
+        "ratio_sample_sd": 0.001956715248930691,
+        "n_vm_batches": 3
+      }
+    }
+  },
+  "asan_minus_baseline_unattributed_residual": {
+    "definition": "Paired VM-batch difference in external real minus build minus traverse; descriptive remainder only.",
+    "batch_values_ms": [
+      7.837983199999992,
+      8.091416399999986,
+      7.695624799999998
+    ],
+    "mean_ms": 7.875008133333324,
+    "sample_sd_ms": 0.20047663685300263,
+    "n_vm_batches": 3
+  },
+  "approved_conclusions": [
+    "In these three new phase-timed treeadd batches, the observed ASan-baseline elapsed-time increment is concentrated in construction: total +494.427 ms, construction +484.864 ms, traversal +1.687 ms; +7.875 ms remains unattributed.",
+    "The runtime-linked control uses the exact unsanitized baseline benchmark objects and already shows +484.660 ms over baseline. Full ASan adds a smaller observed +9.767 ms over this control (1.0159x). This localizes most of the observed increment to the runtime-linked construction condition.",
+    "Optimized IR and final ELF inspection show one top-level TreeAdd traversal in all original/phase arms, ruling out unequal top-level traversal counts for these inspected builds."
+  ],
+  "required_boundaries": [
+    "All reported SDs are sample SDs across three VM-batch statistics (n=3), after five valid fresh-process measurements per arm per batch. Ratios and differences retain VM-batch pairing.",
+    "This is a descriptive diagnostic; do not claim statistical significance, equivalence, negligible instrumentation cost, or a universal mechanism.",
+    "runtime-baseline combines runtime/interceptors/allocation/layout effects under unchanged unsanitized objects. It does not isolate allocator code or allocator-only overhead.",
+    "asan-runtime includes instrumentation and compiler/layout/runtime interactions. It must not be called pure checking cost; cache, allocation and individual check costs were not separated.",
+    "external minus build minus traverse is an unattributed residual. It is not identified as startup, output or shutdown cost.",
+    "The new phase-timed ASan/baseline mean ratio is 4.7795033, separate from the original main treeadd ratio 4.6431515; do not treat this diagnostic as an exact numerical decomposition of the old result or the paper-local gap.",
+    "Source iterations=100 is a configuration field; optimized actual top-level traversal count is one. Passing work equivalence does not prove zero timing perturbation."
+  ],
+  "rejected_wording": [
+    "ASan overhead is caused entirely by malloc",
+    "The remaining 9.767 ms is pure bounds-check cost",
+    "No traversal overhead exists",
+    "The paper-local discrepancy is now causally explained"
+  ],
+  "posthoc_percent_attribution_added": false,
+  "operations": "Read-only summary/CSV inspection and lightweight arithmetic; one temporary review JSON written. No repository mutation, VM, compiler, benchmark, chart or speaker notes."
+}

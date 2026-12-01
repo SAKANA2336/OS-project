@@ -6,16 +6,16 @@ Verified update: 2026-11-29 (Asia/Shanghai). The 2026-11-08 contribution record 
 
 | Official name | English transliteration | Student ID | GitHub account and basis |
 | --- | --- | --- | --- |
-| 张瀚洋 | Zhang Hanyang | 1240036026 | `SAKANA2336` publication identity recorded for the recent releases in D-030/D-034; initial membership and student ID are in D-008. |
-| 王博文 | Wang Bowen | 1240026080 | `wbw374`; the user explicitly confirmed this account, name and student ID. |
-| 成昊扬 | Cheng Haoyang | 1240026250 | `chenghaoyang733-ctrl`; the user explicitly confirmed this account, name and student ID. |
-| 陈卓康 | Chen Zhuokang | 1240026110 | `chenzhuokang0429`; the user confirmed the mapping on 2026-11-08. |
+| Zhang Hanyang | Zhang Hanyang | 1240036026 | `SAKANA2336` publication identity recorded for the recent releases in D-030/D-034; initial membership and student ID are in D-008. |
+| Wang Bowen | Wang Bowen | 1240026080 | `wbw374`; the user explicitly confirmed this account, name and student ID. |
+| Cheng Haoyang | Cheng Haoyang | 1240026250 | `chenghaoyang733-ctrl`; the user explicitly confirmed this account, name and student ID. |
+| Chen Zhuokang | Chen Zhuokang | 1240026110 | `chenzhuokang0429`; the user confirmed the mapping on 2026-11-08. |
 
 The four members remain distinct. This register records observed and user-confirmed contributions; course group/repository registration still requires an actual receipt. English transliterations do not replace the official names or student IDs in historical records.
 
 ## Zhang Hanyang's ARM64 experiments and presentation work
 
-**Contributor: Zhang Hanyang (张瀚洋), Student ID: 1240036026.**
+**Contributor: Zhang Hanyang (Zhang Hanyang), Student ID: 1240036026.**
 
 | Contribution | Scope and evidence entry |
 | --- | --- |
@@ -81,3 +81,8 @@ The original draft drew its values from the published runtime, memory and functi
 ## AI assistance and final review
 
 AI assisted with implementation, validation, analysis, translation and document/presentation preparation. Human contribution allocation and actual Git authorship remain recorded separately. Final report wording, course submission, time-limited presentation and the final contribution/AI-use statement require the remaining group review described in the project status.
+
+
+## Final integration attribution confirmed on2026-12-02
+
+The user explicitly confirmed Zhang Hanyang(StudentID1240036026) as responsible for the32/64/128B time/peak-RSS extension exp-003,the updated reproduction-package integration/maintenance,and final report integration. Exp-003 and the English package are verified separately;the current integrated English report isv0.4. Earlier member work,including Chen Zhuokang's original report draft,retains its credit. AI assistance is disclosed separately;this statement neither assigns percentages nor rewrites Git authorship. Final course submission/group review and cross-machine replay are not inferred from publication.
